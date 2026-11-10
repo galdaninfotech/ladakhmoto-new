@@ -1,10 +1,18 @@
 'use client'
 
-import React, { useState, useRef, useEffect } from 'react'
+import React, { useState, useRef, useEffect, Suspense } from 'react'
 import { Search, ChevronDown } from 'lucide-react'
 import { useRouter, useSearchParams } from 'next/navigation'
 
-export const SearchBar: React.FC = () => {
+const categories = [
+  { label: 'All', value: 'all' },
+  { label: 'Tours', value: 'bikingAdventures' },
+  { label: 'Packages', value: 'holidayPackages' },
+  { label: 'Destinations', value: 'destinations' },
+  { label: 'Blog', value: 'posts' },
+]
+
+const SearchBarContent: React.FC = () => {
   const router = useRouter()
   const searchParams = useSearchParams()
 
@@ -13,13 +21,9 @@ export const SearchBar: React.FC = () => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false)
   const dropdownRef = useRef<HTMLDivElement>(null)
 
-  const categories = [
-    { label: 'All', value: 'all' },
-    { label: 'Tours', value: 'bikingAdventures' },
-    { label: 'Packages', value: 'holidayPackages' },
-    { label: 'Destinations', value: 'destinations' },
-    { label: 'Blog', value: 'posts' },
-  ]
+  useEffect(() => {
+    setQuery(searchParams.get('q') || '')
+  }, [searchParams])
 
   // Close dropdown when clicking outside
   useEffect(() => {
@@ -92,7 +96,7 @@ export const SearchBar: React.FC = () => {
       />
 
       {/* Search Button */}
-       <button
+      <button
         type="submit"
         aria-label="Search"
         className="h-full px-3.5 flex items-center justify-center text-white hover:bg-black/10 transition-colors duration-200 cursor-pointer"
@@ -100,5 +104,33 @@ export const SearchBar: React.FC = () => {
         <Search className="w-3.5 h-3.5 stroke-[2.5]" />
       </button>
     </form>
+  )
+}
+
+const SearchBarFallback: React.FC = () => {
+  return (
+    <div className="flex items-center w-full max-w-[550px]z mx-autoz bg-primary border border-primary/40 rounded-[4px] overflow-hidden h-[34px] shadow-sm">
+      <div className="h-full px-3.5 flex items-center gap-1 text-white font-sans text-[11px] font-bold tracking-wider select-none border-r border-[#154a41]">
+        <span>All</span>
+        <ChevronDown className="w-3 h-3 text-white/80 stroke-[2.5]" />
+      </div>
+      <input
+        type="text"
+        disabled
+        placeholder="Search here..."
+        className="flex-1 h-full px-3 bg-white text-slate-800 placeholder-slate-400 text-[11px] font-sans focus:outline-none"
+      />
+      <div className="h-full px-3.5 flex items-center justify-center text-white">
+        <Search className="w-3.5 h-3.5 stroke-[2.5]" />
+      </div>
+    </div>
+  )
+}
+
+export const SearchBar: React.FC = () => {
+  return (
+    <Suspense fallback={<SearchBarFallback />}>
+      <SearchBarContent />
+    </Suspense>
   )
 }
