@@ -72,7 +72,6 @@ export interface Config {
     media: Media;
     categories: Category;
     users: User;
-    ultimateAdventures: UltimateAdventure;
     bikingAdventures: BikingAdventure;
     holidayPackages: HolidayPackage;
     destinations: Destination;
@@ -101,7 +100,6 @@ export interface Config {
     media: MediaSelect<false> | MediaSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    ultimateAdventures: UltimateAdventuresSelect<false> | UltimateAdventuresSelect<true>;
     bikingAdventures: BikingAdventuresSelect<false> | BikingAdventuresSelect<true>;
     holidayPackages: HolidayPackagesSelect<false> | HolidayPackagesSelect<true>;
     destinations: DestinationsSelect<false> | DestinationsSelect<true>;
@@ -132,7 +130,6 @@ export interface Config {
     sidebarTop: SidebarTop;
     inclusionExclusion: InclusionExclusion;
     inclusionExclusionPackage: InclusionExclusionPackage;
-    inclusionExclusionUltimateAdventure: InclusionExclusionUltimateAdventure;
     tourPolicies: TourPolicy;
     thingsToKeepInMind: ThingsToKeepInMind;
     ridingGears: RidingGear;
@@ -147,7 +144,6 @@ export interface Config {
     sidebarTop: SidebarTopSelect<false> | SidebarTopSelect<true>;
     inclusionExclusion: InclusionExclusionSelect<false> | InclusionExclusionSelect<true>;
     inclusionExclusionPackage: InclusionExclusionPackageSelect<false> | InclusionExclusionPackageSelect<true>;
-    inclusionExclusionUltimateAdventure: InclusionExclusionUltimateAdventureSelect<false> | InclusionExclusionUltimateAdventureSelect<true>;
     tourPolicies: TourPoliciesSelect<false> | TourPoliciesSelect<true>;
     thingsToKeepInMind: ThingsToKeepInMindSelect<false> | ThingsToKeepInMindSelect<true>;
     ridingGears: RidingGearsSelect<false> | RidingGearsSelect<true>;
@@ -228,7 +224,6 @@ export interface Page {
     | DealOfTheDayBlock
     | AdventureRidesBlock
     | HolidayPackagesBlock
-    | UltimateAdventuresBlock
     | TeamBlock
     | ContactFormBlock
     | HotelsBlock
@@ -953,18 +948,6 @@ export interface HolidayPackagesBlock {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "UltimateAdventuresBlock".
- */
-export interface UltimateAdventuresBlock {
-  enabled?: boolean | null;
-  title?: string | null;
-  subtitle?: string | null;
-  id?: string | null;
-  blockName?: string | null;
-  blockType: 'ultimateAdventuresBlock';
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "TeamBlock".
  */
 export interface TeamBlock {
@@ -1007,9 +990,9 @@ export interface HighlightsBlock {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "ultimateAdventures".
+ * via the `definition` "bikingAdventures".
  */
-export interface UltimateAdventure {
+export interface BikingAdventure {
   id: number;
   title: string;
   location?: (number | Location)[] | null;
@@ -1233,134 +1216,6 @@ export interface Hotel {
   starRating?: ('1' | '2' | '3' | '4' | '5' | 'luxury' | 'standard' | 'basic') | null;
   updatedAt: string;
   createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "bikingAdventures".
- */
-export interface BikingAdventure {
-  id: number;
-  title: string;
-  location?: (number | Location)[] | null;
-  heroImage?: (number | null) | Media;
-  homeImage?: (number | null) | Media;
-  description: {
-    root: {
-      type: string;
-      children: {
-        type: any;
-        version: number;
-        [k: string]: unknown;
-      }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
-      indent: number;
-      version: number;
-    };
-    [k: string]: unknown;
-  };
-  highlights?: (number | Highlight)[] | null;
-  summary: {
-    root: {
-      type: string;
-      children: {
-        type: any;
-        version: number;
-        [k: string]: unknown;
-      }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
-      indent: number;
-      version: number;
-    };
-    [k: string]: unknown;
-  };
-  duration?: string | null;
-  distance?: string | null;
-  highestPeak?: string | null;
-  difficulty?: ('easy' | 'medium' | 'hard') | null;
-  accommodation?: ('hotel' | 'resort' | 'camp' | 'home-stay' | 'gh' | 'cottage')[] | null;
-  meal?: ('breakfast' | 'lunch' | 'dinner')[] | null;
-  overviewImage?: (number | null) | Media;
-  overviewGallery?:
-    | {
-        image: number | Media;
-        id?: string | null;
-      }[]
-    | null;
-  overviewVideo?: {
-    url?: string | null;
-    video?: (number | null) | Media;
-  };
-  overviewMap?: string | null;
-  itineraries?:
-    | {
-        title?: string | null;
-        duration?: string | null;
-        distance?: string | null;
-        highestPeak?: string | null;
-        difficulty?: ('easy' | 'medium' | 'hard') | null;
-        accommodation?: ('camp' | 'cottage' | 'hotel' | 'home-stay' | 'resort' | 'gh')[] | null;
-        meal?: ('breakfast' | 'lunch' | 'dinner')[] | null;
-        media?: (number | null) | Media;
-        activity?: string | null;
-        structuredHighlights?: (number | Highlight)[] | null;
-        description?: string | null;
-        overnight?: string | null;
-        /**
-         * Select the hotel provided for this day.
-         */
-        hotel?: (number | null) | Hotel;
-        id?: string | null;
-      }[]
-    | null;
-  dates?:
-    | {
-        start?: string | null;
-        end?: string | null;
-        status?: ('open' | 'closing-soon' | 'closed') | null;
-        id?: string | null;
-      }[]
-    | null;
-  cost?:
-    | {
-        travelMode?: ('own-bike' | 'solo-rider' | 'dual-ride' | 'seat-in-backup-vehicle' | 'suv') | null;
-        vehicleProvided?:
-          | ('own-bike' | 'himalayan-411-bs6' | 'himalayan-452-bs6' | 'isuzu-camper' | 'innova-xylo')
-          | null;
-        costPerPerson?: number | null;
-        id?: string | null;
-      }[]
-    | null;
-  privateRoomUpgrade?: string | null;
-  bikeUpgrade?: string | null;
-  isFeatured?: boolean | null;
-  order?: number | null;
-  startEndCity?: string | null;
-  minCost?: string | null;
-  cutOutCost?: string | null;
-  meta?: {
-    title?: string | null;
-    /**
-     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
-     */
-    image?: (number | null) | Media;
-    description?: string | null;
-  };
-  publishedAt?: string | null;
-  authors?: (number | User)[] | null;
-  categories?: (number | Category)[] | null;
-  populatedAuthors?:
-    | {
-        id?: string | null;
-        name?: string | null;
-      }[]
-    | null;
-  slug?: string | null;
-  slugLock?: boolean | null;
-  updatedAt: string;
-  createdAt: string;
-  _status?: ('draft' | 'published') | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1764,10 +1619,6 @@ export interface PayloadLockedDocument {
         value: number | User;
       } | null)
     | ({
-        relationTo: 'ultimateAdventures';
-        value: number | UltimateAdventure;
-      } | null)
-    | ({
         relationTo: 'bikingAdventures';
         value: number | BikingAdventure;
       } | null)
@@ -1892,7 +1743,6 @@ export interface PagesSelect<T extends boolean = true> {
         dealOfTheDay?: T | DealOfTheDayBlockSelect<T>;
         adventureRides?: T | AdventureRidesBlockSelect<T>;
         holidayPackages?: T | HolidayPackagesBlockSelect<T>;
-        ultimateAdventuresBlock?: T | UltimateAdventuresBlockSelect<T>;
         team?: T | TeamBlockSelect<T>;
         contactForm?: T | ContactFormBlockSelect<T>;
         hotelsBlock?: T | HotelsBlockSelect<T>;
@@ -2074,17 +1924,6 @@ export interface HolidayPackagesBlockSelect<T extends boolean = true> {
   title?: T;
   limit?: T;
   categories?: T;
-  id?: T;
-  blockName?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "UltimateAdventuresBlock_select".
- */
-export interface UltimateAdventuresBlockSelect<T extends boolean = true> {
-  enabled?: T;
-  title?: T;
-  subtitle?: T;
   id?: T;
   blockName?: T;
 }
@@ -2298,101 +2137,6 @@ export interface UsersSelect<T extends boolean = true> {
         createdAt?: T;
         expiresAt?: T;
       };
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "ultimateAdventures_select".
- */
-export interface UltimateAdventuresSelect<T extends boolean = true> {
-  title?: T;
-  location?: T;
-  heroImage?: T;
-  homeImage?: T;
-  description?: T;
-  highlights?: T;
-  summary?: T;
-  duration?: T;
-  distance?: T;
-  highestPeak?: T;
-  difficulty?: T;
-  accommodation?: T;
-  meal?: T;
-  overviewImage?: T;
-  overviewGallery?:
-    | T
-    | {
-        image?: T;
-        id?: T;
-      };
-  overviewVideo?:
-    | T
-    | {
-        url?: T;
-        video?: T;
-      };
-  overviewMap?: T;
-  itineraries?:
-    | T
-    | {
-        title?: T;
-        duration?: T;
-        distance?: T;
-        highestPeak?: T;
-        difficulty?: T;
-        accommodation?: T;
-        meal?: T;
-        media?: T;
-        activity?: T;
-        structuredHighlights?: T;
-        description?: T;
-        overnight?: T;
-        hotel?: T;
-        id?: T;
-      };
-  dates?:
-    | T
-    | {
-        start?: T;
-        end?: T;
-        status?: T;
-        id?: T;
-      };
-  cost?:
-    | T
-    | {
-        travelMode?: T;
-        vehicleProvided?: T;
-        costPerPerson?: T;
-        id?: T;
-      };
-  privateRoomUpgrade?: T;
-  bikeUpgrade?: T;
-  isFeatured?: T;
-  order?: T;
-  startEndCity?: T;
-  minCost?: T;
-  cutOutCost?: T;
-  meta?:
-    | T
-    | {
-        title?: T;
-        image?: T;
-        description?: T;
-      };
-  publishedAt?: T;
-  authors?: T;
-  categories?: T;
-  populatedAuthors?:
-    | T
-    | {
-        id?: T;
-        name?: T;
-      };
-  slug?: T;
-  slugLock?: T;
-  updatedAt?: T;
-  createdAt?: T;
-  _status?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -3248,27 +2992,6 @@ export interface InclusionExclusionPackage {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "inclusionExclusionUltimateAdventure".
- */
-export interface InclusionExclusionUltimateAdventure {
-  id: number;
-  inclusions?:
-    | {
-        inclusion?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  exclusions?:
-    | {
-        exclusion?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  updatedAt?: string | null;
-  createdAt?: string | null;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "tourPolicies".
  */
 export interface TourPolicy {
@@ -3765,27 +3488,6 @@ export interface InclusionExclusionPackageSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "inclusionExclusionUltimateAdventure_select".
- */
-export interface InclusionExclusionUltimateAdventureSelect<T extends boolean = true> {
-  inclusions?:
-    | T
-    | {
-        inclusion?: T;
-        id?: T;
-      };
-  exclusions?:
-    | T
-    | {
-        exclusion?: T;
-        id?: T;
-      };
-  updatedAt?: T;
-  createdAt?: T;
-  globalType?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "tourPolicies_select".
  */
 export interface TourPoliciesSelect<T extends boolean = true> {
@@ -3867,10 +3569,6 @@ export interface TaskSchedulePublish {
       | ({
           relationTo: 'posts';
           value: number | Post;
-        } | null)
-      | ({
-          relationTo: 'ultimateAdventures';
-          value: number | UltimateAdventure;
         } | null)
       | ({
           relationTo: 'bikingAdventures';

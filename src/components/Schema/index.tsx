@@ -1,4 +1,4 @@
-import type { Post, Media, User, BikingAdventure, HolidayPackage, Destination, Page, LadakhMoto, UltimateAdventure, Highlight } from '@/payload-types'
+import type { Post, Media, User, BikingAdventure, HolidayPackage, Destination, Page, LadakhMoto, Highlight } from '@/payload-types'
 import React from 'react'
 import { getSiteURL } from '@/utilities/getURL'
 
@@ -51,30 +51,23 @@ export const imageSchema = (props: Media) => {
 }
 
 export const tourSchema = (
-  props: Partial<BikingAdventure> | Partial<HolidayPackage> | Partial<UltimateAdventure>,
-  isUltimateAdventure?: boolean,
+  props: Partial<BikingAdventure> | Partial<HolidayPackage>,
 ) => {
   const bikingProps = props as Partial<BikingAdventure>
   const holidayProps = props as Partial<HolidayPackage>
-  const ultimateProps = props as Partial<UltimateAdventure>
 
-  // Identify if it's an ultimate adventure based on explicit flag or structure
+  // Identify tour type based on structure
   const hasDates = 'dates' in props && props.dates !== undefined
   
-  const image = (props.meta?.image || bikingProps.heroImage || holidayProps.heroImage || ultimateProps.heroImage) as Media
+  const image = (props.meta?.image || bikingProps.heroImage || holidayProps.heroImage) as Media
   
   // Prefix logic
-  let slugPrefix = '/bike-tours'
-  if (isUltimateAdventure) {
-    slugPrefix = '/ultimate-adventures'
-  } else if (!hasDates) {
-    slugPrefix = '/holiday-packages'
-  }
+  const slugPrefix = hasDates ? '/bike-tours' : '/holiday-packages'
   
   const url = getAbsoluteURL(`${slugPrefix}/${props.slug}`)
 
   // Calculate priceValidUntil from the last available date (only for biking adventures)
-  const dates = (bikingProps.dates || ultimateProps.dates || []) as any[]
+  const dates = (bikingProps.dates || []) as any[]
   let lastDate: string | null = null;
   
   if (dates.length > 0) {
@@ -93,7 +86,7 @@ export const tourSchema = (
     ? new Date(lastDate).toISOString().split('T')[0]
     : fallbackDate.toISOString().split('T')[0]
 
-  const costs = (bikingProps.cost || holidayProps.cost || ultimateProps.cost || []) as any[]
+  const costs = (bikingProps.cost || holidayProps.cost || []) as any[]
 
   return {
     '@context': 'https://schema.org',

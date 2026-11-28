@@ -1,13 +1,12 @@
-import type { BikingAdventure, UltimateAdventure } from '@/payload-types'
+import type { BikingAdventure } from '@/payload-types'
 import { Clock, Route, MountainSnow, Shield, CalendarDays, MapPin, Bed, Utensils } from 'lucide-react'
 import type { ComponentType } from 'react'
 
 type BikeTourTitleAreaProps = {
-  post: BikingAdventure | UltimateAdventure
-  isUltimateAdventure?: boolean
+  post: BikingAdventure
 }
 
-export default function BikeTourTitleArea({ post, isUltimateAdventure }: BikeTourTitleAreaProps) {
+export default function BikeTourTitleArea({ post }: BikeTourTitleAreaProps) {
 
   let subTitle: string;
   let paragraph1: string;
@@ -15,18 +14,6 @@ export default function BikeTourTitleArea({ post, isUltimateAdventure }: BikeTou
   let paragraph2: string;
 
   switch (post.slug) {
-    case 'ladakh-himalayan-adventure':
-      subTitle = 'Delhi To Ladakh Bike Trip';
-      paragraph1 = 'Looking for the best Delhi to Ladakh and back to Delhi bike trip? Our guided Leh Ladakh bike tour starts from Delhi and takes you through the most iconic Himalayan routes. This all-inclusive Ladakh bike trip package covers stays, backup vehicle, experienced road captains, and complete on-road support.';
-      h2 = 'Delhi to Ladakh Bike Trip Package';
-      paragraph2 = 'This Ladakh bike trip from Delhi is designed for riders who want a complete Himalayan journey. Starting from Delhi, the route covers Manali, high mountain passes, and finally Leh Ladakh, making it one of the most popular bike trips in India.';
-      break;
-    case 'ladakh-himalayan-grand-loop':
-      subTitle = 'Delhi To Ladakh Bike Trip';
-      paragraph1 = '';
-      h2 = '';
-      paragraph2 = '';
-      break;
     case 'manali-leh-srinagar':
       subTitle = 'Manali To Srinagar Bike Trip';
       paragraph1 = '';
@@ -87,13 +74,13 @@ export default function BikeTourTitleArea({ post, isUltimateAdventure }: BikeTou
     post.startEndCity ? { label: 'Trip Route', value: post.startEndCity, icon: MapPin } : null,
   ].filter((item): item is NonNullable<typeof item> => Boolean(item))
 
-  const currencySymbol = isUltimateAdventure ? '$' : '₹'
+  const currencySymbol = '₹'
 
   // Helper to format cost nicely
   const formatCost = (cost?: string | number | null) => {
     if (!cost) return ''
     const val = typeof cost === 'string' ? parseFloat(cost) : cost
-    return isNaN(val) ? String(cost) : val.toLocaleString(isUltimateAdventure ? 'en-US' : 'en-IN')
+    return isNaN(val) ? String(cost) : val.toLocaleString('en-IN')
   }
 
   // Helper to calculate saving percentage

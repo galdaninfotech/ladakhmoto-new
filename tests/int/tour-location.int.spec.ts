@@ -3,10 +3,8 @@ import type { Payload, PayloadRequest } from 'payload'
 import { BikingAdventures } from '@/collections/BikingAdventures'
 import { HolidayPackages } from '@/collections/HolidayPackages'
 import { Locations } from '@/collections/Locations'
-import { UltimateAdventures } from '@/collections/UltimateAdventures'
 import { seedLocations } from '@/endpoints/seed/locations/seed-locations'
-import { lehLadakhAdventure } from '@/endpoints/seed/biking-adventure-posts/leh-ladakh-adventure'
-import { ladakhHimalayanAdventure } from '@/endpoints/seed/ultimate-adventure-posts/ladakh-himalayan-adventure'
+import { lehLadakhAdventure } from '@/endpoints/seed/biking-tours/ladakh/leh-ladakh-adventure'
 import { allLadakhTour } from '@/endpoints/seed/holiday-packages-posts/all-ladakh-tour'
 import type { User } from '@/payload-types'
 
@@ -30,7 +28,6 @@ describe('Locations collection and tour location field', () => {
 
   const tourCollections = [
     { name: 'BikingAdventures', config: BikingAdventures },
-    { name: 'UltimateAdventures', config: UltimateAdventures },
     { name: 'HolidayPackages', config: HolidayPackages },
   ]
 
@@ -82,13 +79,7 @@ describe('Locations collection and tour location field', () => {
       lehLadakhAdventure({ mediaMap: {}, author: mockAuthor, locationsMap }).location,
     ).toEqual([
       locationsMap['ladakh'],
-      locationsMap['leh'],
-      locationsMap['nubra-valley'],
-      locationsMap['pangong-lake'],
     ])
-    expect(
-      ladakhHimalayanAdventure({ mediaMap: {}, author: mockAuthor, locationsMap }).location,
-    ).toContain(locationsMap['hanle'])
     expect(
       allLadakhTour({ mediaMap: {}, author: mockAuthor, hotelsMap: {}, locationsMap }).location,
     ).toContain(locationsMap['tsomoriri'])

@@ -25,7 +25,6 @@ This track involves creating a new Payload CMS collection named "Highlights" to 
 - Update the following collections:
     - `BikingAdventures`
     - `HolidayPackages`
-    - `UltimateAdventures`
 - **Tour Highlights Integration:**
     - Modify the `tourHighlights` array field.
     - Add a `highlights` relationship field pointing to the `Highlights` collection (allowing multiple selections per highlight entry if applicable, or as a sibling to the existing text field). *Decision: We will add a relationship field named `highlights` within the `tourHighlights` array.*

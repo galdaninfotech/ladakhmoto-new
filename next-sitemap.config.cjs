@@ -11,7 +11,6 @@ module.exports = {
   additionalPaths: async (config) => [
     await config.transform(config, '/posts-sitemap.xml'),
     await config.transform(config, '/pages-sitemap.xml'),
-    await config.transform(config, '/ultimate-adventures-sitemap.xml'),
     await config.transform(config, '/bike-tours-sitemap.xml'),
     await config.transform(config, '/holiday-packages-sitemap.xml'),
     await config.transform(config, '/destinations-sitemap.xml'),

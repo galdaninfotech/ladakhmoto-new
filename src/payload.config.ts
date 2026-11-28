@@ -20,7 +20,6 @@ import { plugins } from './plugins'
 import { defaultLexical } from '@/fields/defaultLexical'
 import { getServerSideURL, getSiteURL } from './utilities/getURL'
 
-import { UltimateAdventures } from './collections/UltimateAdventures'
 import { BikingAdventures } from './collections/BikingAdventures'
 import { HolidayPackages } from './collections/HolidayPackages'
 import { Destinations } from './collections/Destinations'
@@ -32,7 +31,6 @@ import { SidebarBottom } from './globals/SidebarBottom/config'
 import { SidebarTop } from './globals/SidebarTop/config'
 import { InclusionExclusion } from './globals/InclusionExclusion/config'
 import { InclusionExclusionPackage } from './globals/InclusionExclusionPackage/config'
-import { InclusionExclusionUltimateAdventure } from './globals/InclusionExclusionUltimateAdventure/config'
 import { TourPolicies } from './globals/TourPolicies/config'
 import { ThingsToKeepInMind } from './globals/ThingsToKeepInMind/config'
 import { RidingGears } from './globals/RidingGears/config'
@@ -199,7 +197,6 @@ export default buildConfig({
     Media,
     Categories,
     Users,
-    UltimateAdventures,
     BikingAdventures,
     HolidayPackages,
     Destinations,
@@ -216,7 +213,6 @@ export default buildConfig({
     SidebarTop,
     InclusionExclusion,
     InclusionExclusionPackage,
-    InclusionExclusionUltimateAdventure,
     TourPolicies,
     ThingsToKeepInMind,
     RidingGears,

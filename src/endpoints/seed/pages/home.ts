@@ -188,13 +188,6 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
       },
       {
         enabled: true,
-        title: 'Ultimate Ladakh Adventures',
-        subtitle: 'Experience the most challenging and scenic routes of the Himalayas with our handpicked ultimate tours.',
-        blockName: null,
-        blockType: 'ultimateAdventuresBlock',
-      },
-      {
-        enabled: true,
         title: null,
         limit: 6,
         blockName: null,

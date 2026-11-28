@@ -29,11 +29,10 @@ type CostProps = {
     | undefined
   privateRoomUpgrade?: string | null | undefined
   bikeUpgrade?: string | null | undefined
-  isUltimateAdventure?: boolean
 }
 
 export const Cost = async (props: CostProps) => {
-  const { cost, privateRoomUpgrade, bikeUpgrade, isUltimateAdventure } = props
+  const { cost, privateRoomUpgrade, bikeUpgrade } = props
   const costConditionData = (await getCachedGlobal('costCondition', 1)()) as CostCondition | null
   const costConditions = (costConditionData?.conditions ?? [])
     .map((condition) => condition.condition)
@@ -41,8 +40,8 @@ export const Cost = async (props: CostProps) => {
   const privateRoomUpgradeNum: number = Number(privateRoomUpgrade)
   const bikeUpgradeNum: number = Number(bikeUpgrade)
 
-  const locale = isUltimateAdventure ? 'en-US' : 'en-IN'
-  const currency = isUltimateAdventure ? 'USD' : 'INR'
+  const locale = 'en-IN'
+  const currency = 'INR'
 
   function capitalizeHyphenatedString(str: string | null | undefined) {
     if (str) {

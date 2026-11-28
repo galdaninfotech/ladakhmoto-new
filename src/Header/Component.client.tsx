@@ -133,7 +133,6 @@ export const HeaderClient: React.FC<{
         'mkdf-page-header',
         {
           headerMarginNone:
-            pathname?.includes('/ultimate-adventures') ||
             pathname?.includes('/bike-tours') ||
             pathname?.includes('/holiday-packages') ||
             pathname?.includes('/destinations') ||
@@ -141,7 +140,6 @@ export const HeaderClient: React.FC<{
             pathname?.includes('/posts'),
           headerMarginHome: pathname === '/' || pathname === '/home',
           headerMarginDefault: !(
-            pathname?.includes('/ultimate-adventures') ||
             pathname?.includes('/bike-tours') ||
             pathname?.includes('/holiday-packages') ||
             pathname?.includes('/destinations') ||

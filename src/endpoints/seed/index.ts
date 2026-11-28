@@ -23,7 +23,6 @@ const collectionsWithRelationships: CollectionSlug[] = [
   'bikingAdventures',
   'holidayPackages',
   'destinations',
-  'ultimateAdventures',
   'highlights',
   'hotels',
 ]

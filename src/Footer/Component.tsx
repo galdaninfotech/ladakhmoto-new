@@ -307,7 +307,7 @@ export async function Footer() {
                     <CMSLink
                       className="text-xs text-white/70 hover:text-accent transition-all duration-500 group-hover:pl-6 capitalize py-1 block"
                       label="Premium Adventures"
-                      url="/ultimate-adventures"
+                      url="/premium-adventures"
                     />
                   </div>
                 </li>

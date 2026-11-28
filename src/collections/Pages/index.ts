@@ -18,7 +18,6 @@ import { Gallery } from '../../blocks/Gallery/config'
 import { CompanyIntro } from '../../blocks/CompanyIntro/config'
 import { AdventureRides } from '../../blocks/AdventureRides/config'
 import { HolidayPackages } from '../../blocks/HolidayPackages/config'
-import { UltimateAdventuresBlock } from '../../blocks/UltimateAdventures/config'
 import { Team } from '../../blocks/Team/config'
 import { ContactForm } from '../../blocks/ContactForm/config'
 import { HotelsBlock } from '../../blocks/Hotels/config'
@@ -84,7 +83,7 @@ export const Pages: CollectionConfig<'pages'> = {
             {
               name: 'layout',
               type: 'blocks',
-              blocks: [CallToAction, Content, MediaBlock, Archive, FormBlock, ContentWithMedia, Gallery, CompanyIntro, DealOfTheDay, AdventureRides, HolidayPackages, UltimateAdventuresBlock, Team, ContactForm, HotelsBlock, HighlightsBlock],
+              blocks: [CallToAction, Content, MediaBlock, Archive, FormBlock, ContentWithMedia, Gallery, CompanyIntro, DealOfTheDay, AdventureRides, HolidayPackages, Team, ContactForm, HotelsBlock, HighlightsBlock],
               required: true,
               admin: {
                 initCollapsed: true,

@@ -13,7 +13,6 @@ import { Gallery } from '@/blocks/Gallery/Component';
 import { CompanyIntro } from '@/blocks/CompanyIntro/Component';
 import AdventureRidesComponent from '@/blocks/AdventureRides/Component';
 import HolidayPackagesComponent from '@/blocks/HolidayPackages/Component';
-import UltimateAdventuresComponent from '@/blocks/UltimateAdventures/Component';
 import TeamComponent from '@/blocks/Team/Component';
 import { ContactForm } from '@/blocks/ContactForm/Component';
 import HotelsComponent from '@/blocks/Hotels/Component';
@@ -31,7 +30,6 @@ const blockComponents = {
   companyIntro: CompanyIntro,
   adventureRides: AdventureRidesComponent,
   holidayPackages: HolidayPackagesComponent,
-  ultimateAdventuresBlock: UltimateAdventuresComponent,
   team: TeamComponent,
   contactForm: ContactForm,
   hotelsBlock: HotelsComponent,

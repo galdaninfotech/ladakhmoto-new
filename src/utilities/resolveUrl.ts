@@ -4,7 +4,6 @@ import type {
   BikingAdventure,
   HolidayPackage,
   Destination,
-  UltimateAdventure,
 } from '@/payload-types'
 import { BasePayload } from 'payload'
 import { cache } from 'react'
@@ -20,14 +19,12 @@ export type LinkField = {
       | 'bikingAdventures'
       | 'holidayPackages'
       | 'destinations'
-      | 'ultimateAdventures'
     value:
       | Page
       | Post
       | BikingAdventure
       | HolidayPackage
       | Destination
-      | UltimateAdventure
       | string
       | number
   } | null
@@ -51,7 +48,6 @@ const fetchFullDoc = cache(
       | BikingAdventure
       | HolidayPackage
       | Destination
-      | UltimateAdventure
       | string
       | number,
     relationTo:
@@ -59,11 +55,10 @@ const fetchFullDoc = cache(
       | 'posts'
       | 'bikingAdventures'
       | 'holidayPackages'
-      | 'destinations'
-      | 'ultimateAdventures',
+      | 'destinations',
     payload?: BasePayload,
   ): Promise<
-    Page | Post | BikingAdventure | HolidayPackage | Destination | UltimateAdventure | null
+    Page | Post | BikingAdventure | HolidayPackage | Destination | null
   > => {
     const id = typeof doc === 'object' && doc !== null && 'id' in doc ? doc.id : doc
 
@@ -122,7 +117,6 @@ export const resolveUrl = cache(
         | BikingAdventure
         | HolidayPackage
         | Destination
-        | UltimateAdventure
         | null = null
       if (isPartial && relationTo === 'pages') {
         fullDoc = await fetchFullDoc(doc, relationTo, payload)
@@ -141,8 +135,6 @@ export const resolveUrl = cache(
             path = `/holiday-packages/${docToUse.slug}`
           } else if (relationTo === 'destinations') {
             path = `/destinations/${docToUse.slug}`
-          } else if (relationTo === 'ultimateAdventures') {
-            path = `/ultimate-adventures/${docToUse.slug}`
           } else if (relationTo === 'pages') {
             if (
               'breadcrumbs' in docToUse &&

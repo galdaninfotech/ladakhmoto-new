@@ -219,9 +219,6 @@ export const seedMedia = async ({
     { path: 'public/images/hotels' },
     { path: 'public/images/destinations' },
 
-    { path: 'public/images/ultimate-adventures/ladakh-himalayan-adventure' },
-    { path: 'public/images/ultimate-adventures/ladakh-himalayan-grand-loop' },
-
     { path: 'public/images/bike-tours/leh-ladakh-adventure' },
     { path: 'public/images/bike-tours/ladakh-srinagar-with-umlingla' },
     { path: 'public/images/bike-tours/ladakh-with-umlingla' },

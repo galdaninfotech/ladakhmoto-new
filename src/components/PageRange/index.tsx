@@ -10,10 +10,6 @@ const defaultCollectionLabels = {
     plural: 'Posts',
     singular: 'Post',
   },
-  ultimateAdventures: {
-    plural: 'Ultimate Adventures',
-    singular: 'Ultimate Adventure',
-  },
    bikingAdventures: {
     plural: 'Biking Adventures',
     singular: 'Biking Adventure',

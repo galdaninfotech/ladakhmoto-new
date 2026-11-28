@@ -87,29 +87,6 @@ export const seedGlobals = async ({ payload, req, mediaMap }: { payload: Payload
           },
           {
             link: {
-              label: 'Ultimate Adventures',
-              url: '/ultimate-adventures',
-              type: 'custom',
-            },
-            subLinks: [
-              {
-                link: {
-                  label: 'Ladakh Himalayan Adventure',
-                  url: '/ultimate-adventures/ladakh-himalayan-adventure',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Ladakh Himalayan Grand Loop',
-                  url: '/ultimate-adventures/ladakh-himalayan-grand-loop',
-                  type: 'custom',
-                },
-              },
-            ],
-          },
-          {
-            link: {
               label: 'Biking Adventures',
               url: '/bike-tours',
               type: 'custom',
@@ -707,84 +684,6 @@ export const seedGlobals = async ({ payload, req, mediaMap }: { payload: Payload
           },
           {
             exclusion: 'Fuel for own Vehicle Option',
-          },
-          {
-            exclusion: 'Additional stays at any place except Itinerary will be chargeable.',
-          },
-          {
-            exclusion: 'Tips to driver, guide, hotel staff & representative.',
-          },
-          {
-            exclusion: 'Camera/video camera fee at monuments',
-          },
-        ],
-      },
-      context: req.context,
-    }),
-
-    payload.updateGlobal({
-      slug: 'inclusionExclusionUltimateAdventure',
-      data: {
-        inclusions: [
-          {
-            inclusion: 'Flight from Delhi To Leh, and Leh To Delhi'
-          },
-          {
-            inclusion: 'Royal Enfield Himalayan 452 Bike BSVI',
-          },
-          {
-            inclusion: 'Fuel for tour',
-          },
-          {
-            inclusion: 'Road Captain/Marshal',
-          },
-          {
-            inclusion: 'Experienced motor bike Mechanic during the trip',
-          },
-          {
-            inclusion:
-              'Sharing-based accommodation in Hotels/Resort/Guest houses',
-          },
-          {
-            inclusion: 'Breakfast + Dinner as per the tour Itinerary',
-          },
-          {
-            inclusion: 'Pangong, Nubra Permission Fees',
-          },
-          {
-            inclusion: 'Wildlife & Environmental Fees',
-          },
-          {
-            inclusion: 'Oxygen Cylinder, Oximeter & Basic First Aid Kit',
-          },
-
-          {
-            inclusion: 'Backup Vehicle to Carry Luggage',
-          },
-
-          {
-            inclusion: 'All tolls during the Leh Ladakh Bike Trip',
-          },
-          {
-            inclusion: 'Achievement Certificate',
-          },
-          {
-            inclusion: 'Memories of Life Time',
-          },
-        ],
-        exclusions: [
-          {
-            exclusion:
-              'Lunch is not included and any other meal than mentioned in the tour itinerary',
-          },
-          {
-            exclusion: 'Any insurance',
-          },
-          {
-            exclusion: 'Early check-in or late checkout rooms at any Guest House/Camps',
-          },
-          {
-            exclusion: 'Any entry fees or Personal Expenses',
           },
           {
             exclusion: 'Additional stays at any place except Itinerary will be chargeable.',

@@ -55,9 +55,6 @@ export const plugins: Plugin[] = [
       destinations: {
         enabled: true,
       },
-      ultimateAdventures: {
-        enabled: true,
-      },
     },
   }),
   */
