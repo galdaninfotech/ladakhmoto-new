@@ -2,11 +2,11 @@ import type { CollectionSlug, Payload, PayloadRequest } from 'payload'
 
 import { seedMedia } from './media/seed-media'
 import { seedBlogPosts } from './blog-posts/seed-blog-posts'
-import { seedBikingAdventurePosts } from './biking-adventure-posts/seed-biking-adventure-posts'
-import { seedUltimateAdventurePosts } from './ultimate-adventure-posts/seed-ultimate-adventure-posts'
+import { seedBikingAdventurePosts } from './biking-tours/seed-biking-tours-posts'
 import { seedHolidayPackagePosts } from './holiday-packages-posts/seed-holiday-package-posts'
 import { seedHolidayPackageRedirects } from './holiday-packages-posts/seed-holiday-package-redirects'
 import { seedDestinationPosts } from './destination-posts/seed-destination-posts'
+
 
 import { seedPages } from './pages/seed-pages'
 import { clearGlobals } from './globals/clear-globals'
@@ -201,7 +201,6 @@ export const seed = async ({
 
   await seedBlogPosts({ payload, req, mediaMap, demoAuthor, })
   await seedBikingAdventurePosts({ payload, req, mediaMap, demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap })
-  await seedUltimateAdventurePosts({ payload, req, mediaMap, demoAuthor, highlightsMap, hotelsMap, locationsMap })
   await seedHolidayPackagePosts({ payload, req, mediaMap, demoAuthor, highlightsMap, hotelsMap, locationsMap })
   await seedHolidayPackageRedirects({ payload, req })
   await seedDestinationPosts({ payload, req, mediaMap, demoAuthor })
