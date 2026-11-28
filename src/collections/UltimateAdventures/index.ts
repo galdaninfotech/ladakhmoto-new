@@ -80,6 +80,12 @@ export const UltimateAdventures: CollectionConfig<'ultimateAdventures'> = {
           label: 'Content',
           fields: [
             {
+              name: 'location',
+              type: 'relationship',
+              hasMany: true,
+              relationTo: 'locations',
+            },
+            {
               name: 'heroImage',
               type: 'upload',
               relationTo: 'media',

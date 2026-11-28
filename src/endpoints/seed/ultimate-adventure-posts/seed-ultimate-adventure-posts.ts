@@ -14,6 +14,7 @@ export const seedUltimateAdventurePosts = async ({
   demoAuthor,
   highlightsMap,
   hotelsMap,
+  locationsMap,
 }: {
   payload: Payload
   req: PayloadRequest
@@ -21,6 +22,7 @@ export const seedUltimateAdventurePosts = async ({
   demoAuthor: any
   highlightsMap: Record<string, any>
   hotelsMap: Record<string, any>
+  locationsMap: Record<string, any>
 }) => {
   payload.logger.info(`— Seeding ultimate adventure posts...`)
 
@@ -30,7 +32,7 @@ export const seedUltimateAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: ladakhHimalayanAdventure({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap }),
+    data: ladakhHimalayanAdventure({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, locationsMap }),
   })
 
   await payload.create({
@@ -38,6 +40,6 @@ export const seedUltimateAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: ladakhHimalayanGrandLoop({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap }),
+    data: ladakhHimalayanGrandLoop({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, locationsMap }),
   })
 }

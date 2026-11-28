@@ -10,17 +10,22 @@ export type PostArgs = {
     author: User
     highlightsMap?: Record<string, any>
     hotelsMap: Record<string, any>
+    locationsMap?: Record<string, any>
 }
 
 export const amazingLadakhTour: (args: PostArgs) => RequiredDataFromCollectionSlug<'holidayPackages'> = ({
     mediaMap,
     author,
     highlightsMap,
+    locationsMap,
 }) => {
     return {
         slug: "amazing-ladakh-tour",
         _status: 'published',
         authors: [author],
+        location: [
+            locationsMap?.['ladakh'],
+        ].filter(Boolean),
         heroImage: mediaMap['amazing-ladakh-tour-slide.webp'],
         overviewImage: mediaMap['amazing-ladakh-tour-overview-1.webp'],
         duration: "5N/6D",

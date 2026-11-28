@@ -14,6 +14,7 @@ import { seedGlobals } from './globals/seed-globals'
 import { seedHighlightPosts } from './highlight-posts/seed-highlight-posts'
 import { seedHotelPosts } from './hotels-posts/seed-hotel-posts'
 import { seedCategories } from './categories/seed-categories'
+import { seedLocations } from './locations/seed-locations'
 
 const collectionsWithRelationships: CollectionSlug[] = [
   'pages',
@@ -28,6 +29,7 @@ const collectionsWithRelationships: CollectionSlug[] = [
 ]
 const collectionsWithoutRelationships: CollectionSlug[] = [
   'categories',
+  'locations',
   'users',
   'media',
   'forms',
@@ -192,14 +194,15 @@ export const seed = async ({
   ])
 
   const { categoriesMap } = await seedCategories({ payload, req })
+  const { locationsMap } = await seedLocations({ payload, req })
 
   const { highlightsMap } = await seedHighlightPosts({ payload, req, mediaMap, demoAuthor })
   const { hotelsMap } = await seedHotelPosts({ payload, req, mediaMap, demoAuthor })
 
   await seedBlogPosts({ payload, req, mediaMap, demoAuthor, })
-  await seedBikingAdventurePosts({ payload, req, mediaMap, demoAuthor, highlightsMap, hotelsMap, categoriesMap })
-  await seedUltimateAdventurePosts({ payload, req, mediaMap, demoAuthor, highlightsMap, hotelsMap })
-  await seedHolidayPackagePosts({ payload, req, mediaMap, demoAuthor, highlightsMap, hotelsMap })
+  await seedBikingAdventurePosts({ payload, req, mediaMap, demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap })
+  await seedUltimateAdventurePosts({ payload, req, mediaMap, demoAuthor, highlightsMap, hotelsMap, locationsMap })
+  await seedHolidayPackagePosts({ payload, req, mediaMap, demoAuthor, highlightsMap, hotelsMap, locationsMap })
   await seedHolidayPackageRedirects({ payload, req })
   await seedDestinationPosts({ payload, req, mediaMap, demoAuthor })
 

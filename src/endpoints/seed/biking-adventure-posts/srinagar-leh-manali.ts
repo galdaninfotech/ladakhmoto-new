@@ -11,6 +11,7 @@ export type PostArgs = {
     highlightsMap?: Record<string, any>
     hotelsMap?: Record<string, any>
     categoriesMap?: Record<string, any>
+    locationsMap?: Record<string, any>
 }
 
 export const srinagarLehManali: (args: PostArgs) => RequiredDataFromCollectionSlug<'bikingAdventures'> = ({
@@ -19,11 +20,15 @@ export const srinagarLehManali: (args: PostArgs) => RequiredDataFromCollectionSl
     highlightsMap,
     hotelsMap,
     categoriesMap,
+    locationsMap,
 }) => {
     return {
         slug: "srinagar-leh-manali",
         _status: 'published',
         authors: [author],
+        location: [
+            locationsMap?.['ladakh'],
+        ].filter(Boolean),
         heroImage: mediaMap['srinagar-leh-manali-slide.webp'],
         overviewImage: mediaMap['srinagar-leh-manali-overview-1.webp'],
         duration: "9N/10D",

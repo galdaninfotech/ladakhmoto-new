@@ -16,6 +16,7 @@ export const seedHolidayPackagePosts = async ({
   demoAuthor,
   highlightsMap,
   hotelsMap,
+  locationsMap,
 }: {
   payload: Payload
   req: PayloadRequest
@@ -23,6 +24,7 @@ export const seedHolidayPackagePosts = async ({
   demoAuthor: any
   highlightsMap: Record<string, any>
   hotelsMap: Record<string, any>
+  locationsMap: Record<string, any>
 }) => {
   payload.logger.info(`— Seeding holiday package posts...`)
 
@@ -31,7 +33,7 @@ export const seedHolidayPackagePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: allLadakhTour({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap }),
+    data: allLadakhTour({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, locationsMap }),
   })
 
   await payload.create({
@@ -39,7 +41,7 @@ export const seedHolidayPackagePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: amazingLadakhTour({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap }),
+    data: amazingLadakhTour({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, locationsMap }),
   })
 
   await payload.create({
@@ -47,7 +49,7 @@ export const seedHolidayPackagePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: ladakhTourWithHanle({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap }),
+    data: ladakhTourWithHanle({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, locationsMap }),
   })
 
   await payload.create({
@@ -55,6 +57,6 @@ export const seedHolidayPackagePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: ladakhZanskarValley({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap }),
+    data: ladakhZanskarValley({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, locationsMap }),
   })
 }

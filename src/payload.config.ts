@@ -25,6 +25,7 @@ import { BikingAdventures } from './collections/BikingAdventures'
 import { HolidayPackages } from './collections/HolidayPackages'
 import { Destinations } from './collections/Destinations'
 import { Highlights } from './collections/Highlights'
+import { Locations } from './collections/Locations'
 
 import { LadakhMoto } from './LadakhMoto/config'
 import { SidebarBottom } from './globals/SidebarBottom/config'
@@ -204,6 +205,7 @@ export default buildConfig({
     Destinations,
     Highlights,
     Hotels,
+    Locations,
   ],
   globals: [
     Settings,

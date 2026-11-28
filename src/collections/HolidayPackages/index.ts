@@ -80,6 +80,12 @@ export const HolidayPackages: CollectionConfig<'holidayPackages'> = {
           label: 'Content',
           fields: [
             {
+              name: 'location',
+              type: 'relationship',
+              hasMany: true,
+              relationTo: 'locations',
+            },
+            {
               name: 'heroImage',
               type: 'upload',
               relationTo: 'media',

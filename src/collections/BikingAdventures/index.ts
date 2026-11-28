@@ -79,7 +79,12 @@ export const BikingAdventures: CollectionConfig<'bikingAdventures'> = {
         {
           label: 'Content',
           fields: [
-            
+            {
+              name: 'location',
+              type: 'relationship',
+              hasMany: true,
+              relationTo: 'locations',
+            },
             {
               name: 'heroImage',
               type: 'upload',

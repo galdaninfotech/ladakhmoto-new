@@ -10,6 +10,7 @@ export type PostArgs = {
     author: User
     highlightsMap?: Record<string, any>
     hotelsMap: Record<string, any>
+    locationsMap?: Record<string, any>
 }
 
 
@@ -17,11 +18,15 @@ export const ladakhZanskarValley: (args: PostArgs) => RequiredDataFromCollection
     mediaMap,
     author,
     highlightsMap,
+    locationsMap,
 }) => {
     return {
         slug: "ladakh-zanskar-valley",
         _status: 'published',
         authors: [author],
+        location: [
+            locationsMap?.['ladakh'],
+        ].filter(Boolean),
         heroImage: mediaMap['ladakh-zanskar-valley-slide.webp'],
         overviewImage: mediaMap['ladakh-zanskar-valley-overview-1.webp'],
         duration: "10N/11D",

@@ -78,6 +78,7 @@ export interface Config {
     destinations: Destination;
     highlights: Highlight;
     hotels: Hotel;
+    locations: Location;
     redirects: Redirect;
     forms: Form;
     'form-submissions': FormSubmission;
@@ -106,6 +107,7 @@ export interface Config {
     destinations: DestinationsSelect<false> | DestinationsSelect<true>;
     highlights: HighlightsSelect<false> | HighlightsSelect<true>;
     hotels: HotelsSelect<false> | HotelsSelect<true>;
+    locations: LocationsSelect<false> | LocationsSelect<true>;
     redirects: RedirectsSelect<false> | RedirectsSelect<true>;
     forms: FormsSelect<false> | FormsSelect<true>;
     'form-submissions': FormSubmissionsSelect<false> | FormSubmissionsSelect<true>;
@@ -1010,6 +1012,7 @@ export interface HighlightsBlock {
 export interface UltimateAdventure {
   id: number;
   title: string;
+  location?: (number | Location)[] | null;
   heroImage?: (number | null) | Media;
   homeImage?: (number | null) | Media;
   description: {
@@ -1132,6 +1135,19 @@ export interface UltimateAdventure {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "locations".
+ */
+export interface Location {
+  id: number;
+  title: string;
+  description?: string | null;
+  slug?: string | null;
+  slugLock?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "highlights".
  */
 export interface Highlight {
@@ -1225,6 +1241,7 @@ export interface Hotel {
 export interface BikingAdventure {
   id: number;
   title: string;
+  location?: (number | Location)[] | null;
   heroImage?: (number | null) | Media;
   homeImage?: (number | null) | Media;
   description: {
@@ -1352,6 +1369,7 @@ export interface BikingAdventure {
 export interface HolidayPackage {
   id: number;
   title: string;
+  location?: (number | Location)[] | null;
   heroImage?: (number | null) | Media;
   homeImage?: (number | null) | Media;
   description: {
@@ -1768,6 +1786,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'hotels';
         value: number | Hotel;
+      } | null)
+    | ({
+        relationTo: 'locations';
+        value: number | Location;
       } | null)
     | ({
         relationTo: 'redirects';
@@ -2283,6 +2305,7 @@ export interface UsersSelect<T extends boolean = true> {
  */
 export interface UltimateAdventuresSelect<T extends boolean = true> {
   title?: T;
+  location?: T;
   heroImage?: T;
   homeImage?: T;
   description?: T;
@@ -2377,6 +2400,7 @@ export interface UltimateAdventuresSelect<T extends boolean = true> {
  */
 export interface BikingAdventuresSelect<T extends boolean = true> {
   title?: T;
+  location?: T;
   heroImage?: T;
   homeImage?: T;
   description?: T;
@@ -2471,6 +2495,7 @@ export interface BikingAdventuresSelect<T extends boolean = true> {
  */
 export interface HolidayPackagesSelect<T extends boolean = true> {
   title?: T;
+  location?: T;
   heroImage?: T;
   homeImage?: T;
   description?: T;
@@ -2622,6 +2647,18 @@ export interface HotelsSelect<T extends boolean = true> {
         id?: T;
       };
   starRating?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "locations_select".
+ */
+export interface LocationsSelect<T extends boolean = true> {
+  title?: T;
+  description?: T;
+  slug?: T;
+  slugLock?: T;
   updatedAt?: T;
   createdAt?: T;
 }

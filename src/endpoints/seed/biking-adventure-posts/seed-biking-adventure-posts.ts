@@ -22,6 +22,7 @@ export const seedBikingAdventurePosts = async ({
   highlightsMap,
   hotelsMap,
   categoriesMap,
+  locationsMap,
 }: {
   payload: Payload
   req: PayloadRequest
@@ -30,6 +31,7 @@ export const seedBikingAdventurePosts = async ({
   highlightsMap: Record<string, any>
   hotelsMap: Record<string, any>
   categoriesMap: Record<string, any>
+  locationsMap: Record<string, any>
 }) => {
   payload.logger.info(`— Seeding biking adventure posts...`)
 
@@ -38,7 +40,7 @@ export const seedBikingAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: ladakhSrinagarWithUmlingla({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap }),
+    data: ladakhSrinagarWithUmlingla({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap }),
   })
 
   await payload.create({
@@ -46,7 +48,7 @@ export const seedBikingAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: ladakhWithUmlingla({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap }),
+    data: ladakhWithUmlingla({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap }),
   })
 
   await payload.create({
@@ -54,7 +56,7 @@ export const seedBikingAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: lehLadakhAdventure({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap }),
+    data: lehLadakhAdventure({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap }),
   })
 
   await payload.create({
@@ -62,7 +64,7 @@ export const seedBikingAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: lehLadakhWithTurtuk({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap }),
+    data: lehLadakhWithTurtuk({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap }),
   })
 
   await payload.create({
@@ -70,7 +72,7 @@ export const seedBikingAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: lehZanskarLeh({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap }),
+    data: lehZanskarLeh({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap }),
   })
 
   await payload.create({
@@ -78,7 +80,7 @@ export const seedBikingAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: manaliLehSrinagar({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap }),
+    data: manaliLehSrinagar({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap }),
   })
 
   await payload.create({
@@ -86,7 +88,7 @@ export const seedBikingAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: manaliLehWithUmlingla({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap }),
+    data: manaliLehWithUmlingla({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap }),
   })
 
   await payload.create({
@@ -94,7 +96,7 @@ export const seedBikingAdventurePosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: srinagarLehManali({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap }),
+    data: srinagarLehManali({ mediaMap, author: demoAuthor, highlightsMap, hotelsMap, categoriesMap, locationsMap }),
   })
 
 }
