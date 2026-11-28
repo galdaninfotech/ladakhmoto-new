@@ -85,6 +85,11 @@ export const UltimateAdventures: CollectionConfig<'ultimateAdventures'> = {
               relationTo: 'media',
             },
             {
+              name: 'homeImage',
+              type: 'upload',
+              relationTo: 'media',
+            },
+            {
               name: 'description',
               type: 'richText',
               editor: lexicalEditor({

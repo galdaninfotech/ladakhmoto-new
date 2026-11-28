@@ -11,6 +11,7 @@ import * as migration_20260710_034334_add_hotels_block_to_pages from './20260710
 import * as migration_20260710_044605_add_highlights_block_to_pages from './20260710_044605_add_highlights_block_to_pages';
 import * as migration_20260714_010351_add_deal_of_the_day_block from './20260714_010351_add_deal_of_the_day_block';
 import * as migration_20260811_045609_hotels_gallery from './20260811_045609_hotels_gallery';
+import * as migration_20261128_062505_add_home_iamge_to_all_tour_types from './20261128_062505_add_home_iamge_to_all_tour_types';
 
 export const migrations = [
   {
@@ -76,6 +77,11 @@ export const migrations = [
   {
     up: migration_20260811_045609_hotels_gallery.up,
     down: migration_20260811_045609_hotels_gallery.down,
-    name: '20260811_045609_hotels_gallery'
+    name: '20260811_045609_hotels_gallery',
+  },
+  {
+    up: migration_20261128_062505_add_home_iamge_to_all_tour_types.up,
+    down: migration_20261128_062505_add_home_iamge_to_all_tour_types.down,
+    name: '20261128_062505_add_home_iamge_to_all_tour_types'
   },
 ];

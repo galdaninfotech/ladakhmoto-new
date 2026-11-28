@@ -1011,6 +1011,7 @@ export interface UltimateAdventure {
   id: number;
   title: string;
   heroImage?: (number | null) | Media;
+  homeImage?: (number | null) | Media;
   description: {
     root: {
       type: string;
@@ -1225,6 +1226,7 @@ export interface BikingAdventure {
   id: number;
   title: string;
   heroImage?: (number | null) | Media;
+  homeImage?: (number | null) | Media;
   description: {
     root: {
       type: string;
@@ -1351,6 +1353,7 @@ export interface HolidayPackage {
   id: number;
   title: string;
   heroImage?: (number | null) | Media;
+  homeImage?: (number | null) | Media;
   description: {
     root: {
       type: string;
@@ -2281,6 +2284,7 @@ export interface UsersSelect<T extends boolean = true> {
 export interface UltimateAdventuresSelect<T extends boolean = true> {
   title?: T;
   heroImage?: T;
+  homeImage?: T;
   description?: T;
   highlights?: T;
   summary?: T;
@@ -2374,6 +2378,7 @@ export interface UltimateAdventuresSelect<T extends boolean = true> {
 export interface BikingAdventuresSelect<T extends boolean = true> {
   title?: T;
   heroImage?: T;
+  homeImage?: T;
   description?: T;
   highlights?: T;
   summary?: T;
@@ -2467,6 +2472,7 @@ export interface BikingAdventuresSelect<T extends boolean = true> {
 export interface HolidayPackagesSelect<T extends boolean = true> {
   title?: T;
   heroImage?: T;
+  homeImage?: T;
   description?: T;
   highlights?: T;
   summary?: T;

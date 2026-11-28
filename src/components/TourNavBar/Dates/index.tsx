@@ -41,8 +41,8 @@ export const Dates: React.FC<{
 
   return (
     <section id="dates" className="pt-6 mb-8">
-     <h2 className="mb-2 font-oswald uppercase text-foreground tracking-[2px] text-[1.25rem] font-normal leading-[1.5em] relative left-2.5 before:content-[''] before:bg-accent before:w-[5px] before:h-[18px] before:absolute before:bottom-[7px] before:-left-2.5">
-        Tour Departures
+     <h2 className="mb-2 font-oswald uppercase text-foreground tracking-[2px] text-[1.25rem] font-normal leading-[1.5em] relative left-2.5 before:content-[''] before:bg-accent before:w-[135px] before:h-[18px] before:absolute before:bottom-[7px] before:-left-2.5">
+        Fixed Tour Departures
       </h2>
 
       <Accordion type="single" collapsible defaultValue={defaultOpenItem} className="w-full">
@@ -124,7 +124,7 @@ export const Dates: React.FC<{
                     <LMHand className="text-lg leading-none text-accent" />
                     <ul className="note-list list-disc ml-5 space-y-1">
                       <li>Closing soon. Grab your seat with special discount</li>
-                      <li>If you are more than 7 person, we can arrange new slot.</li>
+                      <li>If you are more than 4 person, we can arrange new slot.</li>
                     </ul>
                   </div>
                 </AccordionContent>

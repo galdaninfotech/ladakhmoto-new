@@ -79,8 +79,14 @@ export const BikingAdventures: CollectionConfig<'bikingAdventures'> = {
         {
           label: 'Content',
           fields: [
+            
             {
               name: 'heroImage',
+              type: 'upload',
+              relationTo: 'media',
+            },
+            {
+              name: 'homeImage',
               type: 'upload',
               relationTo: 'media',
             },

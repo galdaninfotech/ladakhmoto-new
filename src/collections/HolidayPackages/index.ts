@@ -85,6 +85,11 @@ export const HolidayPackages: CollectionConfig<'holidayPackages'> = {
               relationTo: 'media',
             },
             {
+              name: 'homeImage',
+              type: 'upload',
+              relationTo: 'media',
+            },
+            {
               name: 'description',
               type: 'richText',
               editor: lexicalEditor({
