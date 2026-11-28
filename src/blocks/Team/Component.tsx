@@ -1,9 +1,14 @@
 import React from 'react'
 import { getPayload } from 'payload'
 import configPromise from '@payload-config'
+import type { TeamBlock as TeamBlockProps } from '@/payload-types'
 import { TeamCarousel } from './TeamCarousel'
 
-async function TeamComponent() {
+async function TeamComponent(props: TeamBlockProps) {
+  if (props.enabled !== true) {
+    return null
+  }
+
   const payload = await getPayload({ config: configPromise })
 
   const team = await payload.find({
