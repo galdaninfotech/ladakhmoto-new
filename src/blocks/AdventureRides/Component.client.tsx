@@ -47,7 +47,7 @@ export const AdventureRides: React.FC<{
   const formatCost = (cost?: string | number | null) => {
     if (!cost) return ''
     const val = typeof cost === 'string' ? parseFloat(cost) : cost
-    return isNaN(val) ? String(cost) : `₹ ${val.toLocaleString()}`
+    return isNaN(val) ? String(cost) : `$ ${val.toLocaleString()}`
   }
 
   // Helper to calculate saving percentage

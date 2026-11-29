@@ -296,7 +296,7 @@ export const ladakhTourWithHanle: (args: PostArgs) => RequiredDataFromCollection
             description:
                 "Leh to Leh | 930 km Trip  - Hotel, Meal, Transportation, Permit, Guide | All Ladakh Tour - including Khardong La, Nubra Valley, Pangong Lake, Hanle. 100% Travellers Satisfaction Guaranteed.",
             image: mediaMap['ladakh-tour-with-hanle-twitter.webp'],
-            title: "Ladakh Tour With Hanle - Tour package, Leh to Leh | 7N/8D, 930 km - @ ₹18,000/-",
+            title: "Ladakh Tour With Hanle - Tour package, Leh to Leh | 7N/8D, 930 km - @ $18,000/-",
         },
         relatedPosts: [],
         title: "Ladakh Tour With Hanle",

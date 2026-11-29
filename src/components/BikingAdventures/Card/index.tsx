@@ -41,7 +41,7 @@ export const Card: React.FC<{
                       className="object-cover"
                   />
                   <div className="absolute top-3 right-3 bg-primary text-primary-foreground text-sm font-semibold px-3 py-1 rounded shadow-md">
-                      ₹ {doc?.minCost} / pp
+                      $ {doc?.minCost} / pp
                   </div>
                   <div className="absolute bottom-0 left-1/2 w-[80%] -translate-x-1/2 bg-primary font-oswald text-primary-foreground text-sm py-2 text-center rounded-t shadow-lg">
                       {doc?.duration ? formatTourDuration(doc?.duration) : 'Duration unavailable'} &nbsp; | &nbsp; {doc?.startEndCity}
@@ -53,8 +53,8 @@ export const Card: React.FC<{
               </h3>
             <TourIcons isOverview={true} highestPeak={doc?.highestPeak} distance={doc?.distance} duration={doc?.duration} accommodation={doc?.accommodation} meal={doc?.meal} />
               <div className="text-xs text-muted-foreground my-2">
-                  Starting from <span className="line-through text-muted-foreground mr-1">₹ {doc?.cutOutCost}</span>
-                  <span className="text-primary font-semibold">₹ {doc?.minCost}</span>{' '}
+                  Starting from <span className="line-through text-muted-foreground mr-1">$ {doc?.cutOutCost}</span>
+                  <span className="text-primary font-semibold">$ {doc?.minCost}</span>{' '}
                   <span className="text-muted-foreground">per person</span>
               </div>
               <div className="flex gap-3">

@@ -259,7 +259,7 @@ export const amazingLadakhTour: (args: PostArgs) => RequiredDataFromCollectionSl
             description:
                 "Leh to Leh | 530 km Trip  - Hotel, Meal, Transportation, Permit, Guide | Amazing Ladakh Tour - including Khardong La, Nubra Valley, Pangong Lake. 100% Travellers Satisfaction Guaranteed.",
             image: mediaMap['amazing-ladakh-tour-twitter.webp'],
-            title: "Amazing Ladakh Tour - Tour Package, Leh to Leh | 5N/6D, 530 km - @ ₹12,500/-",
+            title: "Amazing Ladakh Tour - Tour Package, Leh to Leh | 5N/6D, 530 km - @ $12,500/-",
         },
         relatedPosts: [],
         title: "Amazing Ladakh Tour",

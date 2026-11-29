@@ -315,7 +315,7 @@ export const allLadakhTour: (args: PostArgs) => RequiredDataFromCollectionSlug<'
             description:
                 "Leh to Leh | 960 km Trip  - Hotel, Meal, Transportation, Permit, Guide | All Ladakh Tour - including Khardong La, Nubra Valley, Pangong Lake, Hanle & Tsomoriri Lake. 100% Travellers Satisfaction Guaranteed.",
             image: mediaMap['all-ladakh-tour-twitter.webp'],
-            title: "All Ladakh Tour - Tour Package, Leh to Leh | 8N/9D, 960 km - @ ₹20,000/-",
+            title: "All Ladakh Tour - Tour Package, Leh to Leh | 8N/9D, 960 km - @ $20,000/-",
         },
         relatedPosts: [],
         title: "All Ladakh Tour",

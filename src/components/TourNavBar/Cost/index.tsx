@@ -40,8 +40,8 @@ export const Cost = async (props: CostProps) => {
   const privateRoomUpgradeNum: number = Number(privateRoomUpgrade)
   const bikeUpgradeNum: number = Number(bikeUpgrade)
 
-  const locale = 'en-IN'
-  const currency = 'INR'
+  const locale = 'en-US'
+  const currency = 'USD'
 
   function capitalizeHyphenatedString(str: string | null | undefined) {
     if (str) {

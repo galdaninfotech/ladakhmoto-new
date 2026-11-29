@@ -2688,11 +2688,17 @@ export const seedGlobals = async ({
       data: {
         conditions: [
           {
-            condition: '5% GST applicable',
+            condition: "5% GST applicable"
           },
           {
-            condition: 'Slot booking amount is not refundable',
+            condition: "Slot booking amount is not refundable"
           },
+          {
+            condition: 'An additional 30% surcharge applies to international participants joining the tour.',
+          },
+          {
+            condition: 'All costs mentioned are on per-person basis.'
+          }
         ],
       },
       context: req.context,

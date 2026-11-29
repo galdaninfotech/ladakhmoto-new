@@ -41,7 +41,7 @@ export const Dates: React.FC<{
 
   return (
     <section id="dates" className="pt-6 mb-8">
-     <h2 className="mb-2 font-oswald uppercase text-foreground tracking-[2px] text-[1.25rem] font-normal leading-[1.5em] relative left-2.5 before:content-[''] before:bg-accent before:w-[135px] before:h-[18px] before:absolute before:bottom-[7px] before:-left-2.5">
+     <h2 className="mb-2 font-oswald uppercase text-foreground tracking-[2px] text-[1.25rem] font-normal leading-[1.5em] relative left-2.5 before:content-[''] before:bg-accent before:w-[5px] before:h-[18px] before:absolute before:bottom-[7px] before:-left-2.5">
         Fixed Tour Departures
       </h2>
 

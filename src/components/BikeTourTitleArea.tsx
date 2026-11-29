@@ -74,7 +74,7 @@ export default function BikeTourTitleArea({ post }: BikeTourTitleAreaProps) {
     post.startEndCity ? { label: 'Trip Route', value: post.startEndCity, icon: MapPin } : null,
   ].filter((item): item is NonNullable<typeof item> => Boolean(item))
 
-  const currencySymbol = '₹'
+  const currencySymbol = '$'
 
   // Helper to format cost nicely
   const formatCost = (cost?: string | number | null) => {

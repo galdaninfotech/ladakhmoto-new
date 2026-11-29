@@ -149,7 +149,7 @@ export const BikingAdventureCard: React.FC<{
                 Starting Price
               </span>
               <span className="font-oswald text-lg md:text-2xl font-bold text-foreground tracking-wide mt-0.5">
-                ₹ {minCost.toLocaleString()} <span className="font-sans text-[10px] text-muted-foreground font-normal">/ pp</span>
+                $ {minCost.toLocaleString()} <span className="font-sans text-[10px] text-muted-foreground font-normal">/ pp</span>
               </span>
             </div>
           )}

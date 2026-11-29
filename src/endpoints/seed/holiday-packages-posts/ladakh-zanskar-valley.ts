@@ -346,7 +346,7 @@ export const ladakhZanskarValley: (args: PostArgs) => RequiredDataFromCollection
             description:
                 "Leh to Leh | 1360 km trip  - Hotel, Meal, Transportation, Permit, Guide | All Ladakh Tour - including Leh, Kargil, Lamayuru, Padum, Phukthal monastery & Pangong Lake . 100% Travellers Satisfaction Guaranteed.",
             image: mediaMap['ladakh-zanskar-valley-twitter.webp'],
-            title: "Ladakh Zanskar Valley Tour - Tour package, Leh to Leh | 10N/11D, 1360 km - @ ₹18,200/-",
+            title: "Ladakh Zanskar Valley Tour - Tour package, Leh to Leh | 10N/11D, 1360 km - @ $18,200/-",
         },
         relatedPosts: [],
         title: "Ladakh Zanskar Valley",
