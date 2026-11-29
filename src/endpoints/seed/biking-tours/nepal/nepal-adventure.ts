@@ -31,10 +31,10 @@ export const nepalAdventure: (
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['nepal-adventure-overview.webp'],
         gallery: [
-            mediaMap['nepal-adventure-overview-gallery-1.webp'],
-            mediaMap['nepal-adventure-overview-gallery-2.webp'],
-            mediaMap['nepal-adventure-overview-gallery-3.webp'],
-            mediaMap['nepal-adventure-overview-gallery-4.webp'],
+            mediaMap['nepal-adventure-overview-gallery-image-1.webp'],
+            mediaMap['nepal-adventure-overview-gallery-image-2.webp'],
+            mediaMap['nepal-adventure-overview-gallery-image-3.webp'],
+            mediaMap['nepal-adventure-overview-gallery-image-4.webp'],
         ],
         overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=1wyENQv96A4_ISVclVFNnOO6H6MdHuE4&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
         overviewVideo: {
