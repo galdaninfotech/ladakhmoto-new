@@ -11,16 +11,11 @@ export type PostArgs = {
 export const fossilResort: (args: PostArgs) => RequiredDataFromCollectionSlug<'hotels'> = ({ mediaMap, author }) => {
   return {
     name: "Fossil Resort",
-    description: "Fossil Resort",
-    website: "fossilresort.com",
+    description: "Fossil Premium Resort in Nubra Valley offers a comfortable and relaxing stay surrounded by the stunning Himalayan landscapes. Featuring well-appointed rooms, modern amenities and warm hospitality, the resort provides a peaceful retreat for travellers exploring the beautiful Nubra Valley.",
+    website: "https://share.google/Iq2IODLXNW1CeN3h3",
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    gallery: [
-      {
-        image: mediaMap['fossil-resort.webp'],
-        caption: 'Fossil Resort',
-      },
-    ],
+    image: [mediaMap['fossil-resort-image-1.webp'], mediaMap['fossil-resort-image-2.webp']],
   }
 }

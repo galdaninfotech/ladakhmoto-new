@@ -11,16 +11,11 @@ export type PostArgs = {
 export const mandalchanHotel: (args: PostArgs) => RequiredDataFromCollectionSlug<'hotels'> = ({ mediaMap, author }) => {
   return {
     name: "Mandalchan Hotel",
-    description: "Mandalchan Hotel",
-    website: "mandalchanhotel",
+    description: "Hotel Mandalchan in Leh offers a comfortable and welcoming stay with cosy rooms and warm local hospitality. Set against the beautiful backdrop of the Ladakhi mountains, the hotel provides a relaxing atmosphere and a convenient base for travellers exploring Leh and its surrounding attractions.",
+    website: "https://share.google/k6Voy71Y2OZU3RX7L",
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    gallery: [
-      {
-        image: mediaMap['mandalchan-hotel.webp'],
-        caption: 'Mandalchan Hotel',
-      },
-    ],
+    image: [mediaMap['mandalchan-hotel-image-1.webp'], mediaMap['mandalchan-hotel-image-2.webp']],
   }
 }

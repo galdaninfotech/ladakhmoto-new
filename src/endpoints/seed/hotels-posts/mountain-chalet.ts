@@ -11,16 +11,11 @@ export type PostArgs = {
 export const mountainChalet: (args: PostArgs) => RequiredDataFromCollectionSlug<'hotels'> = ({ mediaMap, author }) => {
   return {
     name: "Mountain Chalet",
-    description: "Mountain Chalet",
-    website: "mountainchalet",
+    description: "Mountain Chalet offers a cosy and comfortable stay amidst the breathtaking landscapes of Ladakh. Surrounded by majestic mountains and natural beauty, it provides a peaceful retreat with warm hospitality, making it an ideal choice for travellers exploring the region.",
+    website: "https://share.google/QxNMRj8jINzdRmpJn",
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    gallery: [
-      {
-        image: mediaMap['mountain-chalet.webp'],
-        caption: 'Mountain Chalet',
-      },
-    ],
+    image: [mediaMap['mountain-chalet-image-1.webp'], mediaMap['mountain-chalet-image-2.webp']],
   }
 }
