@@ -11,7 +11,7 @@ export type PostArgs = {
 export const changLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
   return {
     title: 'Chang La Pass',
-    slug: 'chang-la-pass',
+    slug: 'changla-pass',
     _status: 'published',
     intro: {
       root: {
@@ -65,43 +65,43 @@ export const changLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'hi
     },
     gallery: [
       {
-        image: mediaMap['chang-la-pass-gallery-image-1.webp'],
+        image: mediaMap['changla-pass-gallery-image-1.webp'],
         caption: 'Chang La Pass Gallery Image 1',
       },
       {
-        image: mediaMap['chang-la-pass-gallery-image-2.webp'],
+        image: mediaMap['changla-pass-gallery-image-2.webp'],
         caption: 'Chang La Pass Gallery Image 2',
       },
       {
-        image: mediaMap['chang-la-pass-gallery-image-3.webp'],
+        image: mediaMap['changla-pass-gallery-image-3.webp'],
         caption: 'Chang La Pass Gallery Image 3',
       },
       {
-        image: mediaMap['chang-la-pass-gallery-image-4.webp'],
+        image: mediaMap['changla-pass-gallery-image-4.webp'],
         caption: 'Chang La Pass Gallery Image 4',
       },
       {
-        image: mediaMap['chang-la-pass-gallery-image-5.webp'],
+        image: mediaMap['changla-pass-gallery-image-5.webp'],
         caption: 'Chang La Pass Gallery Image 5',
       },
       {
-        image: mediaMap['chang-la-pass-gallery-image-6.webp'],
+        image: mediaMap['changla-pass-gallery-image-6.webp'],
         caption: 'Chang La Pass Gallery Image 6',
       },
       {
-        image: mediaMap['chang-la-pass-gallery-image-7.webp'],
+        image: mediaMap['changla-pass-gallery-image-7.webp'],
         caption: 'Chang La Pass Gallery Image 7',
       },
       {
-        image: mediaMap['chang-la-pass-gallery-image-8.webp'],
+        image: mediaMap['changla-pass-gallery-image-8.webp'],
         caption: 'Chang La Pass Gallery Image 8',
       },
       {
-        image: mediaMap['chang-la-pass-gallery-image-9.webp'],
+        image: mediaMap['changla-pass-gallery-image-9.webp'],
         caption: 'Chang La Pass Gallery Image 9',
       },
       {
-        image: mediaMap['chang-la-pass-gallery-image-10.webp'],
+        image: mediaMap['changla-pass-gallery-image-10.webp'],
         caption: 'Chang La Pass Gallery Image 10',
       },
     ],

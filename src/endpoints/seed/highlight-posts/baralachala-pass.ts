@@ -11,7 +11,7 @@ export type PostArgs = {
 export const baralachaLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
   return {
     title: 'Baralacha La Pass',
-    slug: 'baralacha-la-pass',
+    slug: 'baralachala-pass',
     _status: 'published',
     intro: {
       root: {
@@ -65,43 +65,43 @@ export const baralachaLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug
     },
     gallery: [
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-1.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-1.webp'],
         caption: 'Baralacha La Pass Gallery Image 1',
       },
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-2.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-2.webp'],
         caption: 'Baralacha La Pass Gallery Image 2',
       },
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-3.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-3.webp'],
         caption: 'Baralacha La Pass Gallery Image 3',
       },
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-4.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-4.webp'],
         caption: 'Baralacha La Pass Gallery Image 4',
       },
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-5.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-5.webp'],
         caption: 'Baralacha La Pass Gallery Image 5',
       },
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-6.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-6.webp'],
         caption: 'Baralacha La Pass Gallery Image 6',
       },
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-7.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-7.webp'],
         caption: 'Baralacha La Pass Gallery Image 7',
       },
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-8.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-8.webp'],
         caption: 'Baralacha La Pass Gallery Image 8',
       },
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-9.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-9.webp'],
         caption: 'Baralacha La Pass Gallery Image 9',
       },
       {
-        image: mediaMap['baralacha-la-pass-gallery-image-10.webp'],
+        image: mediaMap['baralachala-pass-gallery-image-10.webp'],
         caption: 'Baralacha La Pass Gallery Image 10',
       },
     ],

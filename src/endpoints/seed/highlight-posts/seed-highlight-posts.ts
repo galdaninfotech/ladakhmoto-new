@@ -5,8 +5,8 @@ import type { Payload, PayloadRequest } from 'payload'
 import { acclimatization } from './acclimatization'
 import { atalTunnel } from './atal-tunnel'
 import { baltiCulture } from './balti-culture'
-import { baralachaLaPass } from './baralacha-la-pass'
-import { changLaPass } from './chang-la-pass'
+import { baralachaLaPass } from './baralachala-pass'
+import { changLaPass } from './changla-pass'
 import { changthangPlateau } from './changthang-plateau'
 import { dalLake } from './dal-lake'
 import { diskitMonatery } from './diskit-monastery'
@@ -365,8 +365,8 @@ export const seedHighlightPosts = async ({
       'acclimatization': acclimatizationDoc,
       'atal-tunnel': atalTunnelDoc,
       'balti-culture': baltiCultureDoc,
-      'baralacha-la-pass': baralachaLaPassDoc,
-      'chang-la-pass': changLaPassDoc,
+      'baralachala-pass': baralachaLaPassDoc,
+      'changla-pass': changLaPassDoc,
       'changthang-plateau': changthangPlateauDoc,
       'dal-lake': dalLakeDoc,
       'diskit-monastery': diskitMonateryDoc,
