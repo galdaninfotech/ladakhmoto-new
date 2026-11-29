@@ -46,7 +46,7 @@ export const DealOfTheDay: Block = {
     {
       name: 'price',
       type: 'text',
-      label: 'Price (e.g. $15,500)',
+      label: 'Price (e.g. $2,500)',
     },
     {
       name: 'url',
