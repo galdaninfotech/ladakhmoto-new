@@ -219,20 +219,9 @@ export const seedMedia = async ({
     { path: 'public/images/hotels' },
     { path: 'public/images/destinations' },
 
-    { path: 'public/images/bike-tours/leh-ladakh-adventure' },
-    { path: 'public/images/bike-tours/ladakh-srinagar-with-umlingla' },
-    { path: 'public/images/bike-tours/ladakh-with-umlingla' },
-    { path: 'public/images/bike-tours/leh-ladakh-with-turtuk' },
-    { path: 'public/images/bike-tours/leh-zanskar-leh' },
-    { path: 'public/images/bike-tours/manali-leh-srinagar' },
-    { path: 'public/images/bike-tours/manali-leh-with-umlingla' },
-    { path: 'public/images/bike-tours/srinagar-leh-manali' },
+    { path: 'public/images/bike-tours' },
 
-
-    { path: 'public/images/holiday-packages/all-ladakh-tour' },
-    { path: 'public/images/holiday-packages/amazing-ladakh-tour' },
-    { path: 'public/images/holiday-packages/ladakh-tour-with-hanle' },
-    { path: 'public/images/holiday-packages/ladakh-zanskar-valley' },
+    { path: 'public/images/holiday-packages' },
 
   ];
 
