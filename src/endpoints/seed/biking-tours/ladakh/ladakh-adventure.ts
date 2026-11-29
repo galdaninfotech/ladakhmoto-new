@@ -134,7 +134,7 @@ export const ladakhAdventure: (
                 description:
                     'Today you embark on one of the most scenic flights in the world, soaring over the snow-capped Himalayan peaks to the town of Leh the capital of Ladakh. Ladakh is a high-altitude region, meaning the air is thinner and the climate cooler than most are used to. Upon arrival (3,500 meters), acclimatization is critical. Guests settle into a well-located hotel and receive advice on avoiding altitude sickness: stay hydrated, keep activity light, and eat small, frequent meals. Our staff provides a briefing on Ladakh\'s unique culture, geography, and local customs.',
                 overnight: 'Hotel in Leh',
-                hotel: hotelsMap?.['leh-plaza']?.id,
+                hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
             {
                 title: 'First Motorbike Ride: Hemis & Thiksey Monasteries',
@@ -155,7 +155,7 @@ export const ladakhAdventure: (
                 description:
                     'Start your day with a healthy breakfast, followed by a gentle motorbike ride. This short route is specifically designed for acclimatization-no strenuous activity, just smooth roads and stunning scenery. Visit Hemis Monastery, famed for its annual festivals and Buddhist culture, then explore Thiksey Monastery with its impressive 12-story structure and giant Maitreya Buddha statue. The ride allows guests to get familiar with their bikes and Himalayan roads. In the evening, stroll Leh\'s peaceful bazaar for souvenirs and enjoy Ladakhi food at a recommended restaurant.',
                 overnight: 'hotel in leh',
-                hotel: hotelsMap?.['leh-plaza']?.id,
+                hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
             {
                 title: 'Leh to Alchi, Temisgham Village',
@@ -329,7 +329,7 @@ export const ladakhAdventure: (
                 description:
                     'Retrace the route across scenic ridges, rivers, and remote villages. The journey is long but rewarding. Upon arrival in Leh, guests get time to rest, enjoy hot showers, and savor freshly cooked meals in a top-rated hotel.',
                 overnight: 'Hotel in Leh',
-                hotel: hotelsMap?.['leh-plaza']?.id,
+                hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
             {
                 title: 'Leisure in Leh',
@@ -347,7 +347,7 @@ export const ladakhAdventure: (
                 description:
                     'This no-ride day lets guests truly immerse in Leh\'s culture. Options include guided visits to Leh Palace, Namgyal Tsemo Fort, or the Hall of Fame military museum. Ladakhmoto offers Tibetan handicraft shopping tours and spa visits. Guests can consult with travel specialists for extra sightseeing, meditation classes, or photography walks.',
                 overnight: 'Hotel in Leh',
-                hotel: hotelsMap?.['leh-plaza']?.id,
+                hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
             {
                 title: 'Leh to Delhi (Flight)',
@@ -359,7 +359,7 @@ export const ladakhAdventure: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['ladakh-adventure-day14.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['Delhi-city']?.id,
+                    highlightsMap?.['delhi-city']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:

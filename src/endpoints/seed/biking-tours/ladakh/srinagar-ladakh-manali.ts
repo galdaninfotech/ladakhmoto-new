@@ -175,7 +175,7 @@ export const srinagarLadakhManali: (
                 description:
                     "After breakfast, head towards Leh, riding through stunning landscapes and crossing Namika La and Fotu La. The route offers breathtaking views of the mountains and valleys. Visit the ancient Lamayuru Monastery and the Magnetic Hill, known for its gravity-defying illusion. Arrive in Leh by evening.",
                 overnight: 'Hotel in Leh',
-                hotel: hotelsMap?.['leh-plaza']?.id,
+                hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
             {
                 title: 'Leh to Nubra valley via Khardongla Pass',
@@ -253,7 +253,7 @@ export const srinagarLadakhManali: (
                 description:
                     'The return trip to Leh may commence after breakfast, during which you will get to cross Changla Pass, one of the Highest passes and it is also possible to stop for some sightseeing including one of the best monasteries in Ladakh, Thiksey Monastery which is beautiful in its architecture style and its surrounding views. Proceed with riding back to Leh and this time you could opt for some rest and sightseeing for all the places that you might have left earlier.',
                 overnight: 'Hotel in Leh',
-                hotel: hotelsMap?.['leh-plaza']?.id,
+                hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
             {
                 title: 'Leh to Serchu',

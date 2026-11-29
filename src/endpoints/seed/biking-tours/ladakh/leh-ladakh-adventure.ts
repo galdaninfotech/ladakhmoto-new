@@ -135,7 +135,7 @@ export const lehLadakhAdventure: (
                 description:
                     'Today you embark on one of the most scenic flights in the world, soaring over the snow-capped Himalayan peaks to the town of Leh—the capital of Ladakh. Ladakh is a high-altitude region, meaning the air is thinner and the climate cooler than most are used to. Upon arrival (3,500 meters), acclimatization is critical. Guests settle into a well-located hotel and receive advice on avoiding altitude sickness: stay hydrated, keep activity light, and eat small, frequent meals. Our staff provides a briefing on Ladakh\'s unique culture, geography, and local customs.',
                 overnight: 'Hotel in Leh',
-                hotel: hotelsMap?.['leh-plaza']?.id,
+                hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
             {
                 title: 'Local sightseeing',
@@ -157,7 +157,7 @@ export const lehLadakhAdventure: (
                 description:
                     'Start your day with a healthy breakfast, followed by a gentle motorbike ride. This short route is specifically designed for acclimatization—no strenuous activity, just smooth roads and stunning scenery. Visit Hemis Monastery, famed for its annual festivals and Buddhist culture, then explore Thiksey Monastery with its impressive 12-story structure and giant Maitreya Buddha statue. The ride allows guests to get familiar with their bikes and Himalayan roads. In the evening, stroll Leh\'s peaceful bazaar for souvenirs and enjoy Ladakhi food at a recommended restaurant.',
                 overnight: 'Hotel in Leh',
-                hotel: hotelsMap?.['leh-plaza']?.id,
+                hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
             {
                 title: 'Leh to Nubra valley via Khardongla Pass',
@@ -292,7 +292,7 @@ export const lehLadakhAdventure: (
                 description:
                     'Ride from the stunning Tsomoriri Lake to Leh through the remote and spectacular landscapes of Puga Valley and Tso Kar Lake, a high-altitude salt lake surrounded by vast open plains and rugged mountains. Continue your journey across the mighty Tanglang La Pass, one of the highest motorable mountain passes in the region, before descending towards Leh. This unforgettable riding day combines dramatic Himalayan scenery, remote wilderness, and thrilling high-altitude roads.',
                 overnight: 'Hotel in Leh',
-                hotel: hotelsMap?.['leh-plaza']?.id,
+                hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
             {
                 title: 'Leh to Delhi (Flight)',
