@@ -1,12 +1,16 @@
-
-
-
-
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { Payload, PayloadRequest } from 'payload'
 import { getPageBySlug } from './utilities'
 
-export const seedGlobals = async ({ payload, req, mediaMap }: { payload: Payload; req: PayloadRequest, mediaMap: Record<string, any> }) => {
+export const seedGlobals = async ({
+  payload,
+  req,
+  mediaMap,
+}: {
+  payload: Payload
+  req: PayloadRequest
+  mediaMap: Record<string, any>
+}) => {
   payload.logger.info(`— Seeding globals...`)
 
   // Get pages for Links
@@ -86,69 +90,119 @@ export const seedGlobals = async ({ payload, req, mediaMap }: { payload: Payload
             ],
           },
           {
-            link: {
-              label: 'Biking Adventures',
-              url: '/bike-tours',
-              type: 'custom',
-            },
             subLinks: [
               {
                 link: {
-                  label: 'Leh Ladakh Adventure',
+                  type: 'custom',
+                  newTab: null,
                   url: '/bike-tours/leh-ladakh-adventure',
-                  type: 'custom',
+                  label: 'Ladakh',
                 },
+                subSubLinks: [
+                  {
+                    link: {
+                      type: 'custom',
+                      newTab: null,
+                      url: '/bike-tours/ladakh-adventure',
+                      label: 'ladakh-adventure',
+                    },
+                  },
+                  {
+                    link: {
+                      type: 'custom',
+                      newTab: null,
+                      url: '/bike-tours/ladakh-zanskar-adventure',
+                      label: 'Ladakh Zanskar Adventure',
+                    },
+                  },
+                  {
+                    link: {
+                      type: 'custom',
+                      newTab: null,
+                      url: '/bike-tours/leh-ladakh-adventure',
+                      label: 'Leh Ladakh Adventure',
+                    },
+                  },
+                  {
+                    link: {
+                      type: 'custom',
+                      newTab: null,
+                      url: '/bike-tours/manali-ladakh-srinagar',
+                      label: 'Manali Ladakh srinagar',
+                    },
+                  },
+                  {
+                    link: {
+                      type: 'custom',
+                      newTab: null,
+                      url: '/bike-tours/srinagar-ladakh-manali',
+                      label: 'Srinagar Ladakh Manali',
+                    },
+                  },
+                ],
               },
               {
                 link: {
-                  label: 'Leh Ladakh With Turtuk',
-                  url: '/bike-tours/leh-ladakh-with-turtuk',
                   type: 'custom',
+                  newTab: null,
+                  url: '/bike-tours',
+                  label: 'Nepal',
                 },
+                subSubLinks: [
+                  {
+                    link: {
+                      type: 'custom',
+                      newTab: null,
+                      url: '/bike-tours/nepal-adventure',
+                      label: 'Nepal Adventure',
+                    },
+                  },
+                ],
               },
               {
                 link: {
-                  label: 'Ladakh With Umlingla',
-                  url: '/bike-tours/ladakh-with-umlingla',
                   type: 'custom',
+                  newTab: null,
+                  url: '/bike-tours/',
+                  label: 'Bhutan',
                 },
+                subSubLinks: [
+                  {
+                    link: {
+                      type: 'custom',
+                      newTab: null,
+                      url: '/bike-tours/bhutan-adventure',
+                      label: 'Bhutan Adventure',
+                    },
+                  },
+                ],
               },
               {
                 link: {
-                  label: 'Manali Leh With Umlingla',
-                  url: '/bike-tours/manali-leh-with-umlingla',
                   type: 'custom',
+                  newTab: null,
+                  url: '/bike-tours',
+                  label: 'Rajasthan',
                 },
-              },
-              {
-                link: {
-                  label: 'Ladakh Srinagar With Umlingla',
-                  url: '/bike-tours/ladakh-srinagar-with-umlingla',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Manali Leh Srinagar',
-                  url: '/bike-tours/manali-leh-srinagar',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Srinagar Leh Manali',
-                  url: '/bike-tours/srinagar-leh-manali',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Leh Zanskar Leh',
-                  url: '/bike-tours/leh-zanskar-leh',
-                  type: 'custom',
-                },
+                subSubLinks: [
+                  {
+                    link: {
+                      type: 'custom',
+                      newTab: null,
+                      url: '/bike-tours/rajasthan-adventure',
+                      label: 'Rajasthan Adventure',
+                    },
+                  },
+                ],
               },
             ],
+
+            link: {
+              type: 'custom',
+              newTab: null,
+              url: '/bike-tours',
+              label: 'Journeys',
+            },
           },
           {
             link: {
@@ -2634,15 +2688,14 @@ export const seedGlobals = async ({ payload, req, mediaMap }: { payload: Payload
       data: {
         conditions: [
           {
-            condition: "5% GST applicable"
+            condition: '5% GST applicable',
           },
           {
-            condition: "Slot booking amount is not refundable"
-          }
+            condition: 'Slot booking amount is not refundable',
+          },
         ],
       },
       context: req.context,
     }),
-
   ])
 }
