@@ -464,6 +464,6 @@ export const ladakhAdventure: (
                 'Ladakh Adventure | 15 Day, 1420 km, 452cc BSVI @ $2000',
         },
         relatedPosts: [],
-        title: 'ladakh-adventure',
+        title: 'Ladakh Adventure',
     }
 }
