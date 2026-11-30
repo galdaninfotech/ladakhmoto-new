@@ -65,43 +65,43 @@ export const thikseyMonastery: (args: PostArgs) => RequiredDataFromCollectionSlu
     },
     gallery: [
       {
-        image: mediaMap['thiksey-gallery-image-1.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-1.webp'],
         caption: 'Thiksey Gallery Image 1',
       },
       {
-        image: mediaMap['thiksey-gallery-image-2.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-2.webp'],
         caption: 'Thiksey Gallery Image 2',
       },
       {
-        image: mediaMap['thiksey-gallery-image-3.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-3.webp'],
         caption: 'Thiksey Gallery Image 3',
       },
       {
-        image: mediaMap['thiksey-gallery-image-4.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-4.webp'],
         caption: 'Thiksey Gallery Image 4',
       },
       {
-        image: mediaMap['thiksey-gallery-image-5.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-5.webp'],
         caption: 'Thiksey Gallery Image 5',
       },
       {
-        image: mediaMap['thiksey-gallery-image-6.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-6.webp'],
         caption: 'Thiksey Gallery Image 6',
       },
       {
-        image: mediaMap['thiksey-gallery-image-7.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-7.webp'],
         caption: 'Thiksey Gallery Image 7',
       },
       {
-        image: mediaMap['thiksey-gallery-image-8.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-8.webp'],
         caption: 'Thiksey Gallery Image 8',
       },
       {
-        image: mediaMap['thiksey-gallery-image-9.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-9.webp'],
         caption: 'Thiksey Gallery Image 9',
       },
       {
-        image: mediaMap['thiksey-gallery-image-10.webp'],
+        image: mediaMap['thiksey-monastery-gallery-image-10.webp'],
         caption: 'Thiksey Gallery Image 10',
       },
     ],

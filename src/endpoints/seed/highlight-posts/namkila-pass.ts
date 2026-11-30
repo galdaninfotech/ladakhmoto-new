@@ -47,7 +47,7 @@ export const namkilaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'hi
             children: [
               {
                 type: 'text',
-                text: 'Namkila Pass, situated at an altitude of approximately 3,700 meters (12,140 ft), is one of the scenic mountain passes on the Srinagar–Leh Highway. Surrounded by rugged brown mountains and dramatic landscapes, the pass offers travelers spectacular views and marks an important transition into the heart of Ladakh.',
+                text: 'Namkila Pass, situated at an altitude of approximately 3,700 meters (12,140 ft), is one of the scenic mountain passes on the Srinagar-Leh Highway. Surrounded by rugged brown mountains and dramatic landscapes, the pass offers travelers spectacular views and marks an important transition into the heart of Ladakh.',
                 version: 1,
               },
             ],

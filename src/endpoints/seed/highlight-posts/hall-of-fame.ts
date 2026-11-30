@@ -8,7 +8,7 @@ export type PostArgs = {
   author: User
 }
 
-export const hallofFame: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
+export const hallOfFame: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
   return {
     title: 'Hall of Fame',
     slug: 'hall-of-fame',

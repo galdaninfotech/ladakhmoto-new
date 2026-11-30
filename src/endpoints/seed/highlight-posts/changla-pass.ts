@@ -8,9 +8,9 @@ export type PostArgs = {
   author: User
 }
 
-export const changLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
+export const changlaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
   return {
-    title: 'Chang La Pass',
+    title: 'Changla Pass',
     slug: 'changla-pass',
     _status: 'published',
     intro: {
@@ -47,7 +47,7 @@ export const changLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'hi
             children: [
               {
                 type: 'text',
-                text: 'Chang La Pass is one of the highest motorable mountain passes in the world, standing at an altitude of approximately 5,360 meters (17,590 ft). Located on the route to Pangong Lake, the pass offers spectacular views of snow-covered peaks, rugged Himalayan landscapes, and an unforgettable high-altitude adventure.',
+                text: 'Changla Pass is one of the highest motorable mountain passes in the world, standing at an altitude of approximately 5,360 meters (17,590 ft). Located on the route to Pangong Lake, the pass offers spectacular views of snow-covered peaks, rugged Himalayan landscapes, and an unforgettable high-altitude adventure.',
                 version: 1,
               },
             ],
@@ -66,43 +66,43 @@ export const changLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'hi
     gallery: [
       {
         image: mediaMap['changla-pass-gallery-image-1.webp'],
-        caption: 'Chang La Pass Gallery Image 1',
+        caption: 'Changla Pass Gallery Image 1',
       },
       {
         image: mediaMap['changla-pass-gallery-image-2.webp'],
-        caption: 'Chang La Pass Gallery Image 2',
+        caption: 'Changla Pass Gallery Image 2',
       },
       {
         image: mediaMap['changla-pass-gallery-image-3.webp'],
-        caption: 'Chang La Pass Gallery Image 3',
+        caption: 'Changla Pass Gallery Image 3',
       },
       {
         image: mediaMap['changla-pass-gallery-image-4.webp'],
-        caption: 'Chang La Pass Gallery Image 4',
+        caption: 'Changla Pass Gallery Image 4',
       },
       {
         image: mediaMap['changla-pass-gallery-image-5.webp'],
-        caption: 'Chang La Pass Gallery Image 5',
+        caption: 'Changla Pass Gallery Image 5',
       },
       {
         image: mediaMap['changla-pass-gallery-image-6.webp'],
-        caption: 'Chang La Pass Gallery Image 6',
+        caption: 'Changla Pass Gallery Image 6',
       },
       {
         image: mediaMap['changla-pass-gallery-image-7.webp'],
-        caption: 'Chang La Pass Gallery Image 7',
+        caption: 'Changla Pass Gallery Image 7',
       },
       {
         image: mediaMap['changla-pass-gallery-image-8.webp'],
-        caption: 'Chang La Pass Gallery Image 8',
+        caption: 'Changla Pass Gallery Image 8',
       },
       {
         image: mediaMap['changla-pass-gallery-image-9.webp'],
-        caption: 'Chang La Pass Gallery Image 9',
+        caption: 'Changla Pass Gallery Image 9',
       },
       {
         image: mediaMap['changla-pass-gallery-image-10.webp'],
-        caption: 'Chang La Pass Gallery Image 10',
+        caption: 'Changla Pass Gallery Image 10',
       },
     ],
   }

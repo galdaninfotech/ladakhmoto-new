@@ -8,7 +8,7 @@ export type PostArgs = {
   author: User
 }
 
-export const diskitMonatery: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
+export const diskitMonastery: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
   return {
     title: 'Diskit Monastery',
     slug: 'diskit-monastery',

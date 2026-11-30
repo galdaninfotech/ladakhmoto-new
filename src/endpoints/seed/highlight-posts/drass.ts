@@ -47,7 +47,7 @@ export const drass: (args: PostArgs) => RequiredDataFromCollectionSlug<'highligh
             children: [
               {
                 type: 'text',
-                text: 'Drass is a charming mountain town situated along the Srinagar–Leh Highway and is famously known as the second coldest inhabited place in the world. Surrounded by rugged mountains and beautiful valleys, it serves as an important gateway to Ladakh and offers a unique glimpse into life in one of the harshest climates on Earth.',
+                text: 'Drass is a charming mountain town situated along the Srinagar-Leh Highway and is famously known as the second coldest inhabited place in the world. Surrounded by rugged mountains and beautiful valleys, it serves as an important gateway to Ladakh and offers a unique glimpse into life in one of the harshest climates on Earth.',
                 version: 1,
               },
             ],

@@ -22,7 +22,7 @@ export const fotulaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'hig
             children: [
               {
                 type: 'text',
-                text: 'The highest point on the Srinagar–Leh Highway.',
+                text: 'The highest point on the Srinagar-Leh Highway.',
                 version: 1,
               },
             ],
@@ -47,7 +47,7 @@ export const fotulaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'hig
             children: [
               {
                 type: 'text',
-                text: 'Fotu La Pass is the highest point on the Srinagar–Leh Highway, standing at an elevation of around 4,108 meters (13,478 ft). Known for its panoramic vistas of the surrounding Himalayan ranges and winding roads, the pass provides a memorable experience for travelers journeying through Ladakh\'s breathtaking terrain.',
+                text: 'Fotu La Pass is the highest point on the Srinagar-Leh Highway, standing at an elevation of around 4,108 meters (13,478 ft). Known for its panoramic vistas of the surrounding Himalayan ranges and winding roads, the pass provides a memorable experience for travelers journeying through Ladakh\'s breathtaking terrain.',
                 version: 1,
               },
             ],

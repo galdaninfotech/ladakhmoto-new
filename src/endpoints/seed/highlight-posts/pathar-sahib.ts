@@ -47,7 +47,7 @@ export const patharSahib: (args: PostArgs) => RequiredDataFromCollectionSlug<'hi
             children: [
               {
                 type: 'text',
-                text: 'Gurudwara Pathar Sahib is a revered Sikh shrine located on the Leh–Kargil highway and is dedicated to Guru Nanak Dev Ji. According to local legend, a giant boulder bearing the imprint of Guru Nanak\'s body stands as a symbol of his divine powers. The peaceful atmosphere and spiritual significance make it an important pilgrimage site for visitors of all faiths.',
+                text: 'Gurudwara Pathar Sahib is a revered Sikh shrine located on the Leh-Kargil highway and is dedicated to Guru Nanak Dev Ji. According to local legend, a giant boulder bearing the imprint of Guru Nanak\'s body stands as a symbol of his divine powers. The peaceful atmosphere and spiritual significance make it an important pilgrimage site for visitors of all faiths.',
                 version: 1,
               },
             ],

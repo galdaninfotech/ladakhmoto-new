@@ -3,42 +3,68 @@
 import type { Payload, PayloadRequest } from 'payload'
 
 import { acclimatization } from './acclimatization'
+import { alchiMonastery } from './alchi-monastery'
+import { aryanValley } from './aryan-valley'
 import { atalTunnel } from './atal-tunnel'
 import { baltiCulture } from './balti-culture'
-import { baralachaLaPass } from './baralachala-pass'
-import { changLaPass } from './changla-pass'
+import { baralachalaPass } from './baralachala-pass'
+import { changlaPass } from './changla-pass'
 import { changthangPlateau } from './changthang-plateau'
 import { dalLake } from './dal-lake'
-import { diskitMonatery } from './diskit-monastery'
+import { delhiSightseeing } from './delhi-sightseeing'
+import { diskitMonastery } from './diskit-monastery'
+import { drangDrungGlacier } from './drang-drung-glacier'
 import { drass } from './drass'
+import { farewellDinner } from './farewell-dinner'
 import { fotulaPass } from './fotula-pass'
 import { gataLoops } from './gata-loops'
+import { gonboRangjon } from './gonbo-rangjon'
 import { hadimbaTemple } from './hadimba-temple'
-import { hallofFame } from './hall-of-fame'
+import { hallOfFame } from './hall-of-fame'
 import { hanleObservatory } from './hanle-observatory'
+import { hemisMonastery } from './hemis-monastery'
 import { hunderSandDunes } from './hunder-sand-dunes'
 import { indoPakBorderThang } from './indo-pak-border-thang'
 import { indusValley } from './indus-valley'
+import { jispa } from './jispa'
 import { kargilWarMemorial } from './kargil-war-memorial'
+import { karshaMonastery } from './karsha-monastery'
 import { keylong } from './keylong'
-import { khardongLaPass } from './khardong-la-pass'
+import { khardonglaPass } from './khardongla-pass'
 import { lamayuruMonastery } from './lamayuru-monastery'
 import { lehMarket } from './leh-market'
 import { lehPalace } from './leh-palace'
-import { magneticHill } from './magnetic-hill'
+import { magneticHill  } from './magnetic-hill'
 import { mallRoad } from './mall-road'
 import { mughalGardens } from './mughal-gardens'
 import { namkilaPass } from './namkila-pass'
+import { nerak } from './nerak'
+import { nomadicVillageKorzok } from './nomadic-village-korzok'
+import { padum } from './padum'
 import { pangongLake } from './pangong-lake'
 import { patharSahib } from './pathar-sahib'
+import { pensilaPass } from './pensila-pass'
+import { phuktalMonastery } from './phuktal-monastery'
+import { pugaValley } from './puga-valley'
+import { ranchoSchool } from './rancho-school'
 import { remoteVillageHanle } from './remote-village-hanle'
+import { sangam } from './sangam'
 import { shantiStupa } from './shanti-stupa'
+import { sheyPalace } from './shey-palace'
+import { shinkulaPass } from './shinkula-pass'
 import { shyokRiver } from './shyok-river'
 import { sonmarg } from './sonmarg'
+import { stongdeyMonastery } from './stongdey-monastery'
+import { suruValley } from './suru-valley'
 import { taglanglaPass } from './taglangla-pass'
+import { temisghamVillage } from './temisgham-village'
 import { thikseyMonastery } from './thiksey-monastery'
+import { tsokarLake } from './tsokar-lake'
+import { tsomoririLake } from './tsomoriri-lake'
 import { turtukVillage } from './turtuk-village'
 import { umlinglaPass } from './umlingla-pass'
+import { zangla } from './zangla'
+import { zanskarRiver } from './zanskar-river'
 import { zojilaPass } from './zojila-pass'
 
 
@@ -64,6 +90,22 @@ export const seedHighlightPosts = async ({
   })
 
 
+  const alchiMonasteryDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: alchiMonastery({ mediaMap, author: demoAuthor }),
+  })
+
+  const aryanValleyDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: aryanValley({ mediaMap, author: demoAuthor }),
+  })
+
   const atalTunnelDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
@@ -80,20 +122,20 @@ export const seedHighlightPosts = async ({
     data: baltiCulture({ mediaMap, author: demoAuthor }),
   })
 
-  const baralachaLaPassDoc = await payload.create({
+  const baralachalaPassDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
     draft: false,
     context: req.context,
-    data: baralachaLaPass({ mediaMap, author: demoAuthor }),
+    data: baralachalaPass({ mediaMap, author: demoAuthor }),
   })
 
-  const changLaPassDoc = await payload.create({
+  const changlaPassDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
     draft: false,
     context: req.context,
-    data: changLaPass({ mediaMap, author: demoAuthor }),
+    data: changlaPass({ mediaMap, author: demoAuthor }),
   })
 
   const changthangPlateauDoc = await payload.create({
@@ -112,12 +154,28 @@ export const seedHighlightPosts = async ({
     data: dalLake({ mediaMap, author: demoAuthor }),
   })
 
-  const diskitMonateryDoc = await payload.create({
+  const delhiSightseeingDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
     draft: false,
     context: req.context,
-    data: diskitMonatery({ mediaMap, author: demoAuthor }),
+    data: delhiSightseeing({ mediaMap, author: demoAuthor }),
+  })
+
+  const diskitMonasteryDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: diskitMonastery({ mediaMap, author: demoAuthor }),
+  })
+
+  const drangDrungGlacierDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: drangDrungGlacier({ mediaMap, author: demoAuthor }),
   })
 
   const drassDoc = await payload.create({
@@ -126,6 +184,14 @@ export const seedHighlightPosts = async ({
     draft: false,
     context: req.context,
     data: drass({ mediaMap, author: demoAuthor }),
+  })
+
+  const farewellDinnerDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: farewellDinner({ mediaMap, author: demoAuthor }),
   })
 
   const fotulaPassDoc = await payload.create({
@@ -144,6 +210,14 @@ export const seedHighlightPosts = async ({
     data: gataLoops({ mediaMap, author: demoAuthor }),
   })
 
+  const gonboRangjonDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: gonboRangjon({ mediaMap, author: demoAuthor }),
+  })
+
   const hadimbaTempleDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
@@ -152,12 +226,12 @@ export const seedHighlightPosts = async ({
     data: hadimbaTemple({ mediaMap, author: demoAuthor }),
   })
 
-  const hallofFameDoc = await payload.create({
+  const hallOfFameDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
     draft: false,
     context: req.context,
-    data: hallofFame({ mediaMap, author: demoAuthor }),
+    data: hallOfFame({ mediaMap, author: demoAuthor }),
   })
 
   const hanleObservatoryDoc = await payload.create({
@@ -176,6 +250,14 @@ export const seedHighlightPosts = async ({
     data: hunderSandDunes({ mediaMap, author: demoAuthor }),
   })
 
+  const hemisMonasteryDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: hemisMonastery({ mediaMap, author: demoAuthor }),
+  })
+
   const indoPakBorderThangDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
@@ -192,12 +274,28 @@ export const seedHighlightPosts = async ({
     data: indusValley({ mediaMap, author: demoAuthor }),
   })
 
+  const jispaDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: jispa({ mediaMap, author: demoAuthor }),
+  })
+
   const kargilWarMemorialDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
     draft: false,
     context: req.context,
     data: kargilWarMemorial({ mediaMap, author: demoAuthor }),
+  })
+
+  const karshaMonasteryDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: karshaMonastery({ mediaMap, author: demoAuthor }),
   })
 
   const keylongDoc = await payload.create({
@@ -208,12 +306,12 @@ export const seedHighlightPosts = async ({
     data: keylong({ mediaMap, author: demoAuthor }),
   })
 
-  const khardongLaPassDoc = await payload.create({
+  const khardonglaPassDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
     draft: false,
     context: req.context,
-    data: khardongLaPass({ mediaMap, author: demoAuthor }),
+    data: khardonglaPass({ mediaMap, author: demoAuthor }),
   })
 
   const lamayuruMonasteryDoc = await payload.create({
@@ -272,6 +370,30 @@ export const seedHighlightPosts = async ({
     data: namkilaPass({ mediaMap, author: demoAuthor }),
   })
 
+  const nerakDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: nerak({ mediaMap, author: demoAuthor }),
+  })
+
+  const nomadicVillageKorzokDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: nomadicVillageKorzok({ mediaMap, author: demoAuthor }),
+  })
+
+  const padumDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: padum({ mediaMap, author: demoAuthor }),
+  })
+
   const pangongLakeDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
@@ -288,6 +410,38 @@ export const seedHighlightPosts = async ({
     data: patharSahib({ mediaMap, author: demoAuthor }),
   })
 
+  const pensilaPassDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: pensilaPass({ mediaMap, author: demoAuthor }),
+  })
+
+  const phuktalMonasteryDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: phuktalMonastery({ mediaMap, author: demoAuthor }),
+  })
+
+  const pugaValleyDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: pugaValley({ mediaMap, author: demoAuthor }),
+  })
+
+  const ranchoSchoolDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: ranchoSchool({ mediaMap, author: demoAuthor }),
+  })
+
   const remoteVillageHanleDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
@@ -296,12 +450,36 @@ export const seedHighlightPosts = async ({
     data: remoteVillageHanle({ mediaMap, author: demoAuthor }),
   })
 
+  const sangamDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: sangam({ mediaMap, author: demoAuthor }),
+  })
+
   const shantiStupaDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
     draft: false,
     context: req.context,
     data: shantiStupa({ mediaMap, author: demoAuthor }),
+  })
+
+  const sheyPalaceDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: sheyPalace({ mediaMap, author: demoAuthor }),
+  })
+
+  const shinkulaPassDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: shinkulaPass({ mediaMap, author: demoAuthor }),
   })
 
   const shyokRiverDoc = await payload.create({
@@ -320,6 +498,22 @@ export const seedHighlightPosts = async ({
     data: sonmarg({ mediaMap, author: demoAuthor }),
   })
 
+  const stongdeyMonasteryDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: stongdeyMonastery({ mediaMap, author: demoAuthor }),
+  })
+
+  const suruValleyDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: suruValley({ mediaMap, author: demoAuthor }),
+  })
+
   const taglanglaPassDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
@@ -328,12 +522,36 @@ export const seedHighlightPosts = async ({
     data: taglanglaPass({ mediaMap, author: demoAuthor }),
   })
 
+  const temisghamVillageDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: temisghamVillage({ mediaMap, author: demoAuthor }),
+  })
+
   const thikseyMonasteryDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
     draft: false,
     context: req.context,
     data: thikseyMonastery({ mediaMap, author: demoAuthor }),
+  })
+
+  const tsokarLakeDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: tsokarLake({ mediaMap, author: demoAuthor }),
+  })
+
+  const tsomoririLakeDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: tsomoririLake({ mediaMap, author: demoAuthor }),
   })
 
   const turtukVillageDoc = await payload.create({
@@ -352,6 +570,22 @@ export const seedHighlightPosts = async ({
     data: umlinglaPass({ mediaMap, author: demoAuthor }),
   })
 
+  const zanglaDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: zangla({ mediaMap, author: demoAuthor }),
+  })
+
+  const zanskarRiverDoc = await payload.create({
+    collection: 'highlights',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: zanskarRiver({ mediaMap, author: demoAuthor }),
+  })
+
   const zojilaPassDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
@@ -360,30 +594,38 @@ export const seedHighlightPosts = async ({
     data: zojilaPass({ mediaMap, author: demoAuthor }),
   })
 
+
   return {
     highlightsMap: {
       'acclimatization': acclimatizationDoc,
+      'alchi-monastery': alchiMonasteryDoc,
+      'aryan-valley': aryanValleyDoc,
       'atal-tunnel': atalTunnelDoc,
       'balti-culture': baltiCultureDoc,
-      'baralachala-pass': baralachaLaPassDoc,
-      'changla-pass': changLaPassDoc,
+      'baralachala-pass': baralachalaPassDoc,
+      'changla-pass': changlaPassDoc,
       'changthang-plateau': changthangPlateauDoc,
       'dal-lake': dalLakeDoc,
-      'diskit-monastery': diskitMonateryDoc,
-      'diskit-monatery': diskitMonateryDoc,
+      'delhi-sightseeing': delhiSightseeingDoc,
+      'diskit-monastery': diskitMonasteryDoc,
+      'drang-drung-glacier': drangDrungGlacierDoc,
       'drass': drassDoc,
+      'farewell-dinner': farewellDinnerDoc,
       'fotula-pass': fotulaPassDoc,
       'gata-loops': gataLoopsDoc,
+      'gonbo-rangjon': gonboRangjonDoc,
       'hadimba-temple': hadimbaTempleDoc,
-      'hall-of-fame': hallofFameDoc,
+      'hall-of-fame': hallOfFameDoc,
       'hanle-observatory': hanleObservatoryDoc,
+      'hemis-monastery': hemisMonasteryDoc,
       'hunder-sand-dunes': hunderSandDunesDoc,
       'indo-pak-border-thang': indoPakBorderThangDoc,
       'indus-valley': indusValleyDoc,
+      'jispa': jispaDoc,
       'kargil-war-memorial': kargilWarMemorialDoc,
+      'karsha-monastery': karshaMonasteryDoc,
       'keylong': keylongDoc,
-      'khardong-la-pass': khardongLaPassDoc,
-      'khardung-la-pass': khardongLaPassDoc,
+      'khardongla-pass': khardonglaPassDoc,
       'lamayuru-monastery': lamayuruMonasteryDoc,
       'leh-market': lehMarketDoc,
       'leh-palace': lehPalaceDoc,
@@ -391,18 +633,34 @@ export const seedHighlightPosts = async ({
       'mall-road': mallRoadDoc,
       'mughal-gardens': mughalGardensDoc,
       'namkila-pass': namkilaPassDoc,
+      'nerak': nerakDoc,
+      'nomadic-village-korzok': nomadicVillageKorzokDoc,
+      'padum': padumDoc,
       'pangong-lake': pangongLakeDoc,
       'pathar-sahib': patharSahibDoc,
+      'pensila-pass': pensilaPassDoc,
+      'phuktal-monastery': phuktalMonasteryDoc,
+      'puga-valley': pugaValleyDoc,
+      'rancho-school': ranchoSchoolDoc,
       'remote-village-hanle': remoteVillageHanleDoc,
+      'sangam': sangamDoc,
       'shanti-stupa': shantiStupaDoc,
+      'shey-palace': sheyPalaceDoc,
+      'shinkula-pass': shinkulaPassDoc,
       'shyok-river': shyokRiverDoc,
       'sonmarg': sonmargDoc,
+      'stongdey-monastery': stongdeyMonasteryDoc,
+      'suru-valley': suruValleyDoc,
       'taglangla-pass': taglanglaPassDoc,
+      'temisgham-village': temisghamVillageDoc,
       'thiksey-monastery': thikseyMonasteryDoc,
+      'tsokar-lake': tsokarLakeDoc,
+      'tsomoriri-lake': tsomoririLakeDoc,
       'turtuk-village': turtukVillageDoc,
       'umlingla-pass': umlinglaPassDoc,
-      'umling-la-pass': umlinglaPassDoc,
+      'zangla': zanglaDoc,
+      'zanskar-river': zanskarRiverDoc,
       'zojila-pass': zojilaPassDoc,
-    },
+    }
   }
 }

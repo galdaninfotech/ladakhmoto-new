@@ -47,7 +47,7 @@ export const gataLoops: (args: PostArgs) => RequiredDataFromCollectionSlug<'high
             children: [
               {
                 type: 'text',
-                text: 'The Gata Loops are a series of 21 hairpin bends that wind their way up the mountains between Sarchu and Nakee La Pass. Famous among road trippers and motorcyclists, these sharp switchbacks provide stunning panoramic views of the surrounding valleys and barren mountains, making them one of the most iconic and exciting sections of the Manali–Leh Highway.',
+                text: 'The Gata Loops are a series of 21 hairpin bends that wind their way up the mountains between Sarchu and Nakee La Pass. Famous among road trippers and motorcyclists, these sharp switchbacks provide stunning panoramic views of the surrounding valleys and barren mountains, making them one of the most iconic and exciting sections of the Manali-Leh Highway.',
                 version: 1,
               },
             ],

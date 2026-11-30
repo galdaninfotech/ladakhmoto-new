@@ -8,9 +8,9 @@ export type PostArgs = {
   author: User
 }
 
-export const baralachaLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
+export const baralachalaPass: (args: PostArgs) => RequiredDataFromCollectionSlug<'highlights'> = ({ mediaMap, author }) => {
   return {
-    title: 'Baralacha La Pass',
+    title: 'Baralachala Pass',
     slug: 'baralachala-pass',
     _status: 'published',
     intro: {
@@ -47,7 +47,7 @@ export const baralachaLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug
             children: [
               {
                 type: 'text',
-                text: 'Baralacha La Pass is a high-altitude mountain pass situated at approximately 4,890 meters (16,040 ft) on the Manali–Leh Highway. Surrounded by rugged peaks, glaciers, and pristine mountain scenery, the pass is a favorite among adventure travelers and serves as a gateway between the Lahaul region and the vast landscapes of Ladakh.',
+                text: 'Baralachala Pass is a high-altitude mountain pass situated at approximately 4,890 meters (16,040 ft) on the Manali-Leh Highway. Surrounded by rugged peaks, glaciers, and pristine mountain scenery, the pass is a favorite among adventure travelers and serves as a gateway between the Lahaul region and the vast landscapes of Ladakh.',
                 version: 1,
               },
             ],
@@ -66,43 +66,43 @@ export const baralachaLaPass: (args: PostArgs) => RequiredDataFromCollectionSlug
     gallery: [
       {
         image: mediaMap['baralachala-pass-gallery-image-1.webp'],
-        caption: 'Baralacha La Pass Gallery Image 1',
+        caption: 'Baralachala Pass Gallery Image 1',
       },
       {
         image: mediaMap['baralachala-pass-gallery-image-2.webp'],
-        caption: 'Baralacha La Pass Gallery Image 2',
+        caption: 'Baralachala Pass Gallery Image 2',
       },
       {
         image: mediaMap['baralachala-pass-gallery-image-3.webp'],
-        caption: 'Baralacha La Pass Gallery Image 3',
+        caption: 'Baralachala Pass Gallery Image 3',
       },
       {
         image: mediaMap['baralachala-pass-gallery-image-4.webp'],
-        caption: 'Baralacha La Pass Gallery Image 4',
+        caption: 'Baralachala Pass Gallery Image 4',
       },
       {
         image: mediaMap['baralachala-pass-gallery-image-5.webp'],
-        caption: 'Baralacha La Pass Gallery Image 5',
+        caption: 'Baralachala Pass Gallery Image 5',
       },
       {
         image: mediaMap['baralachala-pass-gallery-image-6.webp'],
-        caption: 'Baralacha La Pass Gallery Image 6',
+        caption: 'Baralachala Pass Gallery Image 6',
       },
       {
         image: mediaMap['baralachala-pass-gallery-image-7.webp'],
-        caption: 'Baralacha La Pass Gallery Image 7',
+        caption: 'Baralachala Pass Gallery Image 7',
       },
       {
         image: mediaMap['baralachala-pass-gallery-image-8.webp'],
-        caption: 'Baralacha La Pass Gallery Image 8',
+        caption: 'Baralachala Pass Gallery Image 8',
       },
       {
         image: mediaMap['baralachala-pass-gallery-image-9.webp'],
-        caption: 'Baralacha La Pass Gallery Image 9',
+        caption: 'Baralachala Pass Gallery Image 9',
       },
       {
         image: mediaMap['baralachala-pass-gallery-image-10.webp'],
-        caption: 'Baralacha La Pass Gallery Image 10',
+        caption: 'Baralachala Pass Gallery Image 10',
       },
     ],
   }
