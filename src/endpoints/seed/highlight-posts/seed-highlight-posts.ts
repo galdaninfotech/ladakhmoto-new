@@ -74,10 +74,8 @@ import { lehPalace } from './leh-palace'
 import { magneticHill } from './magnetic-hill'
 import { mallRoad } from './mall-road'
 import { mandawaTownWalk } from './mandawa-town-walk'
-import { mangdeChhuGorgeViews } from './mangde-chhu-gorge-views'
 import { mehrangarhFort } from './mehrangarh-fort'
 import { memorialChortens } from './memorial-chortens'
-import { moChhuPhoChhuRivers } from './mo-chhu-pho-chhu-rivers'
 import { motithangTakinPreserve } from './motithang-takin-preserve'
 import { mughalGardens } from './mughal-gardens'
 import { muktinathTemple } from './muktinath-temple'
@@ -90,7 +88,6 @@ import { nuwakotFort } from './nuwakot-fort'
 import { offroading } from './offroading'
 import { padum } from './padum'
 import { pangongLake } from './pangong-lake'
-import { paroDzong } from './paro-dzong'
 import { paroInternationalAirport } from './paro-international-airport'
 import { patharSahib } from './pathar-sahib'
 import { pelelaPass } from './pelela-pass'
@@ -734,14 +731,6 @@ export const seedHighlightPosts = async ({
     data: mandawaTownWalk({ mediaMap, author: demoAuthor }),
   })
 
-  const mangdeChhuGorgeViewsDoc = await payload.create({
-    collection: 'highlights',
-    depth: 0,
-    draft: false,
-    context: req.context,
-    data: mangdeChhuGorgeViews({ mediaMap, author: demoAuthor }),
-  })
-
   const mehrangarhFortDoc = await payload.create({
     collection: 'highlights',
     depth: 0,
@@ -756,14 +745,6 @@ export const seedHighlightPosts = async ({
     draft: false,
     context: req.context,
     data: memorialChortens({ mediaMap, author: demoAuthor }),
-  })
-
-  const moChhuPhoChhuRiversDoc = await payload.create({
-    collection: 'highlights',
-    depth: 0,
-    draft: false,
-    context: req.context,
-    data: moChhuPhoChhuRivers({ mediaMap, author: demoAuthor }),
   })
 
   const motithangTakinPreserveDoc = await payload.create({
@@ -860,14 +841,6 @@ export const seedHighlightPosts = async ({
     draft: false,
     context: req.context,
     data: pangongLake({ mediaMap, author: demoAuthor }),
-  })
-
-  const paroDzongDoc = await payload.create({
-    collection: 'highlights',
-    depth: 0,
-    draft: false,
-    context: req.context,
-    data: paroDzong({ mediaMap, author: demoAuthor }),
   })
 
   const paroInternationalAirportDoc = await payload.create({
@@ -1305,10 +1278,8 @@ export const seedHighlightPosts = async ({
       'magnetic-hill': magneticHillDoc,
       'mall-road': mallRoadDoc,
       'mandawa-town-walk': mandawaTownWalkDoc,
-      'mangde-chhu-gorge-views': mangdeChhuGorgeViewsDoc,
       'mehrangarh-fort': mehrangarhFortDoc,
       'memorial-chortens': memorialChortensDoc,
-      'mo-chhu-pho-chhu-rivers': moChhuPhoChhuRiversDoc,
       'motithang-takin-preserve': motithangTakinPreserveDoc,
       'mughal-gardens': mughalGardensDoc,
       'muktinath-temple': muktinathTempleDoc,
@@ -1321,7 +1292,6 @@ export const seedHighlightPosts = async ({
       'offroading': offroadingDoc,
       'padum': padumDoc,
       'pangong-lake': pangongLakeDoc,
-      'paro-dzong': paroDzongDoc,
       'paro-international-airport': paroInternationalAirportDoc,
       'pathar-sahib': patharSahibDoc,
       'pelela-pass': pelelaPassDoc,
