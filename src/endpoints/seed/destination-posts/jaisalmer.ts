@@ -15,7 +15,7 @@ export const jaisalmer: (args: PostArgs) => RequiredDataFromCollectionSlug<'dest
     slug: 'jaisalmer',
     _status: 'published',
     authors: [author],
-    subTitle: 'The Golden City of the Thar Desert',
+    subTitle: 'Balti Culture',
     heroImage: mediaMap['jaisalmer-slide.webp'],
     description: {
       root: {
