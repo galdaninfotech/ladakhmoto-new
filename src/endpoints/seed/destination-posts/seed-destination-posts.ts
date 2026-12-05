@@ -6,30 +6,41 @@ import type { Payload, PayloadRequest } from 'payload'
 
 import { agra } from './agra'
 import { bikaner } from './bikaner'
+import { disketVillage } from './disket-village'
 import { hanleVillage } from './hanle-village'
+import { hunderVillage } from './hunder-village'
 import { jaipur } from './jaipur'
 import { jaisalmer } from './jaisalmer'
+import { Jispa } from './jispa'
 import { jodhpur } from './jodhpur'
 import { Kalopani } from './kalopani'
+import { kargil } from './kargil'
+import { Karsha } from './karsha'
 import { kathmandu } from './kathmandu'
 import { lamayuruMonastery } from './lamayuru-monastery'
 import { lehCity } from './leh-city'
+import { Manali } from './manali'
 import { Manang } from './manang'
 import { mandawa } from './mandawa'
-import { mustangValley } from './Mustang-valley'
+import { mustangValley } from './mustang-valley'
 import { newDelhi } from './new-delhi'
 import { nubraValley } from './nubra-valley'
+import { padum } from './padum'
 import { pangongLake } from './pangong-lake'
 import { paro } from './paro'
 import { phobjikhaValley } from './phobjikha-valley'
 import { pokhara } from './pokhara'
 import { punakha } from './punakha'
 import { shantiStupa } from './shanti-stupa'
+import { sonmarg } from './sonmarg'
+import { srinagar } from './srinagar'
 import { tajMahal } from './taj-mahal'
 import { thikseyMonastery } from './thiksey-monastery'
 import { thimphu } from './thimphu'
 import { Trongsa } from './trongsa'
+import { tsokarLake } from './tsokar-lake'
 import { tsomoririLake } from './tsomoriri-lake'
+import { turtukVillage } from './turtuk-village'
 import { udaipur } from './udaipur'
 import { zanskarValley } from './zanskar-valley'
 
@@ -62,12 +73,28 @@ export const seedDestinationPosts = async ({
     data: bikaner({ mediaMap, author: demoAuthor }),
   })
 
+  const disketVillageDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: disketVillage({ mediaMap, author: demoAuthor }),
+  })
+
   const hanleVillageDoc = await payload.create({
     collection: 'destinations',
     depth: 0,
     draft: false,
     context: req.context,
     data: hanleVillage({ mediaMap, author: demoAuthor }),
+  })
+
+  const hunderVillageDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: hunderVillage({ mediaMap, author: demoAuthor }),
   })
 
   const jaipurDoc = await payload.create({
@@ -86,6 +113,14 @@ export const seedDestinationPosts = async ({
     data: jaisalmer({ mediaMap, author: demoAuthor }),
   })
 
+  const jispaDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: Jispa({ mediaMap, author: demoAuthor }),
+  })
+
   const jodhpurDoc = await payload.create({
     collection: 'destinations',
     depth: 0,
@@ -100,6 +135,22 @@ export const seedDestinationPosts = async ({
     draft: false,
     context: req.context,
     data: Kalopani({ mediaMap, author: demoAuthor }),
+  })
+
+  const kargilDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: kargil({ mediaMap, author: demoAuthor }),
+  })
+
+  const karshaDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: Karsha({ mediaMap, author: demoAuthor }),
   })
 
   const kathmanduDoc = await payload.create({
@@ -124,6 +175,14 @@ export const seedDestinationPosts = async ({
     draft: false,
     context: req.context,
     data: lehCity({ mediaMap, author: demoAuthor }),
+  })
+
+  const manaliDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: Manali({ mediaMap, author: demoAuthor }),
   })
 
   const manangDoc = await payload.create({
@@ -164,6 +223,14 @@ export const seedDestinationPosts = async ({
     draft: false,
     context: req.context,
     data: nubraValley({ mediaMap, author: demoAuthor }),
+  })
+
+  const padumDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: padum({ mediaMap, author: demoAuthor }),
   })
 
   const pangongLakeDoc = await payload.create({
@@ -214,6 +281,22 @@ export const seedDestinationPosts = async ({
     data: shantiStupa({ mediaMap, author: demoAuthor }),
   })
 
+  const sonmargDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: sonmarg({ mediaMap, author: demoAuthor }),
+  })
+
+  const srinagarDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: srinagar({ mediaMap, author: demoAuthor }),
+  })
+
   const tajMahalDoc = await payload.create({
     collection: 'destinations',
     depth: 0,
@@ -246,12 +329,28 @@ export const seedDestinationPosts = async ({
     data: Trongsa({ mediaMap, author: demoAuthor }),
   })
 
+  const tsokarLakeDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: tsokarLake({ mediaMap, author: demoAuthor }),
+  })
+
   const tsomoririLakeDoc = await payload.create({
     collection: 'destinations',
     depth: 0,
     draft: false,
     context: req.context,
     data: tsomoririLake({ mediaMap, author: demoAuthor }),
+  })
+
+  const turtukVillageDoc = await payload.create({
+    collection: 'destinations',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: turtukVillage({ mediaMap, author: demoAuthor }),
   })
 
   const udaipurDoc = await payload.create({
@@ -273,30 +372,41 @@ export const seedDestinationPosts = async ({
   return {
     agraDoc,
     bikanerDoc,
+    disketVillageDoc,
     hanleVillageDoc,
+    hunderVillageDoc,
     jaipurDoc,
     jaisalmerDoc,
+    jispaDoc,
     jodhpurDoc,
     kalopaniDoc,
+    kargilDoc,
+    karshaDoc,
     kathmanduDoc,
     lamayuruMonasteryDoc,
     lehCityDoc,
+    manaliDoc,
     manangDoc,
     mandawaDoc,
     mustangValleyDoc,
     newDelhiDoc,
     nubraValleyDoc,
+    padumDoc,
     pangongLakeDoc,
     paroDoc,
     phobjikhaValleyDoc,
     pokharaDoc,
     punakhaDoc,
     shantiStupaDoc,
+    sonmargDoc,
+    srinagarDoc,
     tajMahalDoc,
     thikseyMonasteryDoc,
     thimphuDoc,
     trongsaDoc,
+    tsokarLakeDoc,
     tsomoririLakeDoc,
+    turtukVillageDoc,
     udaipurDoc,
     zanskarValleyDoc,
   }
