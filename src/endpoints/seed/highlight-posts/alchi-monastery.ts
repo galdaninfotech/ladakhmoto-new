@@ -22,7 +22,7 @@ export const alchiMonastery: (args: PostArgs) => RequiredDataFromCollectionSlug<
                         children: [
                             {
                                 type: 'text',
-                                text: 'Discover Alchi Monastery, famous for its ancient Buddhist art and heritage.',
+                                text: 'Discover Alchi Monastery, famous for its ancient Buddhist art and heritage',
                                 version: 1,
                             },
                         ],
