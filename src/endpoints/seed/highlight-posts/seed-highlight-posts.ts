@@ -134,6 +134,7 @@ import { zangla } from './zangla'
 import { zanskarRiver } from './zanskar-river'
 import { zojilaPass } from './zojila-pass'
 
+
 export const seedHighlightPosts = async ({
   payload,
   req,

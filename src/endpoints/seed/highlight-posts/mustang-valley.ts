@@ -22,7 +22,7 @@ export const mustangValley: (args: PostArgs) => RequiredDataFromCollectionSlug<'
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: 'A dramatic Himalayan valley known for its rugged landscapes and ancient culture.',
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const mustangValley: (args: PostArgs) => RequiredDataFromCollectionSlug<'
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: 'Mustang Valley is one of Nepal\'s most fascinating Himalayan regions, characterised by barren mountains, deep gorges, ancient monasteries and traditional Tibetan-influenced villages. Its unique landscapes, rich Buddhist heritage and remote mountain settlements offer an extraordinary experience for travellers exploring the hidden beauty of the Himalayas.',
                                 version: 1,
                             },
                         ],
