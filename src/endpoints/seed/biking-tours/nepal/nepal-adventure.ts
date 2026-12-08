@@ -30,7 +30,7 @@ export const nepalAdventure: (
         accommodation: ['hotel', 'resort'],
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['nepal-adventure-overview.webp'],
-        gallery: [
+        overviewGallery: [
             mediaMap['nepal-adventure-overview-gallery-image-1.webp'],
             mediaMap['nepal-adventure-overview-gallery-image-2.webp'],
             mediaMap['nepal-adventure-overview-gallery-image-3.webp'],
@@ -358,12 +358,12 @@ export const nepalAdventure: (
         cost: [
             {
                 travelMode: 'solo-rider',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 3400,
             },
             {
                 travelMode: 'dual-ride',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 2800,
             },
             {

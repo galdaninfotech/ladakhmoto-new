@@ -206,12 +206,6 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
         blockName: null,
         blockType: 'hotelsBlock',
       },
-      {
-        enabled: true,
-        title: null,
-        blockName: null,
-        blockType: 'team',
-      },
     ],
     meta: {
       description:

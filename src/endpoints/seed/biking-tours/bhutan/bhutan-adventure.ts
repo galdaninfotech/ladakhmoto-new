@@ -30,7 +30,7 @@ export const bhutanAdventure: (
         accommodation: ['hotel', 'resort'],
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['bhutan-adventure-overview.webp'],
-        gallery: [
+        overviewGallery: [
             mediaMap['bhutan-adventure-overview-gallery-image-1.webp'],
             mediaMap['bhutan-adventure-overview-gallery-image-2.webp'],
             mediaMap['bhutan-adventure-overview-gallery-image-3.webp'],
@@ -365,12 +365,12 @@ export const bhutanAdventure: (
         cost: [
             {
                 travelMode: 'solo-rider',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 2800,
             },
             {
                 travelMode: 'dual-ride',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 2200,
             },
             {

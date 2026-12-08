@@ -30,7 +30,7 @@ export const rajasthanAdventure: (
         accommodation: ['hotel', 'resort'],
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['rajasthan-adventure-overview.webp'],
-        gallery: [
+        overviewGallery: [
             mediaMap['rajasthan-adventure-overview-gallery-image-1.webp'],
             mediaMap['rajasthan-adventure-overview-gallery-image-2.webp'],
             mediaMap['rajasthan-adventure-overview-gallery-image-3.webp'],
@@ -396,12 +396,12 @@ export const rajasthanAdventure: (
         cost: [
             {
                 travelMode: 'solo-rider',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 3500,
             },
             {
                 travelMode: 'dual-ride',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 2800,
             },
             {

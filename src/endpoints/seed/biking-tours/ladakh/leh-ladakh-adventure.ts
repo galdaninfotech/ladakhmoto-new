@@ -30,7 +30,7 @@ export const lehLadakhAdventure: (
         accommodation: ['hotel', 'resort'],
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['leh-ladakh-adventure-overview.webp'],
-        gallery: [
+        overviewGallery: [
             mediaMap['leh-ladakh-adventure-overview-gallery-image-1.webp'],
             mediaMap['leh-ladakh-adventure-overview-gallery-image-2.webp'],
             mediaMap['leh-ladakh-adventure-overview-gallery-image-3.webp'],
@@ -376,12 +376,12 @@ export const lehLadakhAdventure: (
         cost: [
             {
                 travelMode: 'solo-rider',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 3200,
             },
             {
                 travelMode: 'dual-ride',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 2500,
             },
             {

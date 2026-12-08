@@ -30,7 +30,7 @@ export const ladakhAdventure: (
         accommodation: ['hotel', 'camp'],
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['ladakh-adventure-overview.webp'],
-        gallery: [
+        overviewGallery: [
             mediaMap['ladakh-adventure-overview-gallery-image-1.webp'],
             mediaMap['ladakh-adventure-overview-gallery-image-2.webp'],
             mediaMap['ladakh-adventure-overview-gallery-image-3.webp'],

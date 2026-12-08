@@ -156,14 +156,14 @@ export const Cost = async (props: CostProps) => {
                       </span>
                     </div>
                   </li>
-                  <li>
+                  {/* <li>
                     <div className="flex items-start gap-2">
                       <span className="text-muted-foreground">
                         Bike (Himalayan 452) upgrade: Extra{' '}
                         <span className="text-primary font-bold">{formatCurrency(bikeUpgradeNum)}</span>
                       </span>
                     </div>
-                  </li>
+                  </li> */}
                 </ul>
                 
                 {costConditions.length > 0 && (

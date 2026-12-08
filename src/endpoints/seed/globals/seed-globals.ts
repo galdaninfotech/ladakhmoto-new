@@ -608,7 +608,7 @@ export const seedGlobals = async ({
       data: {
         inclusions: [
           {
-            inclusion: 'Royal Enfield Himalayan 411 Bike BSVI',
+            inclusion: 'Royal Enfield Himalayan 452cc Bike BSVI',
           },
           {
             inclusion: 'Fuel for tour',
@@ -621,9 +621,6 @@ export const seedGlobals = async ({
           },
           {
             inclusion: 'Riding Jacket, Gloves and Knee Guard for Bikers',
-          },
-          {
-            inclusion: 'Tempo/Innova Vehicle (For seat in vehicle Option)',
           },
           {
             inclusion:
@@ -655,6 +652,9 @@ export const seedGlobals = async ({
           {
             inclusion: 'Memories of Life Time',
           },
+          {
+            inclusion: 'Airport Transfers',
+          },
         ],
         exclusions: [
           {
@@ -672,9 +672,6 @@ export const seedGlobals = async ({
           },
           {
             exclusion: 'Any entry fees or Personal Expenses',
-          },
-          {
-            exclusion: 'Airport Transfers',
           },
           {
             exclusion: 'Additional stays at any place except Itinerary will be chargeable.',
@@ -2692,9 +2689,6 @@ export const seedGlobals = async ({
           },
           {
             condition: "Slot booking amount is not refundable"
-          },
-          {
-            condition: 'An additional 30% surcharge applies to international participants joining the tour.',
           },
           {
             condition: 'All costs mentioned are on per-person basis.'

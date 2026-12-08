@@ -30,7 +30,7 @@ export const manaliLadakhSrinagar: (
         accommodation: ['hotel', 'resort'],
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['manali-ladakh-srinagar-overview.webp'],
-        gallery: [
+        overviewGallery: [
             mediaMap['manali-ladakh-srinagar-overview-gallery-image-1.webp'],
             mediaMap['manali-ladakh-srinagar-overview-gallery-image-2.webp'],
             mediaMap['manali-ladakh-srinagar-overview-gallery-image-3.webp'],
@@ -377,12 +377,12 @@ export const manaliLadakhSrinagar: (
         cost: [
             {
                 travelMode: 'solo-rider',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 4200,
             },
             {
                 travelMode: 'dual-ride',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 3500,
             },
             {

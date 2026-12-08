@@ -30,7 +30,7 @@ export const ladakhZanskarAdventure: (
         accommodation: ['hotel', 'resort'],
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['ladakh-zanskar-adventure-overview.webp'],
-        gallery: [
+        overviewGallery: [
             mediaMap['ladakh-zanskar-adventure-overview-gallery-image-1.webp'],
             mediaMap['ladakh-zanskar-adventure-overview-gallery-image-2.webp'],
             mediaMap['ladakh-zanskar-adventure-overview-gallery-image-3.webp'],
@@ -434,12 +434,12 @@ export const ladakhZanskarAdventure: (
         cost: [
             {
                 travelMode: 'solo-rider',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 3500,
             },
             {
                 travelMode: 'dual-ride',
-                vehicleProvided: 'himalayan-411-bs6',
+                "vehicleProvided": "himalayan-452-bs6",
                 costPerPerson: 2800,
             },
             {
