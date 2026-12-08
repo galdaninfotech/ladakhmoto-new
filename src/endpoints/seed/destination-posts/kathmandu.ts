@@ -25,25 +25,6 @@ export const kathmandu: (args: PostArgs) => RequiredDataFromCollectionSlug<'dest
         version: 1,
         children: [
           {
-            tag: 'h4',
-            type: 'heading',
-            format: '',
-            indent: 0,
-            version: 1,
-            children: [
-              {
-                mode: 'normal',
-                text: 'Kathmandu',
-                type: 'text',
-                style: '',
-                detail: 0,
-                format: 0,
-                version: 1,
-              },
-            ],
-            direction: null,
-          },
-          {
             tag: 'h3',
             type: 'heading',
             format: '',

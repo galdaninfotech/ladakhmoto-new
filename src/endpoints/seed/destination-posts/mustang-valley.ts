@@ -26,27 +26,6 @@ export const mustangValley: (args: PostArgs) => RequiredDataFromCollectionSlug<'
 
         children: [
           {
-            tag: 'h4',
-            type: 'heading',
-            format: '',
-            indent: 0,
-            version: 1,
-
-            children: [
-              {
-                mode: 'normal',
-                text: 'Mustang Valley',
-                type: 'text',
-                style: '',
-                detail: 0,
-                format: 0,
-                version: 1,
-              },
-            ],
-            direction: null,
-          },
-
-          {
             tag: 'h3',
             type: 'heading',
             format: '',

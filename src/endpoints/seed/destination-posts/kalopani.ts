@@ -15,7 +15,7 @@ export const Kalopani: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
     slug: 'kalopani',
     _status: 'published',
     authors: [author],
-    subTitle: 'sssssssssssssssssssssssssssssssssssss',
+    subTitle: 'A Himalayan Village Beneath the Mighty Annapurna',
     heroImage: mediaMap['kalopani-slide.webp'],
     description: {
       root: {
@@ -25,27 +25,6 @@ export const Kalopani: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
         version: 1,
 
         children: [
-          {
-            tag: 'h4',
-            type: 'heading',
-            format: '',
-            indent: 0,
-            version: 1,
-
-            children: [
-              {
-                mode: 'normal',
-                text: 'Kalopani',
-                type: 'text',
-                style: '',
-                detail: 0,
-                format: 0,
-                version: 1,
-              },
-            ],
-            direction: null,
-          },
-
           {
             tag: 'h3',
             type: 'heading',
@@ -391,6 +370,7 @@ export const Kalopani: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
             ],
             listType: 'bullet',
             direction: null,
+            textFormat: 1,
           },
 
           {
@@ -611,6 +591,7 @@ export const Kalopani: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
             ],
             listType: 'bullet',
             direction: null,
+            textFormat: 1,
           },
 
           {
@@ -812,7 +793,7 @@ export const Kalopani: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
     },
     meta: {
       description:
-        'Kalopani - dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+        'Kalopani - A Himalayan Village Beneath the Mighty Annapurna',
       image: mediaMap['kalopani-slide.webp'],
       title: 'Kalopani | Vista Journeys',
     },
