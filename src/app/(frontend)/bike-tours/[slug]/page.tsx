@@ -20,6 +20,7 @@ import InclusionExclusionComponent from '@/globals/InclusionExclusion/component'
 import TourPoliciesComponent from '@/globals/TourPolicies/component'
 import ThingsToKeepInMindComponent from '@/globals/ThingsToKeepInMind/component'
 import RidingGearsComponent from '@/globals/RidingGears/component'
+import BikesProvidedComponent from '@/globals/BikesProvided/component'
 import { TourHero } from '@/heros/TourHero'
 import Sidebar from '@/components/Sidebar'
 import { SchemaComponent, tourSchema } from '@/components/Schema'
@@ -166,6 +167,7 @@ const tourOverview = {
           </div>
           
           <InclusionExclusionComponent />
+          <BikesProvidedComponent />
           <RidingGearsComponent />
           <TourPoliciesComponent />
           <ThingsToKeepInMindComponent />

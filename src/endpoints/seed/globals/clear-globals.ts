@@ -67,4 +67,13 @@ import type { GlobalSlug } from 'payload'
     context: req.context, // Pass context through
   })
 
+  await payload.updateGlobal({
+    slug: 'bikesProvided',
+    data: {
+      bikes: [],
+    },
+    depth: 0,
+    context: req.context,
+  })
+
 }

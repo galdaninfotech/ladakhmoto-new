@@ -133,6 +133,7 @@ export interface Config {
     tourPolicies: TourPolicy;
     thingsToKeepInMind: ThingsToKeepInMind;
     ridingGears: RidingGear;
+    bikesProvided: BikesProvided;
     costCondition: CostCondition;
   };
   globalsSelect: {
@@ -147,6 +148,7 @@ export interface Config {
     tourPolicies: TourPoliciesSelect<false> | TourPoliciesSelect<true>;
     thingsToKeepInMind: ThingsToKeepInMindSelect<false> | ThingsToKeepInMindSelect<true>;
     ridingGears: RidingGearsSelect<false> | RidingGearsSelect<true>;
+    bikesProvided: BikesProvidedSelect<false> | BikesProvidedSelect<true>;
     costCondition: CostConditionSelect<false> | CostConditionSelect<true>;
   };
   locale: null;
@@ -3216,6 +3218,22 @@ export interface RidingGear {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "bikesProvided".
+ */
+export interface BikesProvided {
+  id: number;
+  bikes?:
+    | {
+        title: string;
+        image: number | Media;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "costCondition".
  */
 export interface CostCondition {
@@ -3524,6 +3542,22 @@ export interface ThingsToKeepInMindSelect<T extends boolean = true> {
 export interface RidingGearsSelect<T extends boolean = true> {
   enabled?: T;
   media?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "bikesProvided_select".
+ */
+export interface BikesProvidedSelect<T extends boolean = true> {
+  bikes?:
+    | T
+    | {
+        title?: T;
+        image?: T;
+        id?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

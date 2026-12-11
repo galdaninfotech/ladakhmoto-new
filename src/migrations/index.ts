@@ -14,6 +14,7 @@ import * as migration_20260811_045609_hotels_gallery from './20260811_045609_hot
 import * as migration_20261128_062505_add_home_iamge_to_all_tour_types from './20261128_062505_add_home_iamge_to_all_tour_types';
 import * as migration_20261128_064634_add_location_collection_and_field from './20261128_064634_add_location_collection_and_field';
 import * as migration_20261128_095559_remove_ultimate_adventures from './20261128_095559_remove_ultimate_adventures';
+import * as migration_20261211_095822_add_bikes_provided_global from './20261211_095822_add_bikes_provided_global';
 
 export const migrations = [
   {
@@ -94,6 +95,11 @@ export const migrations = [
   {
     up: migration_20261128_095559_remove_ultimate_adventures.up,
     down: migration_20261128_095559_remove_ultimate_adventures.down,
-    name: '20261128_095559_remove_ultimate_adventures'
+    name: '20261128_095559_remove_ultimate_adventures',
+  },
+  {
+    up: migration_20261211_095822_add_bikes_provided_global.up,
+    down: migration_20261211_095822_add_bikes_provided_global.down,
+    name: '20261211_095822_add_bikes_provided_global'
   },
 ];

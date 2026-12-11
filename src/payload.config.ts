@@ -34,6 +34,7 @@ import { InclusionExclusionPackage } from './globals/InclusionExclusionPackage/c
 import { TourPolicies } from './globals/TourPolicies/config'
 import { ThingsToKeepInMind } from './globals/ThingsToKeepInMind/config'
 import { RidingGears } from './globals/RidingGears/config'
+import { BikesProvided } from './globals/BikesProvided/config'
 import { CostCondition } from './globals/CostCondition/config'
 import { Settings } from '@/globals/config'
 
@@ -216,6 +217,7 @@ export default buildConfig({
     TourPolicies,
     ThingsToKeepInMind,
     RidingGears,
+    BikesProvided,
     CostCondition,
   ],
   plugins: [
