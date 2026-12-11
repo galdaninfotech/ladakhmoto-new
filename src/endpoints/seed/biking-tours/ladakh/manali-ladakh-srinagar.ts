@@ -392,7 +392,7 @@ export const manaliLadakhSrinagar: (
             },
         ],
         privateRoomUpgrade: '400',
-        bikeUpgrade: '',
+        bikeUpgrade: null,
         isFeatured: true,
         order: 4,
         startEndCity: 'Delhi - Delhi',

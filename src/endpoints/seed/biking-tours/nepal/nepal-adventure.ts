@@ -373,7 +373,7 @@ export const nepalAdventure: (
             },
         ],
         privateRoomUpgrade: '350',
-        bikeUpgrade: '',
+        bikeUpgrade: null,
         isFeatured: true,
         order: 4,
         startEndCity: 'Kathmandu - Kathmandu',
