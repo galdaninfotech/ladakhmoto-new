@@ -2685,12 +2685,8 @@ export const seedGlobals = async ({
       data: {
         bikes: [
           {
-            title: 'Royal Enfield Himalayan 411 BS6',
-            image: mediaMap['bike-handover-gallery-image-1.webp'],
-          },
-          {
-            title: 'Royal Enfield Himalayan 452 BS6',
-            image: mediaMap['bike-handover-gallery-image-2.webp'],
+            title: 'Royal Enfield Himalayan 452cc BS6',
+            image: mediaMap['himalayan-452cc.webp'],
           },
         ],
       },
