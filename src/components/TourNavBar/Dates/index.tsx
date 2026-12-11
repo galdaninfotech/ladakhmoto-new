@@ -37,7 +37,12 @@ export const Dates: React.FC<{
   });
   const entries = Object.entries(grouped);
   const currentMonthIndex = entries.findIndex(([month]) => month === currentMonthKey);
-  const defaultOpenItem = currentMonthIndex !== -1 ? `item-${currentMonthIndex}` : undefined;
+  const defaultOpenItem =
+    currentMonthIndex !== -1
+      ? `item-${currentMonthIndex}`
+      : entries.length > 0
+        ? 'item-0'
+        : undefined;
 
   return (
     <section id="dates" className="pt-6 mb-8">
@@ -47,7 +52,7 @@ export const Dates: React.FC<{
 
       <Accordion type="single" collapsible defaultValue={defaultOpenItem} className="w-full">
         <div className="space-y-1">
-          {Object.entries(grouped).map(([month, monthDates], index) => (
+          {entries.map(([month, monthDates], index) => (
             
             <div key={month} className="border border-border">
               <AccordionItem key={month} value={`item-${index}`} className="rounded-xs" >
