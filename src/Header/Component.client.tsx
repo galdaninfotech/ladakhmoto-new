@@ -152,7 +152,7 @@ export const HeaderClient: React.FC<{
         !isScrolled ? 'bg-background text-foreground border-b border-border/10 shadow-xs' : '',
       )}
     >
-      <HeaderTop data={ladakhMotoData} />
+      {/* <HeaderTop data={ladakhMotoData} /> */}
 
       {/* Middle */}
       <div className="hidden md:block w-full bg-secondary/20 dark:bg-secondary/5 py-4 border-b border-border/10 shadow-xxs">
