@@ -16,6 +16,15 @@ export const yunamCamp: (args: PostArgs) => RequiredDataFromCollectionSlug<'hote
         starRating: "3",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['yunam-camp-image-1.webp'], mediaMap['yunam-camp-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['yunam-camp-image-1.webp'],
+        caption: 'Yunam camp 1',
+      },
+      {
+        image: mediaMap['yunam-camp-image-2.webp'],
+        caption: 'Yunam camp 2',
+      },
+    ],
     }
 }

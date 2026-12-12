@@ -16,6 +16,15 @@ export const grandDolphin: (args: PostArgs) => RequiredDataFromCollectionSlug<'h
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [mediaMap['grand-dolphin-image-1.webp'], mediaMap['grand-dolphin-image-2.webp']],
+    gallery: [
+      {
+        image: mediaMap['grand-dolphin-image-1.webp'],
+        caption: 'Grand Dolphin Hotel 1',
+      },
+      {
+        image: mediaMap['grand-dolphin-image-2.webp'],
+        caption: 'Grand Dolphin Hotel 2',
+      },
+    ],
   }
 }

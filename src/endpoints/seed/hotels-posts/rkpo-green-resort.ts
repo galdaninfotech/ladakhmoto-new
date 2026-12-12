@@ -16,9 +16,15 @@ export const rkpoGreenResort: (args: PostArgs) => RequiredDataFromCollectionSlug
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['rkpo-green-resort-image-1.webp'], 
-      mediaMap['rkpo-green-resort-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['rkpo-green-resort-image-1.webp'],
+        caption: 'Rkpo Green Resort 1',
+      },
+      {
+        image: mediaMap['rkpo-green-resort-image-2.webp'],
+        caption: 'Rkpo Green Resort 2',
+      },
     ],
   }
 }

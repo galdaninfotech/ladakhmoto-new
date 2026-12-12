@@ -16,6 +16,15 @@ export const pCPalace: (args: PostArgs) => RequiredDataFromCollectionSlug<'hotel
         starRating: "3",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['pc-palace-image-1.webp'], mediaMap['pc-palace-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['pc-palace-image-1.webp'],
+        caption: 'PC Palace 1',
+      },
+      {
+        image: mediaMap['pc-palace-image-2.webp'],
+        caption: 'PC Palace 2',
+      },
+    ],
     }
 }

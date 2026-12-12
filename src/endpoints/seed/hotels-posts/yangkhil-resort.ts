@@ -16,9 +16,15 @@ export const yangkhilResort: (args: PostArgs) => RequiredDataFromCollectionSlug<
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['yangkhil-resort-image-1.webp'], 
-      mediaMap['yangkhil-resort-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['yangkhil-resort-image-1.webp'],
+        caption: 'Yangkhil Resort 1',
+      },
+      {
+        image: mediaMap['yangkhil-resort-image-2.webp'],
+        caption: 'Yangkhil Resort 2',
+      },
     ],
   }
 }

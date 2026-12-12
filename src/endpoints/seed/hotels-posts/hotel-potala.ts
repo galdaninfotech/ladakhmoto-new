@@ -16,6 +16,15 @@ export const hotelPotala: (args: PostArgs) => RequiredDataFromCollectionSlug<'ho
         starRating: "3",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['hotel-potala-image-1.webp'], mediaMap['hotel-potala-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['hotel-potala-image-1.webp'],
+        caption: 'Hotel Potala 1',
+      },
+      {
+        image: mediaMap['hotel-potala-image-2.webp'],
+        caption: 'Hotel Potala 2',
+      },
+    ],
     }
 }

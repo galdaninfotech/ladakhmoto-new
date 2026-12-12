@@ -16,6 +16,15 @@ export const rabsalchanGuestHouse: (args: PostArgs) => RequiredDataFromCollectio
         starRating: "3",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['rabsalchan-guest-house-image-1.webp'], mediaMap['rabsalchan-guest-house-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['rabsalchan-guest-house-image-1.webp'],
+        caption: 'Rabsalchan Guest House 1',
+      },
+      {
+        image: mediaMap['rabsalchan-guest-house-image-2.webp'],
+        caption: 'Rabsalchan Guest House 2',
+      },
+    ],
     }
 }

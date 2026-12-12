@@ -16,9 +16,15 @@ export const zhideychenBoutiqueHotel: (args: PostArgs) => RequiredDataFromCollec
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['zhideychen-boutique-hotel-image-1.webp'], 
-      mediaMap['zhideychen-boutique-hotel-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['zhideychen-boutique-hotel-image-1.webp'],
+        caption: 'Zhideychen Boutique Hotel 1',
+      },
+      {
+        image: mediaMap['zhideychen-boutique-hotel-image-2.webp'],
+        caption: 'Zhideychen Boutique Hotel 2',
+      },
     ],
   }
 }

@@ -16,9 +16,15 @@ export const woodrockHotel: (args: PostArgs) => RequiredDataFromCollectionSlug<'
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['woodrock-hotel-image-1.webp'], 
-      mediaMap['woodrock-hotel-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['woodrock-hotel-image-1.webp'],
+        caption: 'Woodrock Hotel 1',
+      },
+      {
+        image: mediaMap['woodrock-hotel-image-2.webp'],
+        caption: 'Woodrock Hotel 2',
+      },
     ],
   }
 }

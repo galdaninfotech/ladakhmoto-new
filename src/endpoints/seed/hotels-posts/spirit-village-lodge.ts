@@ -16,9 +16,15 @@ export const spiritVillageLodge: (args: PostArgs) => RequiredDataFromCollectionS
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['spirit-village-lodge-image-1.webp'], 
-      mediaMap['spirit-village-lodge-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['spirit-village-lodge-image-1.webp'],
+        caption: 'Spirit Village Lodge 1',
+      },
+      {
+        image: mediaMap['spirit-village-lodge-image-2.webp'],
+        caption: 'Spirit Village Lodge 2',
+      },
     ],
   }
 }

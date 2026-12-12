@@ -16,6 +16,15 @@ export const padmaHouse: (args: PostArgs) => RequiredDataFromCollectionSlug<'hot
         starRating: "3",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['padma-house-image-1.webp'], mediaMap['padma-house-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['padma-house-image-1.webp'],
+        caption: 'Padma House 1',
+      },
+      {
+        image: mediaMap['padma-house-image-2.webp'],
+        caption: 'Padma House 2',
+      },
+    ],
     }
 }

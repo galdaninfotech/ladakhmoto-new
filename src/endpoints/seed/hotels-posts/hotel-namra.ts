@@ -16,6 +16,15 @@ export const hotelNamra: (args: PostArgs) => RequiredDataFromCollectionSlug<'hot
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [mediaMap['hotel-namra-image-1.webp'], mediaMap['hotel-namra-image-2.webp']],
+    gallery: [
+      {
+        image: mediaMap['hotel-namra-image-1.webp'],
+        caption: 'Hotel Namra 1',
+      },
+      {
+        image: mediaMap['hotel-namra-image-2.webp'],
+        caption: 'Hotel Namra 2',
+      },
+    ],
   }
 }

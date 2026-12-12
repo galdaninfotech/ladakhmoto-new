@@ -16,9 +16,15 @@ export const famousFarmNuwakot: (args: PostArgs) => RequiredDataFromCollectionSl
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['famous-farm-nuwakot-image-1.webp'], 
-      mediaMap['famous-farm-nuwakot-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['famous-farm-nuwakot-image-1.webp'],
+        caption: 'Famous Farm Nuwakot 1',
+      },
+      {
+        image: mediaMap['famous-farm-nuwakot-image-2.webp'],
+        caption: 'Famous Farm Nuwakot 2',
+      },
     ],
   }
 }

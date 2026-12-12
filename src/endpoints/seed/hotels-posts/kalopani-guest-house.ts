@@ -16,9 +16,15 @@ export const kalopaniGuestHouse: (args: PostArgs) => RequiredDataFromCollectionS
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['kalopani-guest-house-image-1.webp'], 
-      mediaMap['kalopani-guest-house-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['kalopani-guest-house-image-1.webp'],
+        caption: 'Kalopani Guest House 1',
+      },
+      {
+        image: mediaMap['kalopani-guest-house-image-2.webp'],
+        caption: 'Kalopani Guest House 2',
+      },
     ],
   }
 }

@@ -16,6 +16,15 @@ export const horCottages: (args: PostArgs) => RequiredDataFromCollectionSlug<'ho
         starRating: "3",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['hor-cottages-image-1.webp'], mediaMap['hor-cottages-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['hor-cottages-image-1.webp'],
+        caption: 'Hor Cottages 1',
+      },
+      {
+        image: mediaMap['hor-cottages-image-2.webp'],
+        caption: 'Hor Cottages 2',
+      },
+    ],
     }
 }

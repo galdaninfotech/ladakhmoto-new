@@ -16,6 +16,15 @@ export const royalGasho: (args: PostArgs) => RequiredDataFromCollectionSlug<'hot
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [mediaMap['royal-gasho-image-1.webp'], mediaMap['royal-gasho-image-2.webp']],
+    gallery: [
+      {
+        image: mediaMap['royal-gasho-image-1.webp'],
+        caption: 'royal Gasho 1',
+      },
+      {
+        image: mediaMap['royal-gasho-image-2.webp'],
+        caption: 'royal Gasho 2',
+      },
+    ],
   }
 }

@@ -16,9 +16,15 @@ export const holidayInnAgra: (args: PostArgs) => RequiredDataFromCollectionSlug<
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['holiday-inn-agra-image-1.webp'], 
-      mediaMap['holiday-inn-agra-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['holiday-inn-agra-image-1.webp'],
+        caption: 'Holiday Inn Agra 1',
+      },
+      {
+        image: mediaMap['holiday-inn-agra-image-2.webp'],
+        caption: 'Holiday Inn Agra 2',
+      },
     ],
   }
 }

@@ -16,9 +16,15 @@ export const lallujiLuxe: (args: PostArgs) => RequiredDataFromCollectionSlug<'ho
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['lalluji-luxe-image-1.webp'], 
-      mediaMap['lalluji-luxe-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['lalluji-luxe-image-1.webp'],
+        caption: 'Lalluji Luxe 1',
+      },
+      {
+        image: mediaMap['lalluji-luxe-image-2.webp'],
+        caption: 'Lalluji Luxe 2',
+      },
     ],
   }
 }

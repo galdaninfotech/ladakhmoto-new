@@ -16,6 +16,15 @@ export const mandalchanHotel: (args: PostArgs) => RequiredDataFromCollectionSlug
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [mediaMap['mandalchan-hotel-image-1.webp'], mediaMap['mandalchan-hotel-image-2.webp']],
+    gallery: [
+      {
+        image: mediaMap['mandalchan-hotel-image-1.webp'],
+        caption: 'Mandalchan Hotel 1',
+      },
+      {
+        image: mediaMap['mandalchan-hotel-image-2.webp'],
+        caption: 'Mandalchan Hotel 2',
+      },
+    ],
   }
 }

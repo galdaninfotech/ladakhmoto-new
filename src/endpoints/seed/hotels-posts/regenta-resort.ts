@@ -16,9 +16,15 @@ export const regentaResort: (args: PostArgs) => RequiredDataFromCollectionSlug<'
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['regenta-resort-image-1.webp'], 
-      mediaMap['regenta-resort-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['regenta-resort-image-1.webp'],
+        caption: 'Regenta Resort 1',
+      },
+      {
+        image: mediaMap['regenta-resort-image-2.webp'],
+        caption: 'Regenta Resort 2',
+      },
     ],
   }
 }

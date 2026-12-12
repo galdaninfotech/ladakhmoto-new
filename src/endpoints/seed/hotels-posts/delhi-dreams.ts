@@ -16,9 +16,15 @@ export const delhiDreams: (args: PostArgs) => RequiredDataFromCollectionSlug<'ho
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['delhi-dreams-image-1.webp'], 
-      mediaMap['delhi-dreams-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['delhi-dreams-image-1.webp'],
+        caption: 'Hotel Delhi Dreams 1',
+      },
+      {
+        image: mediaMap['delhi-dreams-image-2.webp'],
+        caption: 'Hotel Delhi Dreams 2',
+      },
     ],
   }
 }

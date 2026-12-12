@@ -16,6 +16,15 @@ export const hotelLehPlaza: (args: PostArgs) => RequiredDataFromCollectionSlug<'
         starRating: "4",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['hotel-leh-plaza-image-1.webp'], mediaMap['hotel-leh-plaza-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['hotel-leh-plaza-image-1.webp'],
+        caption: 'Hotel Leh Plaza 1',
+      },
+      {
+        image: mediaMap['hotel-leh-plaza-image-2.webp'],
+        caption: 'Hotel Leh Plaza 2',
+      },
+    ],
     }
 }

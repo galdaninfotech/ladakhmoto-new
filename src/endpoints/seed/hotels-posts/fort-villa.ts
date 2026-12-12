@@ -16,9 +16,15 @@ export const fortVilla: (args: PostArgs) => RequiredDataFromCollectionSlug<'hote
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['fort-villa-image-1.webp'], 
-      mediaMap['fort-villa-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['fort-villa-image-1.webp'],
+        caption: 'Fort Villa 1',
+      },
+      {
+        image: mediaMap['fort-villa-image-2.webp'],
+        caption: 'Fort Villa 2',
+      },
     ],
   }
 }

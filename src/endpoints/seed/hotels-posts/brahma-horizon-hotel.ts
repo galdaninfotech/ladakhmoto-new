@@ -16,9 +16,15 @@ export const brahmaHorizonHotel: (args: PostArgs) => RequiredDataFromCollectionS
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['brahma-horizon-hotel-image-1.webp'], 
-      mediaMap['brahma-horizon-hotel-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['brahma-horizon-hotel-image-1.webp'],
+        caption: 'Brahma Horizon Hotel 1',
+      },
+      {
+        image: mediaMap['brahma-horizon-hotel-image-2.webp'],
+        caption: 'Brahma Horizon Hotel 2',
+      },
     ],
   }
 }

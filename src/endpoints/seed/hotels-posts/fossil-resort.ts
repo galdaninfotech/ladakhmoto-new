@@ -16,6 +16,15 @@ export const fossilResort: (args: PostArgs) => RequiredDataFromCollectionSlug<'h
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [mediaMap['fossil-resort-image-1.webp'], mediaMap['fossil-resort-image-2.webp']],
+    gallery: [
+      {
+        image: mediaMap['fossil-resort-image-1.webp'],
+        caption: 'Fossil Resort 1',
+      },
+      {
+        image: mediaMap['fossil-resort-image-2.webp'],
+        caption: 'Fossil Resort 2',
+      },
+    ],
   }
 }

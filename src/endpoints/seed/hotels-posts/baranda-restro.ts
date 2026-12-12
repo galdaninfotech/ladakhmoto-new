@@ -16,9 +16,15 @@ export const barandaRestro: (args: PostArgs) => RequiredDataFromCollectionSlug<'
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['baranda-restro-image-1.webp'], 
-      mediaMap['baranda-restro-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['baranda-restro-image-1.webp'],
+        caption: 'Baranda Restro 1',
+      },
+      {
+        image: mediaMap['baranda-restro-image-2.webp'],
+        caption: 'Baranda Restro 2',
+      },
     ],
   }
 }

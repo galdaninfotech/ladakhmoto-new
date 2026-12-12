@@ -16,6 +16,15 @@ export const mountainChalet: (args: PostArgs) => RequiredDataFromCollectionSlug<
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [mediaMap['mountain-chalet-image-1.webp'], mediaMap['mountain-chalet-image-2.webp']],
+    gallery: [
+      {
+        image: mediaMap['mountain-chalet-image-1.webp'],
+        caption: 'Mountain Chalet 1',
+      },
+      {
+        image: mediaMap['mountain-chalet-image-2.webp'],
+        caption: 'Mountain Chalet 2',
+      },
+    ],
   }
 }

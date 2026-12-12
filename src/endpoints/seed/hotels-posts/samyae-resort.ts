@@ -16,9 +16,15 @@ export const samyaeResort: (args: PostArgs) => RequiredDataFromCollectionSlug<'h
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['samyae-resort-image-1.webp'], 
-      mediaMap['samyae-resort-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['samyae-resort-image-1.webp'],
+        caption: 'Samyae Resort 1',
+      },
+      {
+        image: mediaMap['samyae-resort-image-2.webp'],
+        caption: 'Samyae Resort 2',
+      },
     ],
   }
 }

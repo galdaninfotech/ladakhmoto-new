@@ -16,6 +16,15 @@ export const hotelCurios: (args: PostArgs) => RequiredDataFromCollectionSlug<'ho
         starRating: "3",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['hotel-curios-image-1.webp'], mediaMap['hotel-curios-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['hotel-curios-image-1.webp'],
+        caption: 'Hotel Curios 1',
+      },
+      {
+        image: mediaMap['hotel-curios-image-2.webp'],
+        caption: 'Hotel Curios 2',
+      },
+    ],
     }
 }

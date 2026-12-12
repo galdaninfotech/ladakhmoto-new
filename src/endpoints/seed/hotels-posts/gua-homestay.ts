@@ -16,6 +16,15 @@ export const guaHomestay: (args: PostArgs) => RequiredDataFromCollectionSlug<'ho
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [mediaMap['gua-homestay-image-1.webp'], mediaMap['gua-homestay-image-2.webp']],
+    gallery: [
+      {
+        image: mediaMap['gua-homestay-image-1.webp'],
+        caption: 'Gua Homestay 1',
+      },
+      {
+        image: mediaMap['gua-homestay-image-2.webp'],
+        caption: 'Gua Homestay 2',
+      },
+    ],
   }
 }

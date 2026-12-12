@@ -16,6 +16,15 @@ export const drukResort: (args: PostArgs) => RequiredDataFromCollectionSlug<'hot
     starRating: "3",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [mediaMap['druk-resort-image-1.webp'], mediaMap['druk-resort-image-2.webp']],
+    gallery: [
+      {
+        image: mediaMap['druk-resort-image-1.webp'],
+        caption: 'Druk Resort 1',
+      },
+      {
+        image: mediaMap['druk-resort-image-2.webp'],
+        caption: 'Druk Resort 2',
+      },
+    ],
   }
 }

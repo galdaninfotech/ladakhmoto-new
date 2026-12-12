@@ -16,9 +16,15 @@ export const nakselUrbanHotel: (args: PostArgs) => RequiredDataFromCollectionSlu
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['naksel-urban-hotel-image-1.webp'], 
-      mediaMap['naksel-urban-hotel-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['naksel-urban-hotel-image-1.webp'],
+        caption: 'Naksel Urban Hotel 1',
+      },
+      {
+        image: mediaMap['naksel-urban-hotel-image-2.webp'],
+        caption: 'Naksel Urban Hotel 2',
+      },
     ],
   }
 }

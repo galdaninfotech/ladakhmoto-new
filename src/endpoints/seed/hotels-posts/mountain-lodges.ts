@@ -16,9 +16,15 @@ export const mountainLodges: (args: PostArgs) => RequiredDataFromCollectionSlug<
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['mountain-lodges-image-1.webp'], 
-      mediaMap['mountain-lodges-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['mountain-lodges-image-1.webp'],
+        caption: 'Mountain Lodges 1',
+      },
+      {
+        image: mediaMap['mountain-lodges-image-2.webp'],
+        caption: 'Mountain Lodges 2',
+      },
     ],
   }
 }

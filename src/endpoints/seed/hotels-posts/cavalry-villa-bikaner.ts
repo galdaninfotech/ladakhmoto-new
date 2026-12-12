@@ -16,9 +16,15 @@ export const cavalryVillaBikaner: (args: PostArgs) => RequiredDataFromCollection
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['cavalry-villa-bikaner-image-1.webp'], 
-      mediaMap['cavalry-villa-bikaner-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['cavalry-villa-bikaner-image-1.webp'],
+        caption: 'Cavalry Villa Bikaner 1',
+      },
+      {
+        image: mediaMap['cavalry-villa-bikaner-image-2.webp'],
+        caption: 'Cavalry Villa Bikaner 2',
+      },
     ],
   }
 }

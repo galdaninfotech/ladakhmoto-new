@@ -16,6 +16,15 @@ export const hotelShangbar: (args: PostArgs) => RequiredDataFromCollectionSlug<'
         starRating: "3",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['hotel-shangbar-image-1.webp'], mediaMap['hotel-shangbar-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['hotel-shangbar-image-1.webp'],
+        caption: 'Hotel Shangbar 1',
+      },
+      {
+        image: mediaMap['hotel-shangbar-image-2.webp'],
+        caption: 'Hotel Shangbar 2',
+      },
+    ],
     }
 }

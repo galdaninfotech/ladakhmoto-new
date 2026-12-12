@@ -16,6 +16,15 @@ export const pangongVistaResort: (args: PostArgs) => RequiredDataFromCollectionS
         starRating: "3",
         updatedAt: "2026-06-21T10:26:03.491Z",
         createdAt: "2026-06-21T10:26:03.491Z",
-        image: [mediaMap['pangong-vista-resort-image-1.webp'], mediaMap['pangong-vista-resort-image-2.webp']],
+        gallery: [
+      {
+        image: mediaMap['pangong-vista-resort-image-1.webp'],
+        caption: 'Pangong Vista Resort 1',
+      },
+      {
+        image: mediaMap['pangong-vista-resort-image-2.webp'],
+        caption: 'Pangong Vista Resort 2',
+      },
+    ],
     }
 }

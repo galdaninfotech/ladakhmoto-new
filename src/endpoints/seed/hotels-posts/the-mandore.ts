@@ -16,9 +16,15 @@ export const theMandore: (args: PostArgs) => RequiredDataFromCollectionSlug<'hot
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['the-mandore-image-1.webp'], 
-      mediaMap['the-mandore-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['the-mandore-image-1.webp'],
+        caption: 'The Mandore 1',
+      },
+      {
+        image: mediaMap['the-mandore-image-2.webp'],
+        caption: 'The Mandore 2',
+      },
     ],
   }
 }

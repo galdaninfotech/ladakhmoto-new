@@ -16,9 +16,15 @@ export const rajLeelaHeritageResort: (args: PostArgs) => RequiredDataFromCollect
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['raj-leela-heritage-resort-image-1.webp'], 
-      mediaMap['raj-leela-heritage-resort-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['raj-leela-heritage-resort-image-1.webp'],
+        caption: 'Raj Leela Heritage Resort 1',
+      },
+      {
+        image: mediaMap['raj-leela-heritage-resort-image-2.webp'],
+        caption: 'Raj Leela Heritage Resort 2',
+      },
     ],
   }
 }

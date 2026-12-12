@@ -16,9 +16,15 @@ export const bhotekoshiHeliResort: (args: PostArgs) => RequiredDataFromCollectio
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['bhotekoshi-heli-resort-image-1.webp'], 
-      mediaMap['bhotekoshi-heli-resort-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['bhotekoshi-heli-resort-image-1.webp'],
+        caption: 'Bhotekoshi Heli Resort 1',
+      },
+      {
+        image: mediaMap['bhotekoshi-heli-resort-image-2.webp'],
+        caption: 'Bhotekoshi Heli Resort 2',
+      },
     ],
   }
 }

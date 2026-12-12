@@ -16,9 +16,15 @@ export const barPeepalResort: (args: PostArgs) => RequiredDataFromCollectionSlug
     starRating: "4",
     updatedAt: "2026-06-21T10:26:03.491Z",
     createdAt: "2026-06-21T10:26:03.491Z",
-    image: [
-      mediaMap['bar-peepal-resort-image-1.webp'], 
-      mediaMap['bar-peepal-resort-image-2.webp']
+    gallery: [
+      {
+        image: mediaMap['bar-peepal-resort-image-1.webp'],
+        caption: 'Bar Peepal Resort 1',
+      },
+      {
+        image: mediaMap['bar-peepal-resort-image-2.webp'],
+        caption: 'Bar Peepal Resort 2',
+      },
     ],
   }
 }
