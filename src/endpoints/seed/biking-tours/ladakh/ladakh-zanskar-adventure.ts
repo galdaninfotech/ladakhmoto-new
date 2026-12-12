@@ -255,7 +255,7 @@ export const ladakhZanskarAdventure: (
                 description:
                     'This trip will take you to the highest point on the route, Khardung La (one of the highest passes in the world). After crossing the pass, you will ride towards the beautiful valley of Nubra. You can visit the Diskit Monastery, which has a large Maitreya Buddha statue. After that, you will continue your trip to the Hunder Sand Dunes, where you could ride camels that have two humps, known as Bactrian camels.',
                 overnight: 'Hotel in Hunder village',
-                hotel: hotelsMap?.['hotel-hillcrest']?.id,
+                hotel: hotelsMap?.['hotel-hill-crest']?.id,
             },
             {
                 title: 'Nubra Valley to Pangong Lake (via Shyok Valley)',
@@ -274,7 +274,7 @@ export const ladakhZanskarAdventure: (
                 description:
                     'So, Prepare for a spectacular trip that will take you along the breathtaking and exciting route of the Shyok river to reach the exquisite Pangong Lake. The trip will take you across rough mountain landscapes and periodically tiny rural settlements of the Ladakhi people. Before long, once you have reached the lake, you will see its numerous blue waters gets refracted and scattered by sunlight. The lake is spread across of India and Tibet and ranks among the highest salt water lakes in the world.',
                 overnight: 'Resort in Pangong',
-                hotel: hotelsMap?.['pangong-vista']?.id,
+                hotel: hotelsMap?.['pangong-vista-resort-resort']?.id,
             },
             {
                 title: 'Pangong Lake to Hanle',

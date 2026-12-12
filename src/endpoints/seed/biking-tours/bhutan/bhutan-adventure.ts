@@ -151,10 +151,7 @@ export const bhutanAdventure: (
                 media: mediaMap['bhutan-adventure-day3.webp'],
                 structuredHighlights: [
                     highlightsMap?.['chele-la-pass ']?.id,
-                    highlightsMap?.['thimphu-valley']?.id,
-                    highlightsMap?.['buddha-dordenma-statue']?.id,
-                    highlightsMap?.['tashichho-dzong']?.id,
-                    highlightsMap?.['clock-tower-square']?.id,
+                    highlightsMap?.['thimphu-sightseeing']?.id,
                 ].filter(Boolean),
                 activity: null,
                 description:

@@ -233,7 +233,7 @@ export const srinagarLadakhManali: (
                 description:
                     'So, Prepare for a spectacular trip that will take you along the breathtaking and exciting route of the Shyok river to reach the exquisite Pangong Lake. The trip will take you across rough mountain landscapes and periodically tiny rural settlements of the Ladakhi people. Before long, once you have reached the lake, you will see its numerous blue waters gets refracted and scattered by sunlight. The lake is spread across of India and Tibet and ranks among the highest salt water lakes in the world.',
                 overnight: 'Resort in Pangong',
-                hotel: hotelsMap?.['pangong-vista']?.id,
+                hotel: hotelsMap?.['pangong-vista-resort']?.id,
             },
             {
                 title: 'Pangong Lake to Leh via Changla Pass',
@@ -265,8 +265,8 @@ export const srinagarLadakhManali: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['srinagar-ladakh-manali-day9.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['Tanglangla-pass']?.id,
-                    highlightsMap?.['Gata-loops']?.id,
+                    highlightsMap?.['Taglangla-pass']?.id,
+                    highlightsMap?.['gata-loops']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
@@ -284,7 +284,7 @@ export const srinagarLadakhManali: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['srinagar-ladakh-manali-day10.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['baralacha-pass']?.id,
+                    highlightsMap?.['baralachala-pass']?.id,
                     highlightsMap?.['atal-tunnel']?.id,
                 ].filter(Boolean),
                 activity: '',

@@ -149,7 +149,7 @@ export const manaliLadakhSrinagar: (
                 media: mediaMap['manali-ladakh-srinagar-day3.webp'],
                 structuredHighlights: [
                     highlightsMap?.['atal-tunnel']?.id,
-                    highlightsMap?.['baralacha-pass']?.id,
+                    highlightsMap?.['baralachala-pass']?.id,
                 ].filter(Boolean),
                 activity: null,
                 description:
@@ -168,7 +168,7 @@ export const manaliLadakhSrinagar: (
                 media: mediaMap['manali-ladakh-srinagar-day4.webp'],
                 structuredHighlights: [
                     highlightsMap?.['gata-loops']?.id,
-                    highlightsMap?.['tanglangla-pass']?.id,
+                    highlightsMap?.['taglangla-pass']?.id,
                     highlightsMap?.['leh-city']?.id,
                 ].filter(Boolean),
                 activity: null,
@@ -233,7 +233,7 @@ export const manaliLadakhSrinagar: (
                 description:
                     'So, Prepare for a spectacular trip that will take you along the breathtaking and exciting route of the Shyok river to reach the exquisite Pangong Lake. The trip will take you across rough mountain landscapes and periodically tiny rural settlements of the Ladakhi people. Before long, once you have reached the lake, you will see its numerous blue waters gets refracted and scattered by sunlight. The lake is spread across of India and Tibet and ranks among the highest salt water lakes in the world.',
                 overnight: 'Resort in Pangong',
-                hotel: hotelsMap?.['pangong-vista']?.id,
+                hotel: hotelsMap?.['pangong-vista-resort']?.id,
             },
             {
                 title: 'Pangong Lake to Leh via Changla Pass',
@@ -285,8 +285,7 @@ export const manaliLadakhSrinagar: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['manali-ladakh-srinagar-day10.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['zojilal-pass']?.id,
-                    highlightsMap?.['kashmir-valley']?.id,
+                    highlightsMap?.['zojila-pass']?.id,
                     highlightsMap?.['sonmarg']?.id,
                 ].filter(Boolean),
                 activity: '',

@@ -267,14 +267,14 @@ export const ladakhAdventure: (
                 media: mediaMap['ladakh-adventure-day9.webp'],
                 structuredHighlights: [
                     highlightsMap?.['gata-loops']?.id,
-                    highlightsMap?.['baralacha-pass']?.id,
+                    highlightsMap?.['baralachala-pass']?.id,
                     highlightsMap?.['tsokar-lake']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
                     'Travel across sweeping valleys and mountain passes to Tsokar Lake, a saltwater lake that is a haven for migratory birds and wildlife. Guests learn about the fragile Himalayan ecosystem, spot yaks and wild asses, and enjoy simple, locally-sourced meals in a lakeside camp.',
                 overnight: 'Resort in Tsokar',
-                hotel: hotelsMap?.['royal-gasho-hotel']?.id,
+                hotel: hotelsMap?.['druk-resort']?.id,
             },
             {
                 title: 'Tsokar to Hanle (High-altitude Astronomy Village)',
