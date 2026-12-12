@@ -36,7 +36,7 @@ export const rajasthanAdventure: (
             mediaMap['rajasthan-adventure-overview-gallery-image-3.webp'],
             mediaMap['rajasthan-adventure-overview-gallery-image-4.webp'],
         ],
-        overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=1wyENQv96A4_ISVclVFNnOO6H6MdHuE4&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
+        overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=1EzILsy7FdLmMkY7VKB8DWg_buMBFjOU&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
         overviewVideo: {
             url: "https://www.youtube.com/watch?v=G7a_tPbcELY",
             video: null

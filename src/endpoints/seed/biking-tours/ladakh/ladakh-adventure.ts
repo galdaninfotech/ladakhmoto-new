@@ -36,7 +36,7 @@ export const ladakhAdventure: (
             mediaMap['ladakh-adventure-overview-gallery-image-3.webp'],
             mediaMap['ladakh-adventure-overview-gallery-image-4.webp'],
         ],
-        overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=1wyENQv96A4_ISVclVFNnOO6H6MdHuE4&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
+        overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=1F_w97vsveHlKqyOiJ0CXGh8qOJf6OiA&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
         overviewVideo: {
             url: "https://www.youtube.com/watch?v=G7a_tPbcELY",
             video: null

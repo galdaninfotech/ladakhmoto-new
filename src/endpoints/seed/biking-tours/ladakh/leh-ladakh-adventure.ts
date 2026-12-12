@@ -36,7 +36,7 @@ export const lehLadakhAdventure: (
             mediaMap['leh-ladakh-adventure-overview-gallery-image-3.webp'],
             mediaMap['leh-ladakh-adventure-overview-gallery-image-4.webp'],
         ],
-        overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=1wyENQv96A4_ISVclVFNnOO6H6MdHuE4&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
+        overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=1yjk3xvk1rSE6JEl_djaIKmLAcWceYr8&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
         overviewVideo: {
             url: "https://www.youtube.com/watch?v=G7a_tPbcELY",
             video: null
@@ -263,7 +263,7 @@ export const lehLadakhAdventure: (
                 difficulty: 'medium',
                 accommodation: ['hotel'],
                 meal: ['breakfast', 'dinner'],
-                media: mediaMap['leh-ladakh-adventure-day09.webp'],
+                media: mediaMap['leh-ladakh-adventure-day9.webp'],
                 structuredHighlights: [
                     highlightsMap?.['tsomoriri-lake']?.id,
                     highlightsMap?.['nomedic-village-korzok']?.id,
