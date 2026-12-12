@@ -31,10 +31,10 @@ export const manaliLadakhSrinagar: (
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['manali-ladakh-srinagar-overview.webp'],
         overviewGallery: [
-            mediaMap['manali-ladakh-srinagar-overview-gallery-image-1.webp'],
-            mediaMap['manali-ladakh-srinagar-overview-gallery-image-2.webp'],
-            mediaMap['manali-ladakh-srinagar-overview-gallery-image-3.webp'],
-            mediaMap['manali-ladakh-srinagar-overview-gallery-image-4.webp'],
+            { image: mediaMap['manali-ladakh-srinagar-overview-gallery-image-1.webp'] },
+            { image: mediaMap['manali-ladakh-srinagar-overview-gallery-image-2.webp'] },
+            { image: mediaMap['manali-ladakh-srinagar-overview-gallery-image-3.webp'] },
+            { image: mediaMap['manali-ladakh-srinagar-overview-gallery-image-4.webp'] },
         ],
         overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=11dkN41CzQ1Y6XGivR8Qmu7TZLG8TNKE&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
         overviewVideo: {

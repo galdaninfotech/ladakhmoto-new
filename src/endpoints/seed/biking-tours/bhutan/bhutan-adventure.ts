@@ -31,10 +31,10 @@ export const bhutanAdventure: (
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['bhutan-adventure-overview.webp'],
         overviewGallery: [
-            mediaMap['bhutan-adventure-overview-gallery-image-1.webp'],
-            mediaMap['bhutan-adventure-overview-gallery-image-2.webp'],
-            mediaMap['bhutan-adventure-overview-gallery-image-3.webp'],
-            mediaMap['bhutan-adventure-overview-gallery-image-4.webp'],
+            { image: mediaMap['bhutan-adventure-overview-gallery-image-1.webp'] },
+            { image: mediaMap['bhutan-adventure-overview-gallery-image-2.webp'] },
+            { image: mediaMap['bhutan-adventure-overview-gallery-image-3.webp'] },
+            { image: mediaMap['bhutan-adventure-overview-gallery-image-4.webp'] },
         ],
         overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=1H81S0nRLSukv77Bm_W0Iuk6y_7sryZ0&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
         overviewVideo: {

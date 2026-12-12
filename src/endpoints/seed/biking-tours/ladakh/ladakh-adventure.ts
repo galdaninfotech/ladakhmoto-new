@@ -31,10 +31,10 @@ export const ladakhAdventure: (
         meal: ['breakfast', 'dinner'],
         overviewImage: mediaMap['ladakh-adventure-overview.webp'],
         overviewGallery: [
-            mediaMap['ladakh-adventure-overview-gallery-image-1.webp'],
-            mediaMap['ladakh-adventure-overview-gallery-image-2.webp'],
-            mediaMap['ladakh-adventure-overview-gallery-image-3.webp'],
-            mediaMap['ladakh-adventure-overview-gallery-image-4.webp'],
+            { image: mediaMap['ladakh-adventure-overview-gallery-image-1.webp'] },
+            { image: mediaMap['ladakh-adventure-overview-gallery-image-2.webp'] },
+            { image: mediaMap['ladakh-adventure-overview-gallery-image-3.webp'] },
+            { image: mediaMap['ladakh-adventure-overview-gallery-image-4.webp'] },
         ],
         overviewMap: "<iframe src=\"https://www.google.com/maps/d/embed?mid=1F_w97vsveHlKqyOiJ0CXGh8qOJf6OiA&ehbc=2E312F\" width=\"640\" height=\"480\"></iframe>",
         overviewVideo: {
