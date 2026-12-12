@@ -205,7 +205,7 @@ export const manaliLadakhSrinagar: (
                 difficulty: 'medium',
                 accommodation: ['hotel'],
                 meal: ['breakfast', 'dinner'],
-                media: mediaMap['ladakh-adventure-day6.webp'],
+                media: mediaMap['manali-ladakh-srinagar-day6.webp'],
                 structuredHighlights: [
                     highlightsMap?.['turtuk-village']?.id,
                     highlightsMap?.['balti-culture']?.id,

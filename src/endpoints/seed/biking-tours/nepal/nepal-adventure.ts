@@ -209,7 +209,7 @@ export const nepalAdventure: (
                 difficulty: 'medium',
                 accommodation: ['hotel'],
                 meal: ['breakfast', 'dinner'],
-                media: mediaMap['ladakh-adventure-day6.webp'],
+                media: mediaMap['nepal-adventure-day6.webp'],
                 structuredHighlights: [
                     highlightsMap?.['kali-gandaki-gorge']?.id,
                     highlightsMap?.['kusma-suspension-bridge']?.id,

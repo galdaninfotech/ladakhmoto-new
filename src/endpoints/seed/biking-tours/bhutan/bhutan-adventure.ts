@@ -212,7 +212,7 @@ export const bhutanAdventure: (
                 difficulty: 'medium',
                 accommodation: ['hotel'],
                 meal: ['breakfast', 'dinner'],
-                media: mediaMap['ladakh-adventure-day6.webp'],
+                media: mediaMap['bhutan-adventure-day6.webp'],
                 structuredHighlights: [
                     highlightsMap?.['pelela-pass']?.id,
                     highlightsMap?.['trongsa-dzong']?.id,

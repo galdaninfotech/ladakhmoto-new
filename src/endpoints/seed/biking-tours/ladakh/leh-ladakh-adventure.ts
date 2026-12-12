@@ -187,7 +187,7 @@ export const lehLadakhAdventure: (
                 difficulty: 'medium',
                 accommodation: ['hotel'],
                 meal: ['breakfast', 'dinner'],
-                media: mediaMap['ladakh-adventure-day5.webp'],
+                media: mediaMap['leh-ladakh-adventure-day5.webp'],
                 structuredHighlights: [
                     highlightsMap?.['turtuk-village']?.id,
                     highlightsMap?.['balti-culture']?.id,

@@ -226,7 +226,7 @@ export const rajasthanAdventure: (
                 difficulty: 'medium',
                 accommodation: ['hotel'],
                 meal: ['breakfast', 'dinner'],
-                media: mediaMap['ladakh-adventure-day7.webp'],
+                media: mediaMap['rajasthan-adventure-day7.webp'],
                 structuredHighlights: [
                     highlightsMap?.['kumbhalgarh-fort ']?.id,
                     highlightsMap?.['aravalli-mountain']?.id,
