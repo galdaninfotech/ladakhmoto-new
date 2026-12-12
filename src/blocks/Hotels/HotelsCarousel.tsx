@@ -166,6 +166,7 @@ export function HotelsCarousel({ hotels }: HotelsCarouselProps) {
                 {/* Background Hotel Image */}
                 {(() => {
                   const primaryImage = hotel.gallery?.[0]?.image
+                  console.log(hotel)
                   return typeof primaryImage === 'object' && primaryImage !== null ? (
                     <div className="absolute inset-0 w-full h-full overflow-hidden">
                       <Media
@@ -173,7 +174,7 @@ export function HotelsCarousel({ hotels }: HotelsCarouselProps) {
                         alt={hotel.name}
                         fill
                         pictureClassName="absolute inset-0 w-full h-full"
-                        imgClassName="h-full w-full object-cover transition-all duration-700 ease-in-out scale-100 origin-left group-hover:scale-150 blur-[1px] group-hover:blur-none"
+                        imgClassName="h-full w-full transition-all duration-700 ease-in-out scale-100 origin-left group-hover:scale-150 blur-none group-hover:blur-none"
                       />
                     </div>
                   ) : null

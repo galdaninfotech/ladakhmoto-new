@@ -16,7 +16,7 @@ async function HotelsComponent() {
       name: true,
       description: true,
       website: true,
-      image: true,
+      gallery: true,
       starRating: true,
     },
   })

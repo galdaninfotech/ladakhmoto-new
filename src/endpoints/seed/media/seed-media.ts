@@ -218,6 +218,7 @@ export const seedMedia = async ({
     { path: 'public/images/team' },
     { path: 'public/images/hotels' },
     { path: 'public/images/destinations' },
+    { path: 'public/images/bikes-provided' },
 
     { path: 'public/images/highlights/acclimatization' },
     { path: 'public/images/highlights/ajmer-ghats' },
