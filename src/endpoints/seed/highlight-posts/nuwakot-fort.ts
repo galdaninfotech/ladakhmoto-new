@@ -22,7 +22,7 @@ export const nuwakotFort: (args: PostArgs) => RequiredDataFromCollectionSlug<'hi
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: 'A historic hilltop fortress showcasing Nepal\'s royal heritage, traditional architecture and unification history.',
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const nuwakotFort: (args: PostArgs) => RequiredDataFromCollectionSlug<'hi
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: 'Nuwakot Fort is a historic landmark where King Prithvi Narayan Shah established a strategic base during Nepal\'s unification in the 18th century. Famous for its seven-storey Nuwakot Durbar, traditional Newari architecture and ancient temples, the fort offers a fascinating glimpse into Nepal\'s rich history and culture.',
                                 version: 1,
                             },
                         ],

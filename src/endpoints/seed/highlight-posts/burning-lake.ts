@@ -22,7 +22,7 @@ export const burningLake: (args: PostArgs) => RequiredDataFromCollectionSlug<'hi
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: "A sacred natural pool in Bhutan, renowned for its spiritual legends, colourful prayer flags and serene surroundings.",
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const burningLake: (args: PostArgs) => RequiredDataFromCollectionSlug<'hi
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: "Located in the Tang Valley of Bumthang, Mebar Tsho, also known as the Burning Lake, is one of Bhutan’s most sacred pilgrimage sites. According to legend, the Buddhist treasure discoverer Pema Lingpa dived into its waters holding a burning butter lamp and emerged with sacred treasures while the flame remained alight. Surrounded by rocky cliffs and prayer flags, it is a place of deep spiritual and cultural significance.",
                                 version: 1,
                             },
                         ],

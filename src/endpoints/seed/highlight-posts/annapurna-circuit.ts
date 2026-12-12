@@ -22,7 +22,7 @@ export const annapurnaCircuit: (args: PostArgs) => RequiredDataFromCollectionSlu
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: "One of the world's most spectacular trekking routes, offering breathtaking Himalayan landscapes, traditional villages and dramatic mountain passes.",
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const annapurnaCircuit: (args: PostArgs) => RequiredDataFromCollectionSlu
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: "The Annapurna Circuit is a legendary trekking route in Nepal that winds through the Annapurna mountain range, crossing diverse landscapes, remote villages and deep river valleys. The journey's highlight is Thorong La Pass (5,416 m), one of the world's highest trekking passes. Along the way, travellers experience stunning Himalayan views, Buddhist monasteries and the rich culture of local mountain communities.",
                                 version: 1,
                             },
                         ],

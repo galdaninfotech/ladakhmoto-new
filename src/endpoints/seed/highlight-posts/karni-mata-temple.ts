@@ -22,7 +22,7 @@ export const karniMataTemple: (args: PostArgs) => RequiredDataFromCollectionSlug
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: "A unique and sacred temple in Rajasthan, famous for its thousands of revered rats and fascinating religious traditions.",
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const karniMataTemple: (args: PostArgs) => RequiredDataFromCollectionSlug
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: "Located in Deshnok, near Bikaner, Rajasthan, Karni Mata Temple is one of India's most unusual pilgrimage sites. Dedicated to Goddess Karni Mata, the temple is renowned for the thousands of rats, known as kabbas, that are considered sacred and worshipped by devotees. Its beautiful marble architecture, intricate silver doors and distinctive traditions make it a remarkable cultural attraction.",
                                 version: 1,
                             },
                         ],

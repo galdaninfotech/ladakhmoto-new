@@ -203,7 +203,7 @@ export function HighlightsCarousel({ highlights }: HighlightsCarouselProps) {
                       </h3>
                       
                       {rawIntro && (
-                        <p className="font-sans text-[11px] text-foreground/80 mt-2 line-clamp-3">
+                        <p className="font-sans text-[11px] text-foreground/80 dark:text-black/80 mt-2 line-clamp-3">
                           {rawIntro}
                         </p>
                       )}

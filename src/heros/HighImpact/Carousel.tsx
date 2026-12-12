@@ -172,23 +172,23 @@ function CarouselNavigation({ className, classNameButton, alwaysShow }: Carousel
         type="button"
         aria-label="Previous slide"
         className={cn(
-          "pointer-events-auto h-fit w-fit bg-gray-500 backdrop-blur-sm rounded-full p-3 transition-all duration-300 hover:bg-accent shadow-lg opacity-100",
+          "pointer-events-auto cursor-pointer h-fit w-fit bg-gray-500 backdrop-blur-sm rounded-full p-3 transition-all duration-300 hover:bg-accent shadow-lg opacity-100",
           classNameButton,
         )}
         onClick={goToPrevious}
       >
-        <ChevronLeft className="text-white stroke-white" size={20} />
+        <ChevronLeft className="text-white cursor-pointer stroke-white" size={20} />
       </button>
       <button
         type="button"
         className={cn(
-          "pointer-events-auto h-fit w-fit bg-gray-500 backdrop-blur-sm rounded-full p-3 transition-all duration-300 hover:bg-accent shadow-lg opacity-100",
+          "pointer-events-auto cursor-pointer h-fit w-fit bg-gray-500 backdrop-blur-sm rounded-full p-3 transition-all duration-300 hover:bg-accent shadow-lg opacity-100",
           classNameButton,
         )}
         aria-label="Next slide"
         onClick={goToNext}
       >
-        <ChevronRight className="text-white stroke-white" size={20} />
+        <ChevronRight className="text-white cursor-pointer stroke-white" size={20} />
       </button>
     </div>
   )

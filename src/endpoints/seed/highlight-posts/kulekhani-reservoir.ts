@@ -22,7 +22,7 @@ export const kulekhaniReservoir: (args: PostArgs) => RequiredDataFromCollectionS
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: "A scenic mountain reservoir in Nepal, surrounded by lush green hills and offering peaceful lakeside views.",
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const kulekhaniReservoir: (args: PostArgs) => RequiredDataFromCollectionS
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: "Located in the Makwanpur district of Nepal, Kulekhani Reservoir, also known as Indrasarovar Lake, is the country's largest artificial lake. Surrounded by forested hills and traditional villages, it offers beautiful landscapes, boating opportunities and a peaceful escape from busy city life. It is a popular stop for nature lovers and travellers exploring the countryside around Kathmandu.",
                                 version: 1,
                             },
                         ],

@@ -22,7 +22,7 @@ export const chitwanNationalPark: (args: PostArgs) => RequiredDataFromCollection
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: "A UNESCO World Heritage Site renowned for its rich wildlife, lush forests and unforgettable jungle safari experiences.",
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const chitwanNationalPark: (args: PostArgs) => RequiredDataFromCollection
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: "Located in southern Nepal, Chitwan National Park is one of Asia’s finest wildlife destinations. Home to the endangered one-horned rhinoceros, Bengal tigers, elephants, crocodiles and hundreds of bird species, the park offers exciting jungle safaris, canoe rides and nature walks. Its diverse ecosystems and rich biodiversity make it a must-visit destination for wildlife and nature enthusiasts.",
                                 version: 1,
                             },
                         ],

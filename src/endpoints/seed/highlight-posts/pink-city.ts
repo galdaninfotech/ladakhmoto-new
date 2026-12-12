@@ -22,7 +22,7 @@ export const pinkCity: (args: PostArgs) => RequiredDataFromCollectionSlug<'highl
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: "India's iconic Pink City, renowned for its royal palaces, magnificent forts, vibrant markets and rich Rajasthani heritage.",
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const pinkCity: (args: PostArgs) => RequiredDataFromCollectionSlug<'highl
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: "Jaipur, the capital of Rajasthan, is famous for its distinctive pink-coloured architecture and royal heritage. Founded in 1727 by Maharaja Sawai Jai Singh II, the city is home to magnificent landmarks such as Hawa Mahal, City Palace and Amber Fort. With its colourful bazaars, traditional handicrafts and rich culture, Jaipur offers a fascinating glimpse into Rajasthan's royal past.",
                                 version: 1,
                             },
                         ],

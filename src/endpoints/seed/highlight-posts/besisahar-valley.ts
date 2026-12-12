@@ -22,7 +22,7 @@ export const besisaharValley: (args: PostArgs) => RequiredDataFromCollectionSlug
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: "A beautiful Himalayan valley in Nepal, known for its scenic landscapes, traditional villages and spectacular views of the surrounding mountains.",
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const besisaharValley: (args: PostArgs) => RequiredDataFromCollectionSlug
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: "Located in Nepal’s Lamjung District, Besisahar is a charming mountain town and the gateway to the famous Annapurna Circuit. Surrounded by green hills, rivers, terraced fields and traditional settlements, it offers a glimpse of rural Nepali life and serves as an important starting point for Himalayan adventures.",
                                 version: 1,
                             },
                         ],

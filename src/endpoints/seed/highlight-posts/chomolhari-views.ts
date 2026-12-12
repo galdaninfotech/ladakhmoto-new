@@ -22,7 +22,7 @@ export const chomolhariViews: (args: PostArgs) => RequiredDataFromCollectionSlug
                         children: [
                             {
                                 type: 'text',
-                                text: 'iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii',
+                                text: "Breathtaking views of Mount Jomolhari, one of Bhutan's most majestic Himalayan peaks, surrounded by pristine mountain landscapes.",
                                 version: 1,
                             },
                         ],
@@ -47,7 +47,7 @@ export const chomolhariViews: (args: PostArgs) => RequiredDataFromCollectionSlug
                         children: [
                             {
                                 type: 'text',
-                                text: 'dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd',
+                                text: "Rising to approximately 7,326 metres, Mount Jomolhari lies along the Bhutan-Tibet border and is considered one of Bhutan's most sacred mountains. Its snow-covered summit, dramatic valleys and untouched alpine surroundings create spectacular scenery. The region offers unforgettable views and is a highlight for travellers exploring Bhutan's Himalayan landscapes.",
                                 version: 1,
                             },
                         ],
