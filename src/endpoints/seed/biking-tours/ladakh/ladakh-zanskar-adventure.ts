@@ -109,7 +109,6 @@ export const ladakhZanskarAdventure: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['ladakh-zanskar-adventure-day1.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['delhi-sightseeing']?.id,
                 ].filter(Boolean),
                 activity: 'acclimatization, rest and expore delhi',
@@ -130,6 +129,7 @@ export const ladakhZanskarAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['leh-market']?.id,
+                    highlightsMap?.['bike-handover']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
@@ -189,7 +189,6 @@ export const ladakhZanskarAdventure: (
                 media: mediaMap['ladakh-zanskar-adventure-day5.webp'],
                 structuredHighlights: [
                     highlightsMap?.['aryan-valley']?.id,
-                    highlightsMap?.['lamayuru-monastery']?.id,
                 ].filter(Boolean),
                 activity: null,
                 description:
@@ -230,6 +229,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['zangskar-river']?.id,
                     highlightsMap?.['karsha-monastery']?.id,
                     highlightsMap?.['stongdey-monastery']?.id,
+                    highlightsMap?.['zanskar-river']?.id,
                 ].filter(Boolean),
                 activity: null,
                 description:
@@ -267,7 +267,7 @@ export const ladakhZanskarAdventure: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['ladakh-zanskar-adventure-day9.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['shayok-valley']?.id,
+                    highlightsMap?.['shyok-river']?.id,
                     highlightsMap?.['pangong-lake']?.id,
                 ].filter(Boolean),
                 activity: '',
@@ -345,6 +345,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['puga-valley']?.id,
                     highlightsMap?.['tsokar-lake']?.id,
                     highlightsMap?.['tanglangla-pass']?.id,
+                    highlightsMap?.['farewell-dinner']?.id,
                 ].filter(Boolean),
                 activity: null,
                 description:

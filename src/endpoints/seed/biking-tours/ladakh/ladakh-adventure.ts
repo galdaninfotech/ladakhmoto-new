@@ -108,7 +108,6 @@ export const ladakhAdventure: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['ladakh-adventure-day1.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['delhi-sightseeing']?.id,
                 ].filter(Boolean),
                 activity: 'acclimatization, rest and expore delhi',
@@ -129,6 +128,7 @@ export const ladakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['leh-market']?.id,
+                    highlightsMap?.['bike-handover']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
@@ -187,7 +187,7 @@ export const ladakhAdventure: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['ladakh-adventure-day5.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['lamayuru']?.id,
+                    highlightsMap?.['lamayuru-monastery']?.id,
                     highlightsMap?.['fotula-pass']?.id,
                 ].filter(Boolean),
                 activity: null,
@@ -249,6 +249,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['gonbo-rangjon']?.id,
                     highlightsMap?.['phuktal-monastery']?.id,
                     highlightsMap?.['shinkula-pass']?.id,
+                    highlightsMap?.['jispa']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
@@ -288,6 +289,7 @@ export const ladakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['hanle-observatory']?.id,
                     highlightsMap?.['stargazing-night']?.id,
+                    highlightsMap?.['puga-valley']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
@@ -342,6 +344,8 @@ export const ladakhAdventure: (
                 media: mediaMap['ladakh-adventure-day13.webp'],
                 structuredHighlights: [
                     highlightsMap?.['leh-city']?.id,
+                    highlightsMap?.['leh-market']?.id,
+                    highlightsMap?.['farewell-dinner']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:

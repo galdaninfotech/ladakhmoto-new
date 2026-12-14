@@ -109,7 +109,6 @@ export const srinagarLadakhManali: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['srinagar-ladakh-manali-day1.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['delhi-sightseeing']?.id,
                 ].filter(Boolean),
                 activity: 'acclimatization, rest and expore delhi',
@@ -130,7 +129,8 @@ export const srinagarLadakhManali: (
                 structuredHighlights: [
                     highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['dal-lake']?.id,
-                    highlightsMap?.['mughal-garden']?.id,
+                    highlightsMap?.['mughal-gardens']?.id,
+                    highlightsMap?.['bike-handover']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
@@ -150,6 +150,7 @@ export const srinagarLadakhManali: (
                 structuredHighlights: [
                     highlightsMap?.['zojila-pass']?.id,
                     highlightsMap?.['kashmir-valley']?.id,
+                    highlightsMap?.['sonmarg']?.id,
                 ].filter(Boolean),
                 activity: null,
                 description:
@@ -226,7 +227,7 @@ export const srinagarLadakhManali: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['srinagar-ladakh-manali-day7.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['shayok-river']?.id,
+                    highlightsMap?.['shyok-river']?.id,
                     highlightsMap?.['pangong-lake']?.id,
                 ].filter(Boolean),
                 activity: null,
@@ -265,7 +266,7 @@ export const srinagarLadakhManali: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['srinagar-ladakh-manali-day9.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['Taglangla-pass']?.id,
+                    highlightsMap?.['taglangla-pass']?.id,
                     highlightsMap?.['gata-loops']?.id,
                 ].filter(Boolean),
                 activity: '',
@@ -286,6 +287,7 @@ export const srinagarLadakhManali: (
                 structuredHighlights: [
                     highlightsMap?.['baralachala-pass']?.id,
                     highlightsMap?.['atal-tunnel']?.id,
+                    highlightsMap?.['farewell-dinner']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:

@@ -109,7 +109,6 @@ export const lehLadakhAdventure: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['leh-ladakh-adventure-day1.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['delhi-sightseeing']?.id,
                 ].filter(Boolean),
                 activity: 'acclimatization, rest and expore delhi',
@@ -130,6 +129,7 @@ export const lehLadakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['bike-checkup']?.id,
+                    highlightsMap?.['bike-handover']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
@@ -208,7 +208,7 @@ export const lehLadakhAdventure: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['leh-ladakh-adventure-day6.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['shayok-river']?.id,
+                    highlightsMap?.['shyok-river']?.id,
                     highlightsMap?.['pangong-lake']?.id,
                 ].filter(Boolean),
                 activity: null,
@@ -286,7 +286,8 @@ export const lehLadakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['puga-valley']?.id,
                     highlightsMap?.['tsokar-lake']?.id,
-                    highlightsMap?.['tanglangla-pass']?.id,
+                    highlightsMap?.['taglangla-pass']?.id,
+                    highlightsMap?.['farewell-dinner']?.id,
                 ].filter(Boolean),
                 activity: null,
                 description:

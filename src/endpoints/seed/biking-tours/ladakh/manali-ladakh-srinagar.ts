@@ -109,7 +109,6 @@ export const manaliLadakhSrinagar: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['manali-ladakh-srinagar-day1.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['delhi-sightseeing']?.id,
                 ].filter(Boolean),
                 activity: 'acclimatization, rest and expore delhi',
@@ -130,7 +129,7 @@ export const manaliLadakhSrinagar: (
                 structuredHighlights: [
                     highlightsMap?.['acclimatization']?.id,
                     highlightsMap?.['mall-road']?.id,
-                    highlightsMap?.['bike-checkup']?.id,
+                    highlightsMap?.['bike-handover']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
@@ -226,7 +225,7 @@ export const manaliLadakhSrinagar: (
                 meal: ['breakfast', 'dinner'],
                 media: mediaMap['manali-ladakh-srinagar-day7.webp'],
                 structuredHighlights: [
-                    highlightsMap?.['shayok-river']?.id,
+                    highlightsMap?.['shyok-river']?.id,
                     highlightsMap?.['pangong-lake']?.id,
                 ].filter(Boolean),
                 activity: null,
@@ -287,6 +286,7 @@ export const manaliLadakhSrinagar: (
                 structuredHighlights: [
                     highlightsMap?.['zojila-pass']?.id,
                     highlightsMap?.['sonmarg']?.id,
+                    highlightsMap?.['farewell-dinner']?.id,
                 ].filter(Boolean),
                 activity: '',
                 description:
