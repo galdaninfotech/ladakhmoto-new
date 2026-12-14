@@ -1,5 +1,3 @@
- 
- 
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { RequiredDataFromCollectionSlug } from 'payload'
@@ -9,9 +7,7 @@ type HomeArgs = {
   mediaMap: Record<string, any>
 }
 
-export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> = ({
-  mediaMap,
-}) => {
+export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> = ({ mediaMap }) => {
   return {
     slug: 'home',
     _status: 'published',
@@ -20,60 +16,65 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
       slides: [
         {
           image: mediaMap['slide1.webp'],
-          title: 'Magnificent Pangong Lake',
-          subtitle: 'The Ultimate Summer Deal',
-          offerTitle: 'Starting At $2,500.00',
-          offerDescription: 'Hotel | Meal | Bike | Fuel | Mechanic and Backup Vehicle',
-          offerBtnText: 'View Deal',
-          offerUrl: '/bike-tours/leh-ladakh-adventure',
-          cta1Text: 'Call Us',
-          cta2Text: 'Book Now',
+          title: 'Discover Ladakh',
+          subtitle: 'Discover the magic of the mighty Himalayas.',
+          offerTitle: 'Your Himalayan Adventure Awaits',
+          offerDescription:
+            'Explore our handpicked Ladakh motorcycle tours, from scenic valley rides to thrilling high-altitude expeditions.',
+          offerBtnText: 'Explore Ladakh',
+          offerUrl: 'https://vistajourneys.com/bike-tours/ladakh-adventure',
+          cta1Text: 'View Tours',
+          cta2Text: 'Enquire Now',
         },
         {
           image: mediaMap['slide2.webp'],
-          title: 'Conquest of Umling La',
-          subtitle: 'Ride At 19,024 Feet',
-          offerTitle: 'Starting At $3,500.00',
-          offerDescription: 'Hotel | Bike & Fuel | Backup SUV | Oxygen Support',
-          offerBtnText: 'Explore',
-          offerUrl: '/bike-tours/ladakh-with-umlingla',
-          cta1Text: 'Call Us',
+          title: 'Umling La Expedition',
+          subtitle: "Conquer the world's highest motorable pass",
+          offerTitle: 'The Ultimate High-Altitude Ride',
+          offerDescription:
+            'Experience remote Himalayan landscapes, pristine lakes and legendary mountain roads on our Ladakh expeditions.',
+          offerBtnText: 'Discover Umling La',
+          offerUrl: 'https://vistajourneys.com/bike-tours/ladakh-adventure',
+          cta1Text: 'Explore Tour',
           cta2Text: 'Book Now',
         },
         {
           image: mediaMap['slide3.webp'],
-          title: 'Mystic Valleys of Ladakh',
-          subtitle: 'Premium Family Package',
-          offerTitle: 'Starting At $2,500.00',
-          offerDescription: 'Hotel | Private Transport | Local Guide | Permits',
-          offerBtnText: 'Customize',
-          offerUrl: '/holiday-packages',
-          cta1Text: 'Call Us',
-          cta2Text: 'Book Now',
+          title: 'Nepal Motorcycle Adventures',
+          subtitle: 'Discover Nepal, one ride at a time.',
+          offerTitle: 'Explore the Nepal Himalayas',
+          offerDescription:
+            "Discover our motorcycle journeys through Nepal's dramatic mountain roads, traditional villages and breathtaking valleys.",
+          offerBtnText: 'Explore Nepal',
+          offerUrl: 'https://vistajourneys.com/bike-tours/nepal-adventure',
+          cta1Text: 'View Tour',
+          cta2Text: 'Enquire Now',
         },
         {
           image: mediaMap['slide4.webp'],
-          title: 'The Untamed Zanskar',
-          subtitle: 'Off-road Biking Excitement',
-          offerTitle: 'Starting At $2,000.00',
-          offerDescription: 'Bikes | Camping | Food | Fuel | Mechanical Support',
-          offerBtnText: 'Claim Offer',
-          offerUrl: '/bike-tours/leh-zanskar-leh',
-          cta1Text: 'Call Us',
-          cta2Text: 'Book Now',
+          title: 'Bhutan Motorcycle Adventure',
+          subtitle: 'Ride through the Kingdom of Happiness.',
+          offerTitle: 'Experience the Land of the Thunder Dragon',
+          offerDescription:
+            "Explore Bhutan's iconic mountain passes, historic dzongs and beautiful valleys on an unforgettable motorcycle journey.",
+          offerBtnText: 'Discover Bhutan',
+          offerUrl: 'https://vistajourneys.com/bike-tours/bhutan-adventure',
+          cta1Text: 'View Tour',
+          cta2Text: 'Enquire Now',
         },
         {
           image: mediaMap['slide5.webp'],
-          title: 'Trans-Himalayan Odyssey',
-          subtitle: 'Srinagar, Leh, Manali Loop',
-          offerTitle: 'Starting At $3,000.00',
-          offerDescription: 'Hotel | Meal | Bike | Fuel | Mechanic and Backup Vehicle',
-          offerBtnText: 'Get Quote',
-          offerUrl: '/bike-tours/srinagar-leh-manali',
-          cta1Text: 'Call Us',
+          title: 'Rajasthan Motorcycle Adventure',
+          subtitle: 'Discover the colours of royal Rajasthan.',
+          offerTitle: 'Discover Royal Rajasthan',
+          offerDescription:
+            "From Jaisalmer's golden dunes to Udaipur's beautiful lakes, experience the best of Rajasthan on two wheels.",
+          offerBtnText: 'Explore Rajasthan',
+          offerUrl: 'https://vistajourneys.com/bike-tours/rajasthan-adventure',
+          cta1Text: 'View Tour',
           cta2Text: 'Book Now',
         },
-      ].filter(slide => slide.image),
+      ].filter((slide) => slide.image),
     },
     layout: [
       {
@@ -143,7 +144,7 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
                     format: 0,
                     mode: 'normal',
                     style: '',
-                    text: "Why choose Ladakh Moto? Because when you travel with us, you not only experience an unforgettable adventure through Leh and Ladakh, you also support a local enterprise committed to responsible and sustainable tourism.",
+                    text: 'Why choose Ladakh Moto? Because when you travel with us, you not only experience an unforgettable adventure through Leh and Ladakh, you also support a local enterprise committed to responsible and sustainable tourism.',
                     type: 'text',
                     version: 1,
                   },
@@ -171,7 +172,8 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
         image: mediaMap['slide1.webp'],
         title: 'DEAL OF THE DAY',
         subTitle: 'Exclusive Ride Package',
-        description: 'Conquer the highest motorable passes in the world, ride along the pristine Pangong Lake.',
+        description:
+          'Conquer the highest motorable passes in the world, ride along the pristine Pangong Lake.',
         startDate: '2026-07-20T00:00:00.000Z',
         endDate: '2026-07-30T00:00:00.000Z',
         price: 'Starting at $2,500.00',
