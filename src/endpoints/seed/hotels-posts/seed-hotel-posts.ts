@@ -231,7 +231,7 @@ export const seedHotelPosts = async ({
     depth: 0,
     draft: false,
     context: req.context,
-    data: hotelLehPlaza({ mediaMap, author: demoAuthor }),
+    data: hotelMandawaVilas({ mediaMap, author: demoAuthor }),
   })
 
   const hotelNamraDoc = await payload.create({
