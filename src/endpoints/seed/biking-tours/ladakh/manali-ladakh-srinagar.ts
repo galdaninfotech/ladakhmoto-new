@@ -131,7 +131,7 @@ export const manaliLadakhSrinagar: (
                     highlightsMap?.['mall-road']?.id,
                     highlightsMap?.['bike-handover']?.id,
                 ].filter(Boolean),
-                activity: '',
+                activity: "",
                 description:
                     'Begin your adventure with a scenic journey from Delhi to Manali by luxury Volvo bus or private taxi, taking approximately 7-10 hours. As you leave the bustling city behind, enjoy the changing landscapes, from the open plains to the winding mountain roads, lush valleys, and beautiful views of the Himalayas. Upon arrival in Manali, check into your hotel and take the rest of the day to relax and acclimatise to the mountain altitude. Our team and your motorcycles will be ready and waiting at the hotel, with everything prepared for your upcoming expedition. Get a good night\'s rest, as the real adventure begins tomorrow as we ride towards the breathtaking landscapes of Ladakh',
                 overnight: 'Hotel in Manali',
@@ -150,7 +150,7 @@ export const manaliLadakhSrinagar: (
                     highlightsMap?.['atal-tunnel']?.id,
                     highlightsMap?.['baralachala-pass']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'The adventure begins with a ride through the famous Atal tunnel, offering stunning views of the lush Kullu Valley. After crossing the tunnel, you\'ll descend into the Lahaul Valley, passing Keylong, and continue the ascent to the majestic Baralacha La Pass. The ride is thrilling, with changing landscapes from green valleys to barren high altitude deserts',
                 overnight: 'Camp in Serchu ',
@@ -170,7 +170,7 @@ export const manaliLadakhSrinagar: (
                     highlightsMap?.['taglangla-pass']?.id,
                     highlightsMap?.['leh-city']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     "After breakfast, head towards Leh, riding through stunning landscapes and crossing Tanglang la. The route offers breathtaking views of the mountains and valleys. The hairpin bends (Gataloops) on the Manali to Leh route offer a thrilling and challenging ride, winding through steep mountainsides with dramatic views of the surrounding valleys.",
                 overnight: 'Hotel in Leh',
@@ -190,7 +190,7 @@ export const manaliLadakhSrinagar: (
                     highlightsMap?.['diskit-monastery']?.id,
                     highlightsMap?.['hunder-sand-dunes']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'This trip will take you to the highest point on the route, Khardung La (one of the highest passes in the world). After crossing the pass, you will ride towards the beautiful valley of Nubra. You can visit the Diskit Monastery, which has a large Maitreya Buddha statue. After that, you will continue your trip to the Hunder Sand Dunes, where you could ride camels that have two humps, known as Bactrian camels.',
                 overnight: 'Hotel in Nubra valley',
@@ -209,7 +209,7 @@ export const manaliLadakhSrinagar: (
                     highlightsMap?.['turtuk-village']?.id,
                     highlightsMap?.['balti-culture']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'Today, we will go on an excursion to Turtuk, a remote and isolated village located close to the protecetd India Pakistan border, which is culturally diverse. Turtuk portrays the vividness of esteemed culture of balti, which is quite different from rest of Ladakh. This part of the ride lets you explore the village, interact with locals, and savor the views of the Apricot orchid\'s farms before heading back to Hunder for an overnight stay',
                 overnight: 'Hotel in Nubra valley',
@@ -228,7 +228,7 @@ export const manaliLadakhSrinagar: (
                     highlightsMap?.['shyok-river']?.id,
                     highlightsMap?.['pangong-lake']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'So, Prepare for a spectacular trip that will take you along the breathtaking and exciting route of the Shyok river to reach the exquisite Pangong Lake. The trip will take you across rough mountain landscapes and periodically tiny rural settlements of the Ladakhi people. Before long, once you have reached the lake, you will see its numerous blue waters gets refracted and scattered by sunlight. The lake is spread across of India and Tibet and ranks among the highest salt water lakes in the world.',
                 overnight: 'Resort in Pangong',
@@ -248,7 +248,7 @@ export const manaliLadakhSrinagar: (
                     highlightsMap?.['thiksey-monastery']?.id,
                     highlightsMap?.['leh-market']?.id,
                 ].filter(Boolean),
-                activity: '',
+                activity: "",
                 description:
                     'The return trip to Leh may commence after breakfast, during which you will get to cross Changla Pass, one of the Highest passes and it is also possible to stop for some sightseeing including one of the best monasteries in Ladakh, Thiksey Monastery which is beautiful in its architecture style and its surrounding views. Proceed with riding back to Leh and this time you could opt for some rest and sightseeing for all the places that you might have left earlier.',
                 overnight: 'Hotel in Leh',
@@ -268,7 +268,7 @@ export const manaliLadakhSrinagar: (
                     highlightsMap?.['indus-valley']?.id,
                     highlightsMap?.['fotula-pass']?.id,
                 ].filter(Boolean),
-                activity: '',
+                activity: "",
                 description:
                     'Today ride towards Kargil, a town of great antiquity in Ladakh. On the way, visit the Magnetic Hill and Gurudwara Pathar Sahib and then head on to visit Lamayuru Gompa, which is regarded as one of the oldest and most exquisite monasteries in Ladakh. From Lamayuru, move ahead to Kargil War Memorial, a homage paying place for the soldiers who died during Kargil War. Be in Kargil by sunset.',
                 overnight: 'Hotel in Kargil',
@@ -288,7 +288,7 @@ export const manaliLadakhSrinagar: (
                     highlightsMap?.['sonmarg']?.id,
                     highlightsMap?.['farewell-dinner']?.id,
                 ].filter(Boolean),
-                activity: '',
+                activity: "",
                 description:
                     'We were going to start off the ride to Srinagar through the arduous and picturesque Zoji La Pass that has breathtaking views of the Himalayan mountain range. Get on the bikes and go to Drass, which is the second coldest place on earth. After a descent of the Zoji La, one will cross over the vast green plains of Sonamarg after which the alluring city of Srinagar is finally reached. Look forward to enjoying a farewell dinner whilst reminiscing all the good times you had in your tour.',
                 overnight: 'Hotel in Srinagar',
@@ -306,7 +306,7 @@ export const manaliLadakhSrinagar: (
                 structuredHighlights: [
                     highlightsMap?.['kashmir-valley']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'After completing your unforgettable motorcycle expedition from Manali through Leh to Srinagar, it\'s time to bid farewell to the mighty Himalayas. After breakfast, transfer to Srinagar Airport to board your flight to Delhi. As you leave Kashmir behind, take a moment to look back on the incredible journey, breathtaking landscapes, high mountain passes, and countless memories you\'ve created along the way. Carry home not just photographs, but stories, friendships, and the thrill of having conquered some of the most spectacular roads in the world. Your Himalayan adventure may have come to an end, but the memories will last a lifetime!',
                 overnight: 'Hotel in Delhi',
@@ -320,7 +320,7 @@ export const manaliLadakhSrinagar: (
                 difficulty: null,
                 accommodation: [],
                 meal: [],
-                activity: null,
+                activity: "",
                 description:
                     'After breakfast, bid farewell to the mesmerizing landscapes of Ladakh and India. Transfer to Delhi Airport for your onward journey, carrying with you unforgettable memories of your motor biking adventure package across the Himalayas.',
                 overnight: null,

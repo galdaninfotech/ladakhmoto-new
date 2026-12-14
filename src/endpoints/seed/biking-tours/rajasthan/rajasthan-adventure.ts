@@ -365,7 +365,7 @@ export const rajasthanAdventure: (
                 difficulty: null,
                 accommodation: [],
                 meal: [],
-                activity: null,
+                activity: "",
                 description:
                     'After breakfast, bid farewell to the mesmerizing landscapes of Ladakh and India. Transfer to Delhi Airport for your onward journey, carrying with you unforgettable memories of your motor biking adventure package across the Himalayas.',
                 overnight: null,

@@ -131,7 +131,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['leh-market']?.id,
                     highlightsMap?.['bike-handover']?.id,
                 ].filter(Boolean),
-                activity: '',
+                activity: "",
                 description:
                     'Today you embark on one of the most scenic flights in the world, soaring over the snow-capped Himalayan peaks to the town of Leh the capital of Ladakh. Ladakh is a high-altitude region, meaning the air is thinner and the climate cooler than most are used to. Upon arrival (3,500 meters), acclimatization is critical. Guests settle into a well-located hotel and receive advice on avoiding altitude sickness: stay hydrated, keep activity light, and eat small, frequent meals. Our staff provides a briefing on Ladakh\'s unique culture, geography, and local customs.',
                 overnight: 'Hotel in Leh',
@@ -152,7 +152,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['leh-palace']?.id,
                     highlightsMap?.['shanti-stupa']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'Start your day with a healthy breakfast, followed by a gentle motorbike ride. This short route is specifically designed for acclimatization-no strenuous activity, just smooth roads and stunning scenery. Visit Hemis Monastery, famed for its annual festivals and Buddhist culture, then explore Thiksey Monastery with its impressive 12-story structure and giant Maitreya Buddha statue. The ride allows guests to get familiar with their bikes and Himalayan roads. In the evening, stroll Leh\'s peaceful bazaar for souvenirs and enjoy Ladakhi food at a recommended restaurant.',
                 overnight: 'hotel in leh',
@@ -172,7 +172,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['alchi-monastery']?.id,
                     highlightsMap?.['sangam']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     "This ride follows the Indus River valley toward Alchi Monastery, known for exquisite ancient murals. Along the way, guides explain the history of the Silk Route and Ladakh's trading significance. Guests visit village homes, learn about apricot farming, and taste traditional butter tea. Overnight at Temisgham village provides an authentic experience of Ladakh's rural lifestyle in eco-friendly guesthouses",
                 overnight: 'Hotel in Temisgham',
@@ -190,7 +190,7 @@ export const ladakhZanskarAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['aryan-valley']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'Travel north to the renowned Aryan Valley—home to the unique Brokpa Dard community. Learn about ancient traditions and striking Himalayan flora before heading to Kargil, for a cultural presentation in the evening.',
                 overnight: 'Hotel in Kargil',
@@ -210,7 +210,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['suru-valley']?.id,
                     highlightsMap?.['padum']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'Prepare for a ride into Zanskar Valley-a region so remote that roads are impassable for much of the year. Guests are briefed on riding in wilderness conditions, as support vehicles carry water, snacks, and emergency gear. The road to Padum crosses rivers, rocky paths, and tiny villages. At Padum (center of Zanskar), rest at a family-run hotel and join a campfire to hear stories about living in the Himalayas.',
                 overnight: 'Hotel in Padum',
@@ -231,7 +231,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['stongdey-monastery']?.id,
                     highlightsMap?.['zanskar-river']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'Retrace your route with morning visits to Karsha Monastery and the remote village of Zangla, experiencing more of Zanskar\'s stunning landscapes and hidden cultural gems. Continue the return journey to Leh, with scenic rest stops and support vehicles ensuring comfort and safety throughout.',
                 overnight: 'Hotel in Leh',
@@ -251,7 +251,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['diskit-monastery']?.id,
                     highlightsMap?.['hunder-sand-dunes']?.id,
                 ].filter(Boolean),
-                activity: '',
+                activity: "",
                 description:
                     'This trip will take you to the highest point on the route, Khardung La (one of the highest passes in the world). After crossing the pass, you will ride towards the beautiful valley of Nubra. You can visit the Diskit Monastery, which has a large Maitreya Buddha statue. After that, you will continue your trip to the Hunder Sand Dunes, where you could ride camels that have two humps, known as Bactrian camels.',
                 overnight: 'Hotel in Hunder village',
@@ -270,7 +270,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['shyok-river']?.id,
                     highlightsMap?.['pangong-lake']?.id,
                 ].filter(Boolean),
-                activity: '',
+                activity: "",
                 description:
                     'So, Prepare for a spectacular trip that will take you along the breathtaking and exciting route of the Shyok river to reach the exquisite Pangong Lake. The trip will take you across rough mountain landscapes and periodically tiny rural settlements of the Ladakhi people. Before long, once you have reached the lake, you will see its numerous blue waters gets refracted and scattered by sunlight. The lake is spread across of India and Tibet and ranks among the highest salt water lakes in the world.',
                 overnight: 'Resort in Pangong',
@@ -290,7 +290,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['remote-village-hanle']?.id,
                     highlightsMap?.['hanle-observatory']?.id,
                 ].filter(Boolean),
-                activity: '',
+                activity: "",
                 description:
                     'Start your trip to Hanle, one of the most isolated places in Ladakh. You will ride through the arid Changthang Plateau which is known for the expansive scenery and some wildlife. Arriving at Hanle, the ones who are fond of astronomy may visit the Hanle Telescope, among the highest telescopes in the world. To sum up, Hanle is a small undisturbed quiet village with clear dark nights ideal for stargazing and away from the tourist crowd.',
                 overnight: 'Hotel in Hanle',
@@ -308,7 +308,7 @@ export const ladakhZanskarAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['umlingla-pass']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'Today is among the most difficult and exciting days of this tour. Ride up to Umling La Pass which has the distinction of being the highest motor able road in the whole world which stands at an astounding 19,024 feet. The ascent towards the Umling La pass is not easy with high altitudes and harsh weather conditions but once on top, you can see some great views. After reaching the top, ride back to Hanle and enjoy your evening.',
                 overnight: 'Hotel in Hanle',
@@ -326,7 +326,7 @@ export const ladakhZanskarAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['tsomoriri-lake']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'Journey south through wild highland terrain to Tsomoriri, Ladakh\'s largest alpine lake, surrounded by vast, untouched landscapes. Along the way, keep an eye out for migratory birds and rare Himalayan wildlife. Enjoy a peaceful stay at a lakeside hotel',
                 overnight: 'Hotel in Tsomoriri',
@@ -347,7 +347,7 @@ export const ladakhZanskarAdventure: (
                     highlightsMap?.['tanglangla-pass']?.id,
                     highlightsMap?.['farewell-dinner']?.id,
                 ].filter(Boolean),
-                activity: null,
+                activity: "",
                 description:
                     'Cross Tanglang La, one of the world\'s highest motorable passes, before descending through scenic mountain roads toward Leh. As the landscape softens, enjoy a relaxed evening exploring Leh\'s vibrant bazaar or unwinding at a peaceful spa',
                 overnight: 'Hotel in Leh',
@@ -365,7 +365,7 @@ export const ladakhZanskarAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['Delhi-city']?.id,
                 ].filter(Boolean),
-                activity: '',
+                activity: "",
                 description:
                     'After breakfast, transfer to Leh airport for the return flight to Delhi. Our airport assistants manage all check-in needs. A final celebratory dinner is arranged in Delhi for reflections and sharing stories with fellow travelers.',
                 overnight: 'Hotel in Delhi',
@@ -379,7 +379,7 @@ export const ladakhZanskarAdventure: (
                 difficulty: null,
                 accommodation: [],
                 meal: [],
-                activity: null,
+                activity: "",
                 description:
                     'After breakfast, bid farewell to the mesmerizing landscapes of Ladakh and India. Transfer to Delhi Airport for your onward journey, carrying with you unforgettable memories of your motor biking adventure package across the Himalayas.',
                 overnight: null,

@@ -23,6 +23,7 @@ import { hotelIbex } from './hotel-ibex'
 import { hotelKeylingaInn } from './hotel-keylinga-inn '
 import { hotelLehPlaza } from './hotel-leh-plaza'
 import { hotelMandawaVilas } from './hotel-mandawa-vilas'
+import { hotelMiddlePath } from './hotel-middle-path'
 import { hotelNamra } from './hotel-namra'
 import { hotelPotala } from './hotel-potala'
 import { hotelShangbar } from './hotel-shangbar'
@@ -232,6 +233,14 @@ export const seedHotelPosts = async ({
     draft: false,
     context: req.context,
     data: hotelMandawaVilas({ mediaMap, author: demoAuthor }),
+  })
+
+  const hotelMiddlePathDoc = await payload.create({
+    collection: 'hotels',
+    depth: 0,
+    draft: false,
+    context: req.context,
+    data: hotelMiddlePath({ mediaMap, author: demoAuthor }),
   })
 
   const hotelNamraDoc = await payload.create({
@@ -475,6 +484,7 @@ export const seedHotelPosts = async ({
       'hotel-keylinga-inn ': hotelKeylingaInnDoc,
       'hotel-leh-plaza': hotelLehPlazaDoc,
       'hotel-mandawa-vilas': hotelMandawaVilasDoc,
+      'hotel-middle-path': hotelMiddlePathDoc,
       'hotel-namra': hotelNamraDoc,
       'hotel-potala': hotelPotalaDoc,
       'hotel-shangbar': hotelShangbarDoc,
