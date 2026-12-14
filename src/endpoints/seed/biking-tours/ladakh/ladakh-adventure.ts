@@ -110,7 +110,7 @@ export const ladakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['delhi-sightseeing']?.id,
                 ].filter(Boolean),
-                activity: 'acclimatization, rest and expore delhi',
+                activity: "acclimatization, rest and explore delhi",
                 description:
                     "Welcome to India! After landing at Delhi's Indira Gandhi International Airport, guests are greeted by Ladakhmoto staff and transferred to a comfortable hotel in the city. Delhi is India's vibrant capital, offering a mix of ancient history and modern lifestyle. Most travelers rest after their flight, but those with extra energy can take guided walks around historic sites or sample local cuisine. All logistics for the next journey, including tickets and briefings, are handled by our team.",
                 overnight: 'Hotel in Delhi',
@@ -130,7 +130,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['leh-market']?.id,
                     highlightsMap?.['bike-handover']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Arrive in Leh after a spectacular Himalayan flight, followed by a hotel transfer and a day of rest and acclimatisation at 3,500 metres.",
                 description:
                     'Today you embark on one of the most scenic flights in the world, soaring over the snow-capped Himalayan peaks to the town of Leh the capital of Ladakh. Ladakh is a high-altitude region, meaning the air is thinner and the climate cooler than most are used to. Upon arrival (3,500 meters), acclimatization is critical. Guests settle into a well-located hotel and receive advice on avoiding altitude sickness: stay hydrated, keep activity light, and eat small, frequent meals. Our staff provides a briefing on Ladakh\'s unique culture, geography, and local customs.',
                 overnight: 'Hotel in Leh',
@@ -151,7 +151,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['leh-palace']?.id,
                     highlightsMap?.['shanti-stupa']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Enjoy a gentle acclimatisation ride through Leh, visiting the iconic Hemis and Thiksey Monasteries while getting familiar with your bike and Himalayan roads.",
                 description:
                     'Start your day with a healthy breakfast, followed by a gentle motorbike ride. This short route is specifically designed for acclimatization-no strenuous activity, just smooth roads and stunning scenery. Visit Hemis Monastery, famed for its annual festivals and Buddhist culture, then explore Thiksey Monastery with its impressive 12-story structure and giant Maitreya Buddha statue. The ride allows guests to get familiar with their bikes and Himalayan roads. In the evening, stroll Leh\'s peaceful bazaar for souvenirs and enjoy Ladakhi food at a recommended restaurant.',
                 overnight: 'hotel in leh',
@@ -171,7 +171,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['alchi-monastery']?.id,
                     highlightsMap?.['sangam']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride along the Indus Valley to explore the ancient Alchi Monastery, experience traditional Ladakhi village life, and spend the night in Temisgam.",
                 description:
                     "This ride follows the Indus River valley toward Alchi Monastery, known for exquisite ancient murals. Along the way, guides explain the history of the Silk Route and Ladakh's trading significance. Guests visit village homes, learn about apricot farming, and taste traditional butter tea. Overnight at Temisgham village provides an authentic experience of Ladakh's rural lifestyle in eco-friendly guesthouses",
                 overnight: 'Hotel in Temisgham',
@@ -190,7 +190,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['lamayuru-monastery']?.id,
                     highlightsMap?.['fotula-pass']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride through Ladakh's spectacular Moonland landscapes, visit the ancient Lamayuru Monastery, and continue to Kargil.",
                 description:
                     'After breakfast, ride through dramatic landscapes to Lamayuru Monastery-famous for its "moonland" terrain. Your guides explain local legends and monastic routines. Continue to Kargil, close to the Kashmir border, with stories about India\'s diverse ethnic groups. Hotel checkin is followed by an evening cultural presentation.',
                 overnight: 'Hotel in Kargil',
@@ -210,7 +210,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['suru-valley']?.id,
                     highlightsMap?.['padum']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride into the remote Zanskar Valley through rugged mountain roads, river crossings and traditional villages to reach Padum, the heart of Zanskar.",
                 description:
                     'Prepare for a ride into Zanskar Valley-a region so remote that roads are impassable for much of the year. Guests are briefed on riding in wilderness conditions, as support vehicles carry water, snacks, and emergency gear. The road to Padum crosses rivers, rocky paths, and tiny villages. At Padum (center of Zanskar), rest at a family-run hotel and join a campfire to hear stories about living in the Himalayas.',
                 overnight: 'Hotel in Padum',
@@ -230,7 +230,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['stongdey-monastery']?.id,
                     highlightsMap?.['zangla']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Explore Zanskar's cultural heritage with visits to Zangla Fort and the historic Karsha Monastery, followed by an evening of traditional Ladakhi food and music in Padum.",
                 description:
                     'Explore Zanskar\'s highlights via motorbike: first to Zangla village and fort, then Karsha Monastery, the largest and oldest local monastery. Expect to see spinning prayer wheels and monks in hidden caves. Guides share the unique blend of Tibetan and Ladakhi cultures. Return to Padum for an evening of local music and food.',
                 overnight: 'Hotel in Padum',
@@ -251,7 +251,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['shinkula-pass']?.id,
                     highlightsMap?.['jispa']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Cross the spectacular Shinku La Pass (5,090 m) and descend through dramatic Himalayan landscapes to the riverside village of Jispa.",
                 description:
                     'This is a true Himalayan expedition day, crossing the Shinku La Pass at 5,090 meters above sea level. Our support team carries oxygen and safety gear. Riders are trained in spotting symptoms of altitude sickness and take frequent rests. Descend to Jispa, a riverside village in Himachal Pradesh famed for alpine scenery. Accommodation includes a riverside hotel.',
                 overnight: 'Hotel in Jispa',
@@ -271,7 +271,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['baralachala-pass']?.id,
                     highlightsMap?.['tsokar-lake']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride through spectacular high-altitude landscapes to Tso Kar Lake, a saltwater lake renowned for its migratory birds and unique Himalayan wildlife.",
                 description:
                     'Travel across sweeping valleys and mountain passes to Tsokar Lake, a saltwater lake that is a haven for migratory birds and wildlife. Guests learn about the fragile Himalayan ecosystem, spot yaks and wild asses, and enjoy simple, locally-sourced meals in a lakeside camp.',
                 overnight: 'Resort in Tsokar',
@@ -291,7 +291,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['stargazing-night']?.id,
                     highlightsMap?.['puga-valley']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride to remote Hanle village, home to one of the world's highest astronomical observatories, and experience Ladakh's spectacular high-altitude landscapes and pristine night skies.",
                 description:
                     'Ride to Hanle village, home to one of the world\'s highest astronomical observatories. Our guides explain stargazing techniques and Ladakh\'s reputation for the clearest night skies in Asia. Hanle\'s remote setting also allows guests to connect with local nomads and understand ancient trade routes.',
                 overnight: 'Hotel in Hanle',
@@ -309,7 +309,7 @@ export const ladakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['umlingla-pass']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Conquer Umling La Pass (5,798 m), currently the world's highest motorable pass, and celebrate this incredible Himalayan achievement before returning to Hanle.",
                 description:
                     'Today is the adventure\'s crowning achievement: a motorbike ride to Umling La Pass at 19,024 feet (5,798 meters). Bike safety checks, altitude briefings, and guides accompany every guest. Take celebratory photos at the summit before descending for a night of rest in Hanle.',
                 overnight: 'Hotel in Hanle',
@@ -327,7 +327,7 @@ export const ladakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['indus-river']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride back to Leh through spectacular mountain landscapes and remote villages, arriving in time to relax and enjoy a comfortable hotel stay.",
                 description:
                     'Retrace the route across scenic ridges, rivers, and remote villages. The journey is long but rewarding. Upon arrival in Leh, guests get time to rest, enjoy hot showers, and savor freshly cooked meals in a top-rated hotel.',
                 overnight: 'Hotel in Leh',
@@ -347,7 +347,7 @@ export const ladakhAdventure: (
                     highlightsMap?.['leh-market']?.id,
                     highlightsMap?.['farewell-dinner']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Enjoy a leisurely day exploring Leh's cultural highlights, local markets and monasteries, followed by a special farewell dinner celebrating your Himalayan adventure.",
                 description:
                     'This no-ride day lets guests truly immerse in Leh\'s culture. Options include guided visits to Leh Palace, Namgyal Tsemo Fort, or the Hall of Fame military museum. Ladakhmoto offers Tibetan handicraft shopping tours and spa visits. Guests can consult with travel specialists for extra sightseeing, meditation classes, or photography walks.',
                 overnight: 'Hotel in Leh',
@@ -365,7 +365,7 @@ export const ladakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['delhi-city']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Transfer to Leh Airport for your return flight to Delhi, followed by a celebratory farewell dinner with fellow travellers.",
                 description:
                     'After breakfast, transfer to Leh airport for the return flight to Delhi. Our airport assistants manage all check-in needs. A final celebratory dinner is arranged in Delhi for reflections and sharing stories with fellow travelers.',
                 overnight: 'Hotel in Delhi',
@@ -379,7 +379,7 @@ export const ladakhAdventure: (
                 difficulty: null,
                 accommodation: [],
                 meal: [],
-                activity: "",
+                activity: null,
                 description:
                     'After breakfast, bid farewell to the mesmerizing landscapes of Ladakh and India. Transfer to Delhi Airport for your onward journey, carrying with you unforgettable memories of your motor biking adventure package across the Himalayas.',
                 overnight: null,

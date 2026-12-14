@@ -111,7 +111,7 @@ export const rajasthanAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['delhi-sightseeing']?.id,
                 ].filter(Boolean),
-                activity: 'acclimatization, rest and expore delhi',
+                activity: "acclimatization, rest and explore delhi",
                 description:
                     "Welcome to India! After landing at Delhi's Indira Gandhi International Airport, guests are greeted by Ladakhmoto staff and transferred to a comfortable hotel in the city. Delhi is India's vibrant capital, offering a mix of ancient history and modern lifestyle. Most travelers rest after their flight, but those with extra energy can take guided walks around historic sites or sample local cuisine. All logistics for the next journey, including tickets and briefings, are handled by our team.",
                 overnight: 'Hotel in Delhi',
@@ -365,7 +365,7 @@ export const rajasthanAdventure: (
                 difficulty: null,
                 accommodation: [],
                 meal: [],
-                activity: "",
+                activity: null,
                 description:
                     'After breakfast, bid farewell to the mesmerizing landscapes of Ladakh and India. Transfer to Delhi Airport for your onward journey, carrying with you unforgettable memories of your motor biking adventure package across the Himalayas.',
                 overnight: null,

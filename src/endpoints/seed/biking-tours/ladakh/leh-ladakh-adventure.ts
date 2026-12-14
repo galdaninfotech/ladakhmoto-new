@@ -111,7 +111,7 @@ export const lehLadakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['delhi-sightseeing']?.id,
                 ].filter(Boolean),
-                activity: 'acclimatization, rest and expore delhi',
+                activity: "acclimatization, rest and explore delhi",
                 description:
                     "Welcome to India! After landing at Delhi's Indira Gandhi International Airport, guests are greeted by Ladakhmoto staff and transferred to a comfortable hotel in the city. Delhi is India's vibrant capital, offering a mix of ancient history and modern lifestyle. Most travelers rest after their flight, but those with extra energy can take guided walks around historic sites or sample local cuisine. All logistics for the next journey, including tickets and briefings, are handled by our team.",
                 overnight: 'Hotel in Delhi',
@@ -131,7 +131,7 @@ export const lehLadakhAdventure: (
                     highlightsMap?.['bike-checkup']?.id,
                     highlightsMap?.['bike-handover']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Enjoy a spectacular flight over the Himalayas to Leh, followed by a hotel transfer and a day of rest and acclimatisation at 3,500 metres.",
                 description:
                     'Today you embark on one of the most scenic flights in the world, soaring over the snow-capped Himalayan peaks to the town of Leh—the capital of Ladakh. Ladakh is a high-altitude region, meaning the air is thinner and the climate cooler than most are used to. Upon arrival (3,500 meters), acclimatization is critical. Guests settle into a well-located hotel and receive advice on avoiding altitude sickness: stay hydrated, keep activity light, and eat small, frequent meals. Our staff provides a briefing on Ladakh\'s unique culture, geography, and local customs.',
                 overnight: 'Hotel in Leh',
@@ -153,7 +153,7 @@ export const lehLadakhAdventure: (
                     highlightsMap?.['shanti-stupa']?.id,
                     highlightsMap?.['leh-city']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Enjoy a gentle acclimatisation ride through Leh, visiting the iconic Hemis and Thiksey Monasteries while getting familiar with your bike and Himalayan roads.",
                 description:
                     'Start your day with a healthy breakfast, followed by a gentle motorbike ride. This short route is specifically designed for acclimatization—no strenuous activity, just smooth roads and stunning scenery. Visit Hemis Monastery, famed for its annual festivals and Buddhist culture, then explore Thiksey Monastery with its impressive 12-story structure and giant Maitreya Buddha statue. The ride allows guests to get familiar with their bikes and Himalayan roads. In the evening, stroll Leh\'s peaceful bazaar for souvenirs and enjoy Ladakhi food at a recommended restaurant.',
                 overnight: 'Hotel in Leh',
@@ -173,7 +173,7 @@ export const lehLadakhAdventure: (
                     highlightsMap?.['diskit-monastery']?.id,
                     highlightsMap?.['hunder-sand-dunes']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Cross the spectacular Khardung La Pass into Nubra Valley, visiting Diskit Monastery and the famous Hunder Sand Dunes, home to the double-humped Bactrian camels.",
                 description:
                     'This trip will take you to the highest point on the route, Khardung La (one of the highest passes in the world). After crossing the pass, you will ride towards the beautiful valley of Nubra. You can visit the Diskit Monastery, which has a large Maitreya Buddha statue. After that, you will continue your trip to the Hunder Sand Dunes, where you could ride camels that have two humps, known as Bactrian camels.',
                 overnight: 'Hotel in Nubra valley',
@@ -192,7 +192,7 @@ export const lehLadakhAdventure: (
                     highlightsMap?.['turtuk-village']?.id,
                     highlightsMap?.['balti-culture']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride to the remote border village of Turtuk, explore its unique Balti culture, interact with locals and discover picturesque apricot orchards before returning to Hunder.",
                 description:
                     'Today, we will go on an excursion to Turtuk, a remote and isolated village located close to the protecetd India Pakistan border, which is culturally diverse. Turtuk portrays the vividness of esteemed culture of balti, which is quite different from rest of Ladakh. This part of the ride lets you explore the village, interact with locals, and savor the views of the Apricot orchid\'s farms before heading back to Hunder for an overnight stay',
                 overnight: 'Hotel in Nubra valley',
@@ -211,7 +211,7 @@ export const lehLadakhAdventure: (
                     highlightsMap?.['shyok-river']?.id,
                     highlightsMap?.['pangong-lake']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride along the spectacular Shyok River through rugged mountain landscapes and remote villages to reach the breathtaking blue waters of Pangong Lake.",
                 description:
                     'So, Prepare for a spectacular trip that will take you along the breathtaking and exciting route of the Shyok river to reach the exquisite Pangong Lake. The trip will take you across rough mountain landscapes and periodically tiny rural settlements of the Ladakhi people. Before long, once you have reached the lake, you will see its numerous blue waters gets refracted and scattered by sunlight. The lake is spread across of India and Tibet and ranks among the highest salt water lakes in the world.',
                 overnight: 'Resort in Pangong',
@@ -231,7 +231,7 @@ export const lehLadakhAdventure: (
                     highlightsMap?.['remote-village-hanle']?.id,
                     highlightsMap?.['changthang-plateau']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride across the vast Changthang Plateau to remote Hanle village, renowned for its high-altitude observatory, pristine night skies and spectacular stargazing.",
                 description:
                     'Start your trip to Hanle, one of the most isolated places in Ladakh. You will ride through the arid Changthang Plateau which is known for the expansive scenery and some wildlife. Arriving at Hanle, the ones who are fond of astronomy may visit the Hanle Telescope, among the highest telescopes in the world. To sum up, Hanle is a small undisturbed quiet village with clear dark nights ideal for stargazing and away from the tourist crowd.',
                 overnight: 'Hotel in Hanle',
@@ -249,7 +249,7 @@ export const lehLadakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['umlingla-pass']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Conquer Umling La Pass (5,798 m), currently the world's highest motorable pass, and celebrate this incredible Himalayan achievement before returning to Hanle.",
                 description:
                     'Today is among the most difficult and exciting days of this tour. Ride up to Umling La Pass which has the distinction of being the highest motor able road in the whole world which stands at an astounding 19,024 feet. The ascent towards the Umling La pass is not easy with high altitudes and harsh weather conditions but once on top, you can see some great views. After reaching the top, ride back to Hanle and enjoy your evening.',
                 overnight: 'Hotel in Hanle',
@@ -268,14 +268,14 @@ export const lehLadakhAdventure: (
                     highlightsMap?.['tsomoriri-lake']?.id,
                     highlightsMap?.['nomedic-village-korzok']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Ride through the wild landscapes of Changthang to Tso Moriri, Ladakh's largest alpine lake, renowned for its pristine waters and rich Himalayan wildlife.",
                 description:
                     'Ride from Hanle to the breathtaking Tsomoriri Lake via the newly opened direct road, bypassing Mahey. This remote and scenic route takes you through the vast, untouched landscapes of Changthang, offering an unforgettable Himalayan riding experience across rugged terrain, high-altitude plains, and spectacular mountain vistas. Arrive at the stunning Tsomoriri Lake, nestled amidst the majestic mountains of Ladakh.',
                 overnight: 'Hotel in Tsomoriri Lake',
                 hotel: hotelsMap?.['grand-dolphin']?.id,
             },
             {
-                title: 'Tsomoriri Lake to Leh via Tanglangla Pass',
+                title: 'Tsomoriri Lake to Leh via Taglangla Pass',
                 highestPeak: '17480',
                 distance: '220',
                 duration: '5-6',
@@ -289,9 +289,9 @@ export const lehLadakhAdventure: (
                     highlightsMap?.['taglangla-pass']?.id,
                     highlightsMap?.['farewell-dinner']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Cross the mighty Taglang La Pass and ride back to Leh through spectacular mountain landscapes, ending the adventure with a special farewell dinner.",
                 description:
-                    'Ride from the stunning Tsomoriri Lake to Leh through the remote and spectacular landscapes of Puga Valley and Tso Kar Lake, a high-altitude salt lake surrounded by vast open plains and rugged mountains. Continue your journey across the mighty Tanglang La Pass, one of the highest motorable mountain passes in the region, before descending towards Leh. This unforgettable riding day combines dramatic Himalayan scenery, remote wilderness, and thrilling high-altitude roads.',
+                    'Ride from the stunning Tsomoriri Lake to Leh through the remote and spectacular landscapes of Puga Valley and Tso Kar Lake, a high-altitude salt lake surrounded by vast open plains and rugged mountains. Continue your journey across the mighty Taglang La Pass, one of the highest motorable mountain passes in the region, before descending towards Leh. This unforgettable riding day combines dramatic Himalayan scenery, remote wilderness, and thrilling high-altitude roads.',
                 overnight: 'Hotel in Leh',
                 hotel: hotelsMap?.['hotel-leh-plaza']?.id,
             },
@@ -307,7 +307,7 @@ export const lehLadakhAdventure: (
                 structuredHighlights: [
                     highlightsMap?.['Delhi-city']?.id,
                 ].filter(Boolean),
-                activity: "",
+                activity: "Transfer to Leh Airport for your return flight to Delhi, followed by a celebratory farewell dinner with fellow travellers.",
                 description:
                     'After breakfast, transfer to Leh airport for the return flight to Delhi. Our airport assistants manage all check-in needs. A final celebratory dinner is arranged in Delhi for reflections and sharing stories with fellow travelers.',
                 overnight: 'Hotel in Delhi',
@@ -321,7 +321,7 @@ export const lehLadakhAdventure: (
                 difficulty: null,
                 accommodation: [],
                 meal: [],
-                activity: "",
+                activity: null,
                 description:
                     'After breakfast, bid farewell to the mesmerizing landscapes of Ladakh and India. Transfer to Delhi Airport for your onward journey, carrying with you unforgettable memories of your motor biking adventure package across the Himalayas.',
                 overnight: null,
