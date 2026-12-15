@@ -256,16 +256,6 @@ export async function Footer() {
                     <LMDoubleLine className="absolute left-0 top-1/2 -translate-y-1/2 text-accent opacity-0 group-hover:opacity-100 transition-all duration-500 transform -translate-x-2 group-hover:translate-x-0" />
                     <CMSLink
                       className="text-xs text-white/70 hover:text-accent transition-all duration-500 group-hover:pl-6 capitalize py-1 block"
-                      label="Car Rental"
-                      url="/car-rental"
-                    />
-                  </div>
-                </li>
-                <li className="flex items-center">
-                  <div className="relative group w-fit">
-                    <LMDoubleLine className="absolute left-0 top-1/2 -translate-y-1/2 text-accent opacity-0 group-hover:opacity-100 transition-all duration-500 transform -translate-x-2 group-hover:translate-x-0" />
-                    <CMSLink
-                      className="text-xs text-white/70 hover:text-accent transition-all duration-500 group-hover:pl-6 capitalize py-1 block"
                       label="Business Travel"
                       url="/business-travel"
                     />

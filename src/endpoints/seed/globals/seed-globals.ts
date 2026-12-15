@@ -62,15 +62,6 @@ export const seedGlobals = async ({
               },
               {
                 link: {
-                  label: 'About Ladakh',
-                  reference: {
-                    relationTo: 'pages',
-                    value: aboutLadakhPage?.id,
-                  },
-                },
-              },
-              {
-                link: {
                   label: 'Our Services',
                   reference: {
                     relationTo: 'pages',

@@ -196,14 +196,14 @@ export function HotelsCarousel({ hotels }: HotelsCarouselProps) {
                 </div>
 
                 {/* Sliding Content from the Right */}
-                <div className="relative mt-8 flex flex-col justify-center items-center z-50 pointer-events-none transform translate-x-[120%] opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-1000 ease-in-out">
+                <div className="absolute right-6 top-6 bottom-6 left-12 flex flex-col justify-center items-center z-20 pointer-events-none transform translate-x-[120%] opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-1000 ease-in-out">
                   <h3 className="font-oswald text-xl font-bold uppercase tracking-wider text-white">
                     {hotel.name}
                   </h3>
                   {renderStars(hotel.starRating, 'right')}
 
                   {hotel.description && (
-                    <p className="font-sans text-[11px] text-white/80 mt-3 line-clamp-3">
+                    <p className="font-sans text-[14px] text-white/80 mt-3 line-clamp-3">
                       {hotel.description}
                     </p>
                   )}
@@ -216,7 +216,7 @@ export function HotelsCarousel({ hotels }: HotelsCarouselProps) {
                         rel="noopener noreferrer"
                         className="inline-block mt-4 px-4 py-2 bg-accent text-black font-sans text-[10px] font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-colors pointer-events-auto"
                       >
-                        Visit Website
+                        Website
                       </a>
                     )}
 
@@ -228,7 +228,7 @@ export function HotelsCarousel({ hotels }: HotelsCarouselProps) {
                         className="inline-block mt-4 px-4 py-2 bg-accent text-black font-sans text-[10px] font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-colors pointer-events-auto"
                         aria-label={`Visit website for ${hotel.name}`}
                       >
-                        View Details
+                        Details
                       </a>
                     )}
                   </div>

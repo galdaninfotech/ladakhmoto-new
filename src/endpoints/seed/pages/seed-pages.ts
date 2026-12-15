@@ -7,7 +7,6 @@ import type { Payload, PayloadRequest } from 'payload'
 import { home } from './home'
 
 import { about } from './about/about'
-import { aboutLadakh } from './about/about-ladakh'
 import { ourServices } from './about/our-services'
 import { ourTeam } from './about/our-team'
 
@@ -26,7 +25,6 @@ import { airportCabs } from './airport-cabs'
 import { bikeRental } from './bike-rental'
 import { businessAssociate } from './business-associate'
 import { businessTravel } from './business-travel'
-import { carRental } from './car-rental'
 import { careersAtLadakhMoto } from './careers-at-ladakh-moto'
 import { charitableInitiatives } from './charitable-initiatives'
 import { corporateTravel } from './corporate-travel'
@@ -69,14 +67,6 @@ export const seedPages = async ({ payload, req, mediaMap, galleryImageDocs }: {
       collection: 'pages', depth: 0, context: req.context,
       data: {
         ...about({ mediaMap }),
-        _status: 'published',
-      },
-    })
-
-    await payload.create({
-      collection: 'pages', depth: 0, context: req.context,
-      data: {
-        ...aboutLadakh({ mediaMap }),
         _status: 'published',
       },
     })
@@ -144,14 +134,6 @@ export const seedPages = async ({ payload, req, mediaMap, galleryImageDocs }: {
       collection: 'pages', depth: 0, context: req.context,
       data: {
         ...businessTravel({ mediaMap }),
-        _status: 'published',
-      },
-    })
-
-    await payload.create({
-      collection: 'pages', depth: 0, context: req.context,
-      data: {
-        ...carRental({ mediaMap }),
         _status: 'published',
       },
     })
