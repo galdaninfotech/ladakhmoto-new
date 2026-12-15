@@ -167,28 +167,28 @@ function CarouselNavigation({ className, classNameButton, alwaysShow }: Carousel
   }
 
   return (
-    <div className={cn("absolute bottom-20 left-0 right-0 z-10 flex justify-start gap-2 px-4 container mx-auto pointer-events-none", className)}>
+    <div className={cn("absolute bottom-20 left-0 right-0 z-20 flex justify-start gap-2 px-4 container mx-auto pointer-events-none", className)}>
       <button
         type="button"
         aria-label="Previous slide"
         className={cn(
-          "pointer-events-auto cursor-pointer h-fit w-fit bg-gray-500 backdrop-blur-sm rounded-full p-3 transition-all duration-300 hover:bg-accent shadow-lg opacity-100",
+          "pointer-events-auto cursor-pointer inline-flex items-center justify-center h-fit w-fit bg-gray-500 backdrop-blur-sm rounded-full p-3 transition-all duration-300 hover:bg-accent shadow-lg opacity-100",
           classNameButton,
         )}
         onClick={goToPrevious}
       >
-        <ChevronLeft className="text-white cursor-pointer stroke-white" size={20} />
+        <ChevronLeft className="text-white stroke-white pointer-events-none" size={20} />
       </button>
       <button
         type="button"
         className={cn(
-          "pointer-events-auto cursor-pointer h-fit w-fit bg-gray-500 backdrop-blur-sm rounded-full p-3 transition-all duration-300 hover:bg-accent shadow-lg opacity-100",
+          "pointer-events-auto cursor-pointer inline-flex items-center justify-center h-fit w-fit bg-gray-500 backdrop-blur-sm rounded-full p-3 transition-all duration-300 hover:bg-accent shadow-lg opacity-100",
           classNameButton,
         )}
         aria-label="Next slide"
         onClick={goToNext}
       >
-        <ChevronRight className="text-white cursor-pointer stroke-white" size={20} />
+        <ChevronRight className="text-white stroke-white pointer-events-none" size={20} />
       </button>
     </div>
   )
@@ -203,7 +203,7 @@ function CarouselIndicator({ className, classNameButton }: CarouselIndicatorProp
   const { index, itemsCount, setIndex } = useCarousel()
 
   return (
-    <div className={cn("absolute bottom-20 left-0 right-0 z-10 flex justify-end px-4 container mx-auto", className)}>
+    <div className={cn("absolute bottom-20 left-0 right-0 z-10 flex justify-end px-4 container mx-auto pointer-events-none", className)}>
       <div className="flex space-x-3">
         {Array.from({ length: itemsCount }, (_, i) => (
             <button
@@ -212,7 +212,7 @@ function CarouselIndicator({ className, classNameButton }: CarouselIndicatorProp
               aria-label={`Go to slide ${i + 1}`}
               onClick={() => setIndex(i)}
               className={cn(
-                "w-5 h-5 rounded-full flex items-center justify-center transition-all duration-300 group/bullet",
+                "pointer-events-auto w-5 h-5 rounded-full flex items-center justify-center transition-all duration-300 group/bullet",
                 index === i ? "border border-white/60 bg-transparent" : "border border-transparent bg-transparent cursor-pointer",
                 classNameButton,
               )}
