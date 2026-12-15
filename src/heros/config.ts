@@ -73,7 +73,15 @@ export const hero: Field = {
           type: 'text',
         },
         {
+          name: 'cta1Url',
+          type: 'text',
+        },
+        {
           name: 'cta2Text',
+          type: 'text',
+        },
+        {
+          name: 'cta2Url',
           type: 'text',
         },
         

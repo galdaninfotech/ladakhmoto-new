@@ -18,7 +18,9 @@ export type SlideContentProps = {
     offerBtnText: string
     offerUrl: string
     cta1Text: string
+    cta1Url: string
     cta2Text: string
+    cta2Url: string
   }
   index: number
 }
@@ -148,10 +150,10 @@ const SlideContent: React.FC<SlideContentProps> = ({ image, index }) => {
         {/* Buttons */}
         <div className="flex gap-x-4">
           {image.cta1Text && (
-            <Link href={'/home'} className='font-oswald text-white uppercase tracking-[1] bg-primary py-2 px-8 mt-2 rounded-sm flex gap-x-2'><SquareArrowOutUpRight />{image.cta1Text}</Link>
+            <Link href={image.cta1Url || '/home'} className='font-oswald text-white uppercase tracking-[1] bg-primary py-2 px-8 mt-2 rounded-sm flex gap-x-2'><SquareArrowOutUpRight />{image.cta1Text}</Link>
           )}
           {image.cta2Text && (
-            <Link href={'/home'} className='font-oswald text-white uppercase tracking-[1] border border-accent py-2 px-8 mt-2 rounded-sm flex gap-x-2'><Headset />{image.cta2Text}</Link>
+            <Link href={image.cta2Url || '/home'} className='font-oswald text-white uppercase tracking-[1] border border-accent py-2 px-8 mt-2 rounded-sm flex gap-x-2'><Headset />{image.cta2Text}</Link>
           )}
         </div>
 

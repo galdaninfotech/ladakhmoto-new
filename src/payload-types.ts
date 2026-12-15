@@ -204,7 +204,9 @@ export interface Page {
           offerBtnText?: string | null;
           offerUrl?: string | null;
           cta1Text?: string | null;
+          cta1Url?: string | null;
           cta2Text?: string | null;
+          cta2Url?: string | null;
           id?: string | null;
         }[]
       | null;
@@ -1727,7 +1729,9 @@ export interface PagesSelect<T extends boolean = true> {
               offerBtnText?: T;
               offerUrl?: T;
               cta1Text?: T;
+              cta1Url?: T;
               cta2Text?: T;
+              cta2Url?: T;
               id?: T;
             };
       };

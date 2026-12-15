@@ -15,6 +15,7 @@ import * as migration_20261128_062505_add_home_iamge_to_all_tour_types from './2
 import * as migration_20261128_064634_add_location_collection_and_field from './20261128_064634_add_location_collection_and_field';
 import * as migration_20261128_095559_remove_ultimate_adventures from './20261128_095559_remove_ultimate_adventures';
 import * as migration_20261211_095822_add_bikes_provided_global from './20261211_095822_add_bikes_provided_global';
+import * as migration_20261215_063324_add_cta_urls_to_hero_slides from './20261215_063324_add_cta_urls_to_hero_slides';
 
 export const migrations = [
   {
@@ -100,6 +101,11 @@ export const migrations = [
   {
     up: migration_20261211_095822_add_bikes_provided_global.up,
     down: migration_20261211_095822_add_bikes_provided_global.down,
-    name: '20261211_095822_add_bikes_provided_global'
+    name: '20261211_095822_add_bikes_provided_global',
+  },
+  {
+    up: migration_20261215_063324_add_cta_urls_to_hero_slides.up,
+    down: migration_20261215_063324_add_cta_urls_to_hero_slides.down,
+    name: '20261215_063324_add_cta_urls_to_hero_slides'
   },
 ];

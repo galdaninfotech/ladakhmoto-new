@@ -85,7 +85,9 @@ export const HighImpactHero: React.FC<Page['hero']> = ({ slides }) => {
                       offerBtnText: slide.offerBtnText || '',
                       offerUrl: slide.offerUrl || '',
                       cta1Text: slide.cta1Text || '',
+                      cta1Url: slide.cta1Url || '',
                       cta2Text: slide.cta2Text || '',
+                      cta2Url: slide.cta2Url || '',
                     }}
                     index={index}
                   />
