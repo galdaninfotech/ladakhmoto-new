@@ -1,3 +1,11 @@
+/**
+ * Queries featured `holidayPackages` for the home-page HolidayPackages block.
+ *
+ * Note: `homeImage`, `heroImage`, `overviewImage`, and `meta` are all selected so
+ * `src/blocks/HolidayPackages/Component.client.tsx` can prefer `homeImage` /
+ * `${slug}-home.webp` and fall back to `heroImage` / `meta.image` when seeded
+ * `overviewImage` records point to a placeholder.
+ */
 import configPromise from '@payload-config'
 import { getPayload } from 'payload'
 import { unstable_cache } from 'next/cache'
@@ -30,6 +38,8 @@ async function getFeaturedHolidayPackages() {
       startEndCity: true,
       minCost: true,
       cutOutCost: true,
+      heroImage: true,
+      homeImage: true,
       overviewImage: true,
       meta: true,
     },

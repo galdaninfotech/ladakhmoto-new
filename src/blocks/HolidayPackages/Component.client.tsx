@@ -1,5 +1,21 @@
 'use client'
-import React from 'react'
+/**
+ * HolidayPackages home-page block (client component).
+ *
+ * Card Image Resolution & History:
+ * - Previously this component read `tour.overviewImage` first. In seeded data,
+ *   `overviewImage` points to the template placeholder (`image-hero1.webp`) because
+ *   the holiday-package seed files reference `*-overview-1.webp` instead of
+ *   `*-overview.webp`, and `homeImage` is left `null` in the database.
+ * - Card images now resolve in the following order:
+ *   1. `tour.homeImage` (if populated in Payload CMS)
+ *   2. `/api/media/file/${tour.slug}-home.webp` (dedicated 1500x800 home card asset)
+ *   3. `onError` fallback (`HolidayPackageImage`) -> `tour.heroImage` ->
+ *      `tour.meta?.image` -> `tour.overviewImage` -> `/images/placeholder.jpg`
+ * - Keep `homeImage` and `heroImage` selected in `src/utilities/getHolidayPackages.ts`
+ *   so server-fetched records include these media relationships.
+ */
+import React, { useState } from 'react'
 import type { HolidayPackage } from '@/payload-types'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -7,6 +23,34 @@ import { formatImageUrl } from '@/utilities/formatImageUrl'
 import { Clock, ArrowRight, MountainSnow, Route } from 'lucide-react'
 import { ExploreLink } from '@/components/ExploreLink'
 import { motion } from 'framer-motion'
+
+const getMediaUrl = (media: unknown): string | null =>
+  typeof media === 'object' && media !== null && 'url' in media && typeof media.url === 'string'
+    ? media.url
+    : null
+
+const HolidayPackageImage: React.FC<{
+  primarySrc: string
+  fallbackSrc: string
+  alt: string
+}> = ({ primarySrc, fallbackSrc, alt }) => {
+  const [src, setSrc] = useState(primarySrc || fallbackSrc)
+
+  return (
+    <Image
+      src={src}
+      alt={alt}
+      fill
+      className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
+      onError={() => {
+        if (fallbackSrc && src !== fallbackSrc) {
+          setSrc(fallbackSrc)
+        }
+      }}
+    />
+  )
+}
 
 // Use a partial type because the server sometimes returns a selected subset of fields
 export const HolidayPackages: React.FC<{
@@ -93,14 +137,16 @@ export const HolidayPackages: React.FC<{
         {/* Symmetric Card Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pb-12">
           {tours.map((tour, index) => {
-            const imageUrl =
-              typeof tour.overviewImage === 'object' &&
-              tour.overviewImage !== null &&
-              'url' in tour.overviewImage
-                ? tour.overviewImage.url
-                : `/api/media/file/${tour.slug}-overview.webp`
-            const normalizedImageUrl = formatImageUrl(imageUrl) || ''
-            
+            const primaryImageUrl =
+              getMediaUrl(tour.homeImage) ||
+              (tour.slug ? `/api/media/file/${tour.slug}-home.webp` : null)
+            const fallbackImageUrl =
+              getMediaUrl(tour.heroImage) ||
+              getMediaUrl(tour.meta?.image) ||
+              getMediaUrl(tour.overviewImage)
+            const normalizedPrimaryUrl = formatImageUrl(primaryImageUrl) || ''
+            const normalizedFallbackUrl = formatImageUrl(fallbackImageUrl) || '/images/placeholder.jpg'
+
             const startingPrice = getStartingCost(tour.cost)
 
             return (
@@ -117,12 +163,11 @@ export const HolidayPackages: React.FC<{
                   {/* Dark overlay that fades slightly on hover */}
                   <div className="absolute inset-0 bg-linear-to-t from-black/85 via-black/30 to-transparent z-10 opacity-90 group-hover:opacity-75 transition-opacity duration-500 pointer-events-none" />
 
-                  <Image
-                    src={normalizedImageUrl}
+                  <HolidayPackageImage
+                    key={normalizedPrimaryUrl || normalizedFallbackUrl}
+                    primarySrc={normalizedPrimaryUrl}
+                    fallbackSrc={normalizedFallbackUrl}
                     alt={tour.title || ''}
-                    fill
-                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   />
 
                   {/* Floating Glassmorphic Badges */}
