@@ -608,6 +608,9 @@ export const seedGlobals = async ({
       data: {
         inclusions: [
           {
+            inclusion: 'All flights to and from Delhi for the Ladakh tour are included in the package',
+          },
+          {
             inclusion: 'Royal Enfield Himalayan 452cc Bike BSVI',
           },
           {
@@ -624,7 +627,7 @@ export const seedGlobals = async ({
           },
           {
             inclusion:
-              'Sharing-based accommodation in Hotels/Camps/Guest houses (Double Sharing for Couples)',
+              'Sharing-based accommodation in Hotels/Camps/Resorts',
           },
           {
             inclusion: 'Breakfast + Dinner as per the tour Itinerary',
