@@ -17,7 +17,7 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
         {
           image: mediaMap['slide1.webp'],
           title: 'Discover Ladakh',
-          subtitle: 'Discover the magic of the mighty Himalayas.',
+          subtitle: 'Discover the magic of the mighty Himalayas',
           offerTitle: 'Your Himalayan Adventure Awaits',
           offerDescription:
             'Explore our handpicked Ladakh motorcycle tours, from scenic valley rides to thrilling high-altitude expeditions.',
@@ -45,7 +45,7 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
         {
           image: mediaMap['slide3.webp'],
           title: 'Nepal Motorcycle Adventures',
-          subtitle: 'Discover Nepal, one ride at a time.',
+          subtitle: 'Discover Nepal, one ride at a time',
           offerTitle: 'Explore the Nepal Himalayas',
           offerDescription:
             "Discover our motorcycle journeys through Nepal's dramatic mountain roads, traditional villages and breathtaking valleys.",
@@ -59,7 +59,7 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
         {
           image: mediaMap['slide4.webp'],
           title: 'Bhutan Motorcycle Adventure',
-          subtitle: 'Ride through the Kingdom of Happiness.',
+          subtitle: 'Ride through the Kingdom of Happiness',
           offerTitle: 'Experience the Land of the Thunder Dragon',
           offerDescription:
             "Explore Bhutan's iconic mountain passes, historic dzongs and beautiful valleys on an unforgettable motorcycle journey.",
@@ -73,7 +73,7 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
         {
           image: mediaMap['slide5.webp'],
           title: 'Rajasthan Motorcycle Adventure',
-          subtitle: 'Discover the colours of royal Rajasthan.',
+          subtitle: 'Discover the colours of royal Rajasthan',
           offerTitle: 'Discover Royal Rajasthan',
           offerDescription:
             "From Jaisalmer's golden dunes to Udaipur's beautiful lakes, experience the best of Rajasthan on two wheels.",
