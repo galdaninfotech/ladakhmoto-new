@@ -371,9 +371,30 @@ export const seedGlobals = async ({
               },
             },
           },
+          {
+            link: {
+              label: 'Customise Your Tour',
+              url: '/contact',
+              type: 'custom',
+            },
+          },
         ],
 
         adventureRides: [
+          {
+            link: {
+              label: 'Ladakh Adventure',
+              url: '/bike-tours/ladakh-adventure',
+              type: 'custom',
+            },
+          },
+          {
+            link: {
+              label: 'Ladakh Zanskar Adventure',
+              url: '/bike-tours/ladakh-zanskar-adventure',
+              type: 'custom',
+            },
+          },
           {
             link: {
               label: 'Leh Ladakh Adventure',
@@ -383,50 +404,36 @@ export const seedGlobals = async ({
           },
           {
             link: {
-              label: 'Ladakh With Umlingla',
-              url: '/bike-tours/ladakh-with-umlingla',
+              label: 'Manali Ladakh Srinagar',
+              url: '/bike-tours/manali-ladakh-srinagar',
               type: 'custom',
             },
           },
           {
             link: {
-              label: 'Manali Leh With Umlingla',
-              url: '/bike-tours/manali-leh-with-umlingla',
+              label: 'Srinagar Ladakh Manali',
+              url: '/bike-tours/srinagar-ladakh-manali',
               type: 'custom',
             },
           },
           {
             link: {
-              label: 'Ladakh Srinagar With Umlingla',
-              url: '/bike-tours/ladakh-srinagar-with-umlingla',
+              label: 'Bhutan Adventure',
+              url: '/bike-tours/bhutan-adventure',
               type: 'custom',
             },
           },
           {
             link: {
-              label: 'Leh Zanskar Leh',
-              url: '/bike-tours/leh-zanskar-leh',
+              label: 'Nepal Adventure',
+              url: '/bike-tours/nepal-adventure',
               type: 'custom',
             },
           },
           {
             link: {
-              label: 'Manali Leh Srinagar',
-              url: '/bike-tours/manali-leh-srinagar',
-              type: 'custom',
-            },
-          },
-          {
-            link: {
-              label: 'Srinagar Leh Manali',
-              url: '/bike-tours/srinagar-leh-manali',
-              type: 'custom',
-            },
-          },
-          {
-            link: {
-              label: 'Leh Ladakh With Turtuk',
-              url: '/bike-tours/leh-ladakh-with-turtuk',
+              label: 'Rajasthan Adventure',
+              url: '/bike-tours/rajasthan-adventure',
               type: 'custom',
             },
           },
@@ -448,8 +455,8 @@ export const seedGlobals = async ({
           },
           {
             link: {
-              label: 'Tsomoriri Lake',
-              url: '/destinations/tsomoriri-lake',
+              label: 'Kathmandu',
+              url: '/destinations/kathmandu',
               type: 'custom',
             },
           },
@@ -469,8 +476,8 @@ export const seedGlobals = async ({
           },
           {
             link: {
-              label: 'Shanti Stupa',
-              url: '/destinations/shanti-stupa',
+              label: 'Paro',
+              url: '/destinations/paro',
               type: 'custom',
             },
           },
@@ -478,6 +485,13 @@ export const seedGlobals = async ({
             link: {
               label: 'Lamayuru Monastery',
               url: '/destinations/lamayuru-monastery',
+              type: 'custom',
+            },
+          },
+          {
+            link: {
+              label: 'Jaipur',
+              url: '/destinations/jaipur',
               type: 'custom',
             },
           },
@@ -527,8 +541,15 @@ export const seedGlobals = async ({
           },
           {
             link: {
-              label: 'Sangam Point',
-              url: '/highlights/sangam-point',
+              label: 'Tiger Nest Monastery',
+              url: '/highlights/tiger-nest-monastery',
+              type: 'custom',
+            },
+          },
+          {
+            link: {
+              label: 'Thamel Market',
+              url: '/highlights/thamel-market',
               type: 'custom',
             },
           },
