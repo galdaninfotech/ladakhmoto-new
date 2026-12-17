@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test'
 
-test.describe('AdventureRides carousel block on home page', () => {
+test.describe('LadakhAdventures carousel block on home page', () => {
   test('displays three tour cards at a time on desktop with prev/next and indicator controls', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 })
     await page.goto('http://localhost:3000', { waitUntil: 'domcontentloaded' })

@@ -195,7 +195,7 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
         title: null,
         limit: 6,
         blockName: null,
-        blockType: 'adventureRides',
+        blockType: 'ladakhAdventures',
         categories: [],
       },
       {

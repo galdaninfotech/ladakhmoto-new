@@ -226,7 +226,7 @@ export interface Page {
     | GalleryBlock
     | CompanyIntroBlock
     | DealOfTheDayBlock
-    | AdventureRidesBlock
+    | LadakhAdventuresBlock
     | HolidayPackagesBlock
     | TeamBlock
     | ContactFormBlock
@@ -914,9 +914,9 @@ export interface DealOfTheDayBlock {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "AdventureRidesBlock".
+ * via the `definition` "LadakhAdventuresBlock".
  */
-export interface AdventureRidesBlock {
+export interface LadakhAdventuresBlock {
   enabled?: boolean | null;
   title?: string | null;
   /**
@@ -929,7 +929,7 @@ export interface AdventureRidesBlock {
   categories?: (number | Category)[] | null;
   id?: string | null;
   blockName?: string | null;
-  blockType: 'adventureRides';
+  blockType: 'ladakhAdventures';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1747,7 +1747,7 @@ export interface PagesSelect<T extends boolean = true> {
         gallery?: T | GalleryBlockSelect<T>;
         companyIntro?: T | CompanyIntroBlockSelect<T>;
         dealOfTheDay?: T | DealOfTheDayBlockSelect<T>;
-        adventureRides?: T | AdventureRidesBlockSelect<T>;
+        ladakhAdventures?: T | LadakhAdventuresBlockSelect<T>;
         holidayPackages?: T | HolidayPackagesBlockSelect<T>;
         team?: T | TeamBlockSelect<T>;
         contactForm?: T | ContactFormBlockSelect<T>;
@@ -1911,9 +1911,9 @@ export interface DealOfTheDayBlockSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "AdventureRidesBlock_select".
+ * via the `definition` "LadakhAdventuresBlock_select".
  */
-export interface AdventureRidesBlockSelect<T extends boolean = true> {
+export interface LadakhAdventuresBlockSelect<T extends boolean = true> {
   enabled?: T;
   title?: T;
   limit?: T;

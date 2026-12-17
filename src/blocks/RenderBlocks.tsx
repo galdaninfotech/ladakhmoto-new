@@ -11,7 +11,7 @@ import { MediaBlock } from '@/blocks/MediaBlock/Component'
 import { ContentWithMedia } from '@/blocks/ContentWithMedia/Component';
 import { Gallery } from '@/blocks/Gallery/Component';
 import { CompanyIntro } from '@/blocks/CompanyIntro/Component';
-import AdventureRidesComponent from '@/blocks/AdventureRides/Component';
+import LadakhAdventuresComponent from '@/blocks/LadakhAdventures/Component';
 import HolidayPackagesComponent from '@/blocks/HolidayPackages/Component';
 import TeamComponent from '@/blocks/Team/Component';
 import { ContactForm } from '@/blocks/ContactForm/Component';
@@ -28,7 +28,7 @@ const blockComponents = {
   contentWithMedia: ContentWithMedia,
   gallery: Gallery,
   companyIntro: CompanyIntro,
-  adventureRides: AdventureRidesComponent,
+  ladakhAdventures: LadakhAdventuresComponent,
   holidayPackages: HolidayPackagesComponent,
   team: TeamComponent,
   contactForm: ContactForm,

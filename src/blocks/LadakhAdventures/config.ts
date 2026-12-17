@@ -1,8 +1,8 @@
 import type { Block } from 'payload'
 
-export const AdventureRides: Block = {
-  slug: 'adventureRides',
-  interfaceName: 'AdventureRidesBlock',
+export const LadakhAdventures: Block = {
+  slug: 'ladakhAdventures',
+  interfaceName: 'LadakhAdventuresBlock',
   imageURL: '/images/logo.webp',
   fields: [
     {

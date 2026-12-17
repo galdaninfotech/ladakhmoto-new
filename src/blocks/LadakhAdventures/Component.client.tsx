@@ -36,7 +36,7 @@ const getCategoryStyle = (slug?: string | null): { bg: string; text: string } =>
 }
 
 // Use a partial type because the server sometimes returns a selected subset of fields
-export const AdventureRides: React.FC<{
+export const LadakhAdventures: React.FC<{
   bikingAdventureData: Partial<BikingAdventure> | Partial<BikingAdventure>[]
 }> = ({ bikingAdventureData }) => {
   // normalize to array so callers may pass a single tour or an array

@@ -16,6 +16,7 @@ import * as migration_20261128_064634_add_location_collection_and_field from './
 import * as migration_20261128_095559_remove_ultimate_adventures from './20261128_095559_remove_ultimate_adventures';
 import * as migration_20261211_095822_add_bikes_provided_global from './20261211_095822_add_bikes_provided_global';
 import * as migration_20261215_063324_add_cta_urls_to_hero_slides from './20261215_063324_add_cta_urls_to_hero_slides';
+import * as migration_20261217_101605_rename_adventure_rides_block_to_ladakh_adventures from './20261217_101605_rename_adventure_rides_block_to_ladakh_adventures';
 
 export const migrations = [
   {
@@ -106,6 +107,11 @@ export const migrations = [
   {
     up: migration_20261215_063324_add_cta_urls_to_hero_slides.up,
     down: migration_20261215_063324_add_cta_urls_to_hero_slides.down,
-    name: '20261215_063324_add_cta_urls_to_hero_slides'
+    name: '20261215_063324_add_cta_urls_to_hero_slides',
+  },
+  {
+    up: migration_20261217_101605_rename_adventure_rides_block_to_ladakh_adventures.up,
+    down: migration_20261217_101605_rename_adventure_rides_block_to_ladakh_adventures.down,
+    name: '20261217_101605_rename_adventure_rides_block_to_ladakh_adventures'
   },
 ];
