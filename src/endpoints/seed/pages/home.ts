@@ -201,14 +201,6 @@ export const home: (args: HomeArgs) => RequiredDataFromCollectionSlug<'pages'> =
       {
         enabled: true,
         title: null,
-        limit: 6,
-        blockName: null,
-        blockType: 'holidayPackages',
-        categories: [],
-      },
-      {
-        enabled: true,
-        title: null,
         blockName: null,
         blockType: 'highlightsBlock',
       },
