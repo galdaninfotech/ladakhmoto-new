@@ -31,302 +31,274 @@ export const seedGlobals = async ({
     payload.updateGlobal({
       slug: 'header',
       data: {
-        // navItems: finalNavItems,
         navItems: [
           {
+            subLinks: [],
             link: {
-              label: 'Home',
+              type: 'reference',
+              newTab: null,
               reference: {
                 relationTo: 'pages',
-                value: homePage?.id,
+                value: {
+                  id: 1,
+                  title: 'Home',
+                  slug: 'home',
+                },
               },
+              url: null,
+              label: 'Home',
             },
           },
           {
-            link: {
-              label: 'About',
-              reference: {
-                relationTo: 'pages',
-                value: aboutPage?.id,
-              },
-            },
             subLinks: [
               {
+                subSubLinks: [],
                 link: {
+                  type: 'reference',
+                  newTab: null,
+                  reference: {
+                    relationTo: 'pages',
+                    value: {
+                      id: 2,
+                      title: 'About Us',
+                      slug: 'about',
+                    },
+                  },
+                  url: null,
                   label: 'About Us',
-                  reference: {
-                    relationTo: 'pages',
-                    value: aboutPage?.id,
-                  },
                 },
               },
               {
+                subSubLinks: [],
                 link: {
+                  type: 'reference',
+                  newTab: null,
+                  reference: {
+                    relationTo: 'pages',
+                    value: {
+                      id: 3,
+                      title: 'Our Services',
+                      slug: 'our-services',
+                    },
+                  },
+                  url: null,
                   label: 'Our Services',
-                  reference: {
-                    relationTo: 'pages',
-                    value: ourServicesPage?.id,
-                  },
                 },
               },
               {
+                subSubLinks: [],
                 link: {
-                  label: 'Our Team',
+                  type: 'reference',
+                  newTab: null,
+
                   reference: {
                     relationTo: 'pages',
-                    value: ourTeamPage?.id,
+                    value: {
+                      id: 4,
+                      title: 'Our Team',
+                      slug: 'our-team',
+                    },
                   },
+                  url: null,
+                  label: 'Our Team',
                 },
               },
             ],
+            link: {
+              type: 'reference',
+              newTab: null,
+
+              reference: {
+                relationTo: 'pages',
+                value: {
+                  id: 2,
+                  title: 'About Us',
+                  slug: 'about',
+                },
+              },
+              url: null,
+              label: 'About',
+            },
           },
           {
             subLinks: [
               {
+                subSubLinks: [],
+                link: {
+                  type: 'custom',
+                  newTab: null,
+                  url: '/bike-tours/ladakh-adventure',
+                  label: 'Ladakh Adventure',
+                },
+              },
+              {
+                subSubLinks: [],
+                link: {
+                  type: 'custom',
+                  newTab: null,
+                  url: '/bike-tours/ladakh-zanskar-adventure',
+                  label: 'Ladakh Zanskar Adventure',
+                },
+              },
+              {
+                subSubLinks: [],
                 link: {
                   type: 'custom',
                   newTab: null,
                   url: '/bike-tours/leh-ladakh-adventure',
-                  label: 'Ladakh',
+                  label: 'Leh Ladakh Adventure',
                 },
-                subSubLinks: [
-                  {
-                    link: {
-                      type: 'custom',
-                      newTab: null,
-                      url: '/bike-tours/ladakh-adventure',
-                      label: 'ladakh-adventure',
-                    },
-                  },
-                  {
-                    link: {
-                      type: 'custom',
-                      newTab: null,
-                      url: '/bike-tours/ladakh-zanskar-adventure',
-                      label: 'Ladakh Zanskar Adventure',
-                    },
-                  },
-                  {
-                    link: {
-                      type: 'custom',
-                      newTab: null,
-                      url: '/bike-tours/leh-ladakh-adventure',
-                      label: 'Leh Ladakh Adventure',
-                    },
-                  },
-                  {
-                    link: {
-                      type: 'custom',
-                      newTab: null,
-                      url: '/bike-tours/manali-ladakh-srinagar',
-                      label: 'Manali Ladakh srinagar',
-                    },
-                  },
-                  {
-                    link: {
-                      type: 'custom',
-                      newTab: null,
-                      url: '/bike-tours/srinagar-ladakh-manali',
-                      label: 'Srinagar Ladakh Manali',
-                    },
-                  },
-                ],
               },
               {
+                subSubLinks: [],
                 link: {
                   type: 'custom',
                   newTab: null,
-                  url: '/bike-tours',
-                  label: 'Nepal',
-                },
-                subSubLinks: [
-                  {
-                    link: {
-                      type: 'custom',
-                      newTab: null,
-                      url: '/bike-tours/nepal-adventure',
-                      label: 'Nepal Adventure',
+                  reference: {
+                    relationTo: 'pages',
+                    value: {
+                      id: 13,
+                      title: 'Contact Us',
+                      slug: 'contact',
                     },
                   },
-                ],
+                  url: '/bike-tours/manali-ladakh-srinagar',
+                  label: 'Manali Ladakh Srinagar',
+                },
               },
               {
+                subSubLinks: [],
                 link: {
                   type: 'custom',
                   newTab: null,
-                  url: '/bike-tours/',
-                  label: 'Bhutan',
-                },
-                subSubLinks: [
-                  {
-                    link: {
-                      type: 'custom',
-                      newTab: null,
-                      url: '/bike-tours/bhutan-adventure',
-                      label: 'Bhutan Adventure',
+                  reference: {
+                    relationTo: 'pages',
+                    value: {
+                      id: 13,
+                      title: 'Contact Us',
+                      slug: 'contact',
                     },
                   },
-                ],
+                  url: '/bike-tours/srinagar-ladakh-manali',
+                  label: 'Srinagar Ladakh Manali',
+                },
               },
               {
+                subSubLinks: [],
                 link: {
-                  type: 'custom',
+                  type: 'reference',
                   newTab: null,
-                  url: '/bike-tours',
-                  label: 'Rajasthan',
-                },
-                subSubLinks: [
-                  {
-                    link: {
-                      type: 'custom',
-                      newTab: null,
-                      url: '/bike-tours/rajasthan-adventure',
-                      label: 'Rajasthan Adventure',
+                  reference: {
+                    relationTo: 'pages',
+                    value: {
+                      id: 13,
+                      title: 'Contact Us',
+                      slug: 'contact',
                     },
                   },
-                ],
+                  url: null,
+                  label: 'Customise Your Tour',
+                },
               },
             ],
-
             link: {
               type: 'custom',
               newTab: null,
               url: '/bike-tours',
-              label: 'Journeys',
+              label: 'Ladakh',
             },
           },
           {
-            link: {
-              label: 'Holiday Packages',
-              url: '/holiday-packages',
-              type: 'custom',
-            },
             subLinks: [
               {
+                subSubLinks: [],
                 link: {
-                  label: 'All Ladakh Tour',
-                  url: '/holiday-packages/all-ladakh-tour',
                   type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Amazing Ladakh Tour',
-                  url: '/holiday-packages/amazing-ladakh-tour',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Ladakh Tour With Hanle',
-                  url: '/holiday-packages/ladakh-tour-with-hanle',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Ladakh Zanskar Valley',
-                  url: '/holiday-packages/ladakh-zanskar-valley',
-                  type: 'custom',
+                  newTab: null,
+                  url: 'https://vistajourneys.com/bike-tours/nepal-adventure',
+                  label: 'Nepal Adventure',
                 },
               },
             ],
+            link: {
+              type: 'custom',
+              newTab: null,
+              url: 'https://vistajourneys.com/bike-tours/nepal-adventure',
+              label: 'Nepal ',
+            },
           },
           {
-            link: {
-              label: 'Destinations',
-              url: '/destinations',
-              type: 'custom',
-            },
             subLinks: [
               {
+                subSubLinks: [],
                 link: {
-                  label: 'Leh City',
-                  url: '/destinations/leh-city',
                   type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Nubra Valley',
-                  url: '/destinations/nubra-valley',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Pangong Lake',
-                  url: '/destinations/pangong-lake',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Tsomoriri Lake',
-                  url: '/destinations/tsomoriri-lake',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Zanskar Valley',
-                  url: '/destinations/zanskar-valley',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Hanle Village',
-                  url: '/destinations/hanle-village',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Shanti Stupa',
-                  url: '/destinations/shanti-stupa',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Thiksey Monastery',
-                  url: '/destinations/thiksey-monastery',
-                  type: 'custom',
-                },
-              },
-              {
-                link: {
-                  label: 'Lamayuru Monastery',
-                  url: '/destinations/lamayuru-monastery',
-                  type: 'custom',
+                  newTab: null,
+                  url: '/bike-tours/bhutan-adventure',
+                  label: 'Bhutan Adventure',
                 },
               },
             ],
-          },
-          {
             link: {
-              label: 'Blogs',
-              url: '/posts',
               type: 'custom',
+              newTab: null,
+              url: '/bike-tours/bhutan-adventure',
+              label: 'Bhutan ',
             },
           },
           {
+            subLinks: [
+              {
+                subSubLinks: [],
+                link: {
+                  type: 'custom',
+                  newTab: null,
+                  url: '/bike-tours/rajasthan-adventure',
+                  label: 'Rajasthan Adventure',
+                },
+              },
+            ],
             link: {
+              type: 'custom',
+              newTab: null,
+              url: '/bike-tours/rajasthan-adventure',
+              label: 'Rajasthan',
+            },
+          },
+          {
+            subLinks: [],
+            link: {
+              type: 'reference',
+              newTab: null,
+              reference: {
+                relationTo: 'pages',
+                value: {
+                  id: 14,
+                  title: 'Gallery',
+                  slug: 'gallery',
+                },
+              },
+              url: null,
               label: 'Gallery',
-              reference: {
-                relationTo: 'pages',
-                value: galleryPage?.id,
-              },
             },
           },
           {
+            subLinks: [],
             link: {
-              label: 'Contact Us',
+              type: 'reference',
+              newTab: null,
+
               reference: {
                 relationTo: 'pages',
-                value: contactPage?.id,
+
+                value: {
+                  id: 13,
+                  title: 'Contact Us',
+                  slug: 'contact',
+                },
               },
+              url: null,
+              label: 'Contact Us',
             },
           },
         ],
@@ -599,7 +571,8 @@ export const seedGlobals = async ({
       data: {
         inclusions: [
           {
-            inclusion: 'All flights to and from Delhi for the Ladakh tour are included in the package',
+            inclusion:
+              'All flights to and from Delhi for the Ladakh tour are included in the package',
           },
           {
             inclusion: 'Royal Enfield Himalayan 452cc Bike BSVI',
@@ -617,8 +590,7 @@ export const seedGlobals = async ({
             inclusion: 'Riding Jacket, Gloves and Knee Guard for Bikers',
           },
           {
-            inclusion:
-              'Sharing-based accommodation in Hotels/Camps/Resorts',
+            inclusion: 'Sharing-based accommodation in Hotels/Camps/Resorts',
           },
           {
             inclusion: 'Breakfast + Dinner as per the tour Itinerary',
@@ -2633,7 +2605,6 @@ export const seedGlobals = async ({
                 textFormat: 0,
                 textStyle: '',
               },
-
               {
                 children: [
                   {
@@ -2693,14 +2664,14 @@ export const seedGlobals = async ({
       data: {
         conditions: [
           {
-            condition: "5% GST applicable"
+            condition: '5% GST applicable',
           },
           {
-            condition: "Slot booking amount is not refundable"
+            condition: 'Slot booking amount is not refundable',
           },
           {
-            condition: 'All costs mentioned are on per-person basis.'
-          }
+            condition: 'All costs mentioned are on per-person basis.',
+          },
         ],
       },
       context: req.context,
