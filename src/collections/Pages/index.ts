@@ -17,6 +17,9 @@ import { ContentWithMedia } from '../../blocks/ContentWithMedia/config'
 import { Gallery } from '../../blocks/Gallery/config'
 import { CompanyIntro } from '../../blocks/CompanyIntro/config'
 import { LadakhAdventures } from '../../blocks/LadakhAdventures/config'
+import { BhutanAdventures } from '../../blocks/BhutanAdventures/config'
+import { NepalAdventures } from '../../blocks/NepalAdventures/config'
+import { RajasthanAdventures } from '../../blocks/RajasthanAdventures/config'
 import { HolidayPackages } from '../../blocks/HolidayPackages/config'
 import { Team } from '../../blocks/Team/config'
 import { ContactForm } from '../../blocks/ContactForm/config'
@@ -83,7 +86,7 @@ export const Pages: CollectionConfig<'pages'> = {
             {
               name: 'layout',
               type: 'blocks',
-              blocks: [CallToAction, Content, MediaBlock, Archive, FormBlock, ContentWithMedia, Gallery, CompanyIntro, DealOfTheDay, LadakhAdventures, HolidayPackages, Team, ContactForm, HotelsBlock, HighlightsBlock],
+              blocks: [CallToAction, Content, MediaBlock, Archive, FormBlock, ContentWithMedia, Gallery, CompanyIntro, DealOfTheDay, LadakhAdventures, BhutanAdventures, NepalAdventures, RajasthanAdventures, HolidayPackages, Team, ContactForm, HotelsBlock, HighlightsBlock],
               required: true,
               admin: {
                 initCollapsed: true,

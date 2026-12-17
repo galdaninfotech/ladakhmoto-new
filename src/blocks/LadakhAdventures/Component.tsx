@@ -1,11 +1,19 @@
 import React from 'react'
 import { LadakhAdventures } from './Component.client'
-import { getCachedFeaturedAdventures } from '@/utilities/getFeaturedAdventures'
+import { getFeaturedAdventuresByLocation } from '@/utilities/getFeaturedAdventures'
 
-async function LadakhAdventuresComponent() {
-  const featuredAdventures = await getCachedFeaturedAdventures()
+async function LadakhAdventuresComponent({
+  enabled,
+  title,
+}: {
+  enabled?: boolean | null
+  title?: string | null
+}) {
+  if (enabled === false) return null
 
-  return <LadakhAdventures bikingAdventureData={featuredAdventures} />
+  const featuredAdventures = await getFeaturedAdventuresByLocation('ladakh')
+
+  return <LadakhAdventures bikingAdventureData={featuredAdventures} title={title} />
 }
 
 export default LadakhAdventuresComponent

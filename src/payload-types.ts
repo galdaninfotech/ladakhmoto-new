@@ -227,6 +227,9 @@ export interface Page {
     | CompanyIntroBlock
     | DealOfTheDayBlock
     | LadakhAdventuresBlock
+    | BhutanAdventuresBlock
+    | NepalAdventuresBlock
+    | RajasthanAdventuresBlock
     | HolidayPackagesBlock
     | TeamBlock
     | ContactFormBlock
@@ -930,6 +933,63 @@ export interface LadakhAdventuresBlock {
   id?: string | null;
   blockName?: string | null;
   blockType: 'ladakhAdventures';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "BhutanAdventuresBlock".
+ */
+export interface BhutanAdventuresBlock {
+  enabled?: boolean | null;
+  title?: string | null;
+  /**
+   * Maximum number of tours to display
+   */
+  limit?: number | null;
+  /**
+   * Choose categories to filter recent tours
+   */
+  categories?: (number | Category)[] | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'bhutanAdventures';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "NepalAdventuresBlock".
+ */
+export interface NepalAdventuresBlock {
+  enabled?: boolean | null;
+  title?: string | null;
+  /**
+   * Maximum number of tours to display
+   */
+  limit?: number | null;
+  /**
+   * Choose categories to filter recent tours
+   */
+  categories?: (number | Category)[] | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'nepalAdventures';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "RajasthanAdventuresBlock".
+ */
+export interface RajasthanAdventuresBlock {
+  enabled?: boolean | null;
+  title?: string | null;
+  /**
+   * Maximum number of tours to display
+   */
+  limit?: number | null;
+  /**
+   * Choose categories to filter recent tours
+   */
+  categories?: (number | Category)[] | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'rajasthanAdventures';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1748,6 +1808,9 @@ export interface PagesSelect<T extends boolean = true> {
         companyIntro?: T | CompanyIntroBlockSelect<T>;
         dealOfTheDay?: T | DealOfTheDayBlockSelect<T>;
         ladakhAdventures?: T | LadakhAdventuresBlockSelect<T>;
+        bhutanAdventures?: T | BhutanAdventuresBlockSelect<T>;
+        nepalAdventures?: T | NepalAdventuresBlockSelect<T>;
+        rajasthanAdventures?: T | RajasthanAdventuresBlockSelect<T>;
         holidayPackages?: T | HolidayPackagesBlockSelect<T>;
         team?: T | TeamBlockSelect<T>;
         contactForm?: T | ContactFormBlockSelect<T>;
@@ -1914,6 +1977,42 @@ export interface DealOfTheDayBlockSelect<T extends boolean = true> {
  * via the `definition` "LadakhAdventuresBlock_select".
  */
 export interface LadakhAdventuresBlockSelect<T extends boolean = true> {
+  enabled?: T;
+  title?: T;
+  limit?: T;
+  categories?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "BhutanAdventuresBlock_select".
+ */
+export interface BhutanAdventuresBlockSelect<T extends boolean = true> {
+  enabled?: T;
+  title?: T;
+  limit?: T;
+  categories?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "NepalAdventuresBlock_select".
+ */
+export interface NepalAdventuresBlockSelect<T extends boolean = true> {
+  enabled?: T;
+  title?: T;
+  limit?: T;
+  categories?: T;
+  id?: T;
+  blockName?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "RajasthanAdventuresBlock_select".
+ */
+export interface RajasthanAdventuresBlockSelect<T extends boolean = true> {
   enabled?: T;
   title?: T;
   limit?: T;

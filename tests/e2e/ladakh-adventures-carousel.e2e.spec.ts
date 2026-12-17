@@ -5,7 +5,7 @@ test.describe('LadakhAdventures carousel block on home page', () => {
     await page.setViewportSize({ width: 1280, height: 900 })
     await page.goto('http://localhost:3000', { waitUntil: 'domcontentloaded' })
 
-    const heading = page.getByRole('heading', { name: 'Adventure Rides 2026' })
+    const heading = page.getByRole('heading', { name: 'Ladakh Adventure 2026' })
     await heading.scrollIntoViewIfNeeded()
     await expect(heading).toBeVisible()
 
@@ -73,5 +73,38 @@ test.describe('LadakhAdventures carousel block on home page', () => {
     // Navigate via indicator dot
     await dots.nth(dotCount - 1).click()
     await expect.poll(async () => await getTrackX()).toBeLessThan(-100)
+  })
+
+  test('displays Bhutan, Nepal, and Rajasthan adventure blocks below Ladakh block in order', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 900 })
+    await page.goto('http://localhost:3000', { waitUntil: 'domcontentloaded' })
+
+    const expectedBlocks = [
+      { heading: 'Ladakh Adventure 2026', expectedHref: '/bike-tours/srinagar-ladakh-manali' },
+      { heading: 'Bhutan Adventures 2026', expectedHref: '/bike-tours/bhutan-adventure' },
+      { heading: 'Nepal Adventures 2026', expectedHref: '/bike-tours/nepal-adventure' },
+      { heading: 'Rajasthan Adventures 2026', expectedHref: '/bike-tours/rajasthan-adventure' },
+    ]
+
+    const yPositions: number[] = []
+
+    for (const item of expectedBlocks) {
+      const h = page.getByRole('heading', { name: item.heading })
+      await h.scrollIntoViewIfNeeded()
+      await expect(h).toBeVisible()
+
+      const section = h.locator('xpath=ancestor::div[contains(@class, "container")][1]')
+      await expect(section.locator(`a[href="${item.expectedHref}"]`)).toBeVisible()
+
+      const box = await h.boundingBox()
+      expect(box).not.toBeNull()
+      if (box) {
+        yPositions.push(box.y + (await page.evaluate(() => window.scrollY)))
+      }
+    }
+
+    for (let i = 1; i < yPositions.length; i++) {
+      expect(yPositions[i]).toBeGreaterThan(yPositions[i - 1])
+    }
   })
 })

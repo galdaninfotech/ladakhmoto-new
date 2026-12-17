@@ -38,7 +38,17 @@ const getCategoryStyle = (slug?: string | null): { bg: string; text: string } =>
 // Use a partial type because the server sometimes returns a selected subset of fields
 export const LadakhAdventures: React.FC<{
   bikingAdventureData: Partial<BikingAdventure> | Partial<BikingAdventure>[]
-}> = ({ bikingAdventureData }) => {
+  title?: string | null
+  description?: string
+  exploreTitle?: string
+  exploreUrl?: string
+}> = ({ bikingAdventureData, title, description, exploreTitle, exploreUrl }) => {
+  const displayTitle = title || 'Ladakh Adventure 2026'
+  const displayDescription =
+    description ||
+    'Explore below the ultimate motorbiking journeys across the high-altitude passes of Ladakh. Browse through our handpicked selection of extreme tours, off-road expeditions, and cultural road trips designed for passionate riders.'
+  const displayExploreTitle = exploreTitle || 'Explore All Adventure Rides'
+  const displayExploreUrl = exploreUrl || '/bike-tours'
   // normalize to array so callers may pass a single tour or an array
   const tours: Partial<BikingAdventure>[] = Array.isArray(bikingAdventureData)
     ? bikingAdventureData
@@ -115,13 +125,13 @@ export const LadakhAdventures: React.FC<{
       {/* Block Title */}
       <div className="intro flex flex-col items-center justify-center mb-16">
         <h2 className="font-oswald text-xl md:text-2xl uppercase text-foreground tracking-[0.2em] relative pb-3">
-          Adventure Rides 2026
+          {displayTitle}
           <span className="absolute bottom-2 w-full h-px bg-accent/50" />
         </h2> 
       </div>
 
       <p className="text-muted-foreground text-xs font-sans font-light tracking-wide mx-auto -mt-12 mb-12">
-        Explore below the ultimate motorbiking journeys across the high-altitude passes of Ladakh. Browse through our handpicked selection of extreme tours, off-road expeditions, and cultural road trips designed for passionate riders.
+        {displayDescription}
       </p>
 
       {/* Carousel Container */}
@@ -323,7 +333,7 @@ export const LadakhAdventures: React.FC<{
       </div>
 
       {/* Explore All Bottom Section */}
-      <ExploreLink url="/bike-tours" title="Explore All Adventure Rides" />
+      <ExploreLink url={displayExploreUrl} title={displayExploreTitle} />
 
     </div>
   )

@@ -1,10 +1,12 @@
 import configPromise from '@payload-config'
 import { getPayload } from 'payload'
-import { unstable_cache } from 'next/cache'
 
-async function getFeaturedAdventures() {
+/**
+ * Queries all featured biking adventures belonging to the given location slug.
+ */
+export async function getFeaturedAdventuresByLocation(locationSlug: string) {
   const payload = await getPayload({ config: configPromise })
-  
+
   const adventureRides = await payload.find({
     collection: 'bikingAdventures',
     depth: 1,
@@ -20,7 +22,7 @@ async function getFeaturedAdventures() {
         },
         {
           'location.slug': {
-            equals: 'ladakh',
+            equals: locationSlug,
           },
         },
       ],
@@ -48,4 +50,4 @@ async function getFeaturedAdventures() {
   return adventureRides.docs
 }
 
-export const getCachedFeaturedAdventures = async () => getFeaturedAdventures()
+export const getCachedFeaturedAdventures = async () => getFeaturedAdventuresByLocation('ladakh')

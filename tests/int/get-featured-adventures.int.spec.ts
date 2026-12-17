@@ -16,7 +16,10 @@ vi.mock('@payload-config', () => ({
   default: Promise.resolve({}),
 }))
 
-import { getCachedFeaturedAdventures } from '@/utilities/getFeaturedAdventures'
+import {
+  getCachedFeaturedAdventures,
+  getFeaturedAdventuresByLocation,
+} from '@/utilities/getFeaturedAdventures'
 
 describe('getCachedFeaturedAdventures', () => {
   beforeEach(() => {
@@ -24,22 +27,37 @@ describe('getCachedFeaturedAdventures', () => {
     findMock.mockResolvedValue({ docs: [] })
   })
 
-  it('queries all featured biking adventures with Ladakh location without a row limit', async () => {
+  it('getCachedFeaturedAdventures delegates to Ladakh location', async () => {
     await getCachedFeaturedAdventures()
 
-    expect(getPayloadMock).toHaveBeenCalledTimes(1)
     expect(findMock).toHaveBeenCalledWith(
       expect.objectContaining({
-        collection: 'bikingAdventures',
-        limit: 0,
-        sort: 'order',
         where: expect.objectContaining({
-          and: expect.arrayContaining([
-            { isFeatured: { equals: true } },
-            { 'location.slug': { equals: 'ladakh' } },
-          ]),
+          and: expect.arrayContaining([{ 'location.slug': { equals: 'ladakh' } }]),
         }),
       }),
     )
   })
+
+  it.each(['ladakh', 'bhutan', 'nepal', 'rajasthan'])(
+    'queries all featured biking adventures for %s location without a row limit',
+    async (locationSlug) => {
+      await getFeaturedAdventuresByLocation(locationSlug)
+
+      expect(getPayloadMock).toHaveBeenCalledTimes(1)
+      expect(findMock).toHaveBeenCalledWith(
+        expect.objectContaining({
+          collection: 'bikingAdventures',
+          limit: 0,
+          sort: 'order',
+          where: expect.objectContaining({
+            and: expect.arrayContaining([
+              { isFeatured: { equals: true } },
+              { 'location.slug': { equals: locationSlug } },
+            ]),
+          }),
+        }),
+      )
+    },
+  )
 })

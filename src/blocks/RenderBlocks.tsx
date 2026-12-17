@@ -12,6 +12,9 @@ import { ContentWithMedia } from '@/blocks/ContentWithMedia/Component';
 import { Gallery } from '@/blocks/Gallery/Component';
 import { CompanyIntro } from '@/blocks/CompanyIntro/Component';
 import LadakhAdventuresComponent from '@/blocks/LadakhAdventures/Component';
+import BhutanAdventuresComponent from '@/blocks/BhutanAdventures/Component';
+import NepalAdventuresComponent from '@/blocks/NepalAdventures/Component';
+import RajasthanAdventuresComponent from '@/blocks/RajasthanAdventures/Component';
 import HolidayPackagesComponent from '@/blocks/HolidayPackages/Component';
 import TeamComponent from '@/blocks/Team/Component';
 import { ContactForm } from '@/blocks/ContactForm/Component';
@@ -29,6 +32,9 @@ const blockComponents = {
   gallery: Gallery,
   companyIntro: CompanyIntro,
   ladakhAdventures: LadakhAdventuresComponent,
+  bhutanAdventures: BhutanAdventuresComponent,
+  nepalAdventures: NepalAdventuresComponent,
+  rajasthanAdventures: RajasthanAdventuresComponent,
   holidayPackages: HolidayPackagesComponent,
   team: TeamComponent,
   contactForm: ContactForm,

@@ -1,8 +1,17 @@
 import type { Block } from 'payload'
 
-export const LadakhAdventures: Block = {
-  slug: 'ladakhAdventures',
-  interfaceName: 'LadakhAdventuresBlock',
+/**
+ * Shared Payload block schema factory for location-based adventure carousels.
+ */
+export const createAdventuresBlockConfig = ({
+  slug,
+  interfaceName,
+}: {
+  slug: string
+  interfaceName: string
+}): Block => ({
+  slug,
+  interfaceName,
   imageURL: '/images/logo.webp',
   fields: [
     {
@@ -37,4 +46,9 @@ export const LadakhAdventures: Block = {
       },
     },
   ],
-}
+})
+
+export const LadakhAdventures: Block = createAdventuresBlockConfig({
+  slug: 'ladakhAdventures',
+  interfaceName: 'LadakhAdventuresBlock',
+})
