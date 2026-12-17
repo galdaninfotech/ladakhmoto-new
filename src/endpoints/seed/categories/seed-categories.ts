@@ -19,6 +19,10 @@ export const seedCategories = async ({
     { title: 'Cultural Sightseeing', slug: 'cultural-sightseeing' },
     { title: 'Spiti Valley Special', slug: 'spiti-valley' },
     { title: 'Leh Ladakh Special', slug: 'leh-ladakh' },
+    { title: 'Ladakh', slug: 'ladakh' },
+    { title: 'Nepal', slug: 'nepal' },
+    { title: 'Bhutan', slug: 'bhutan' },
+    { title: 'Rajasthan', slug: 'rajasthan' },
   ]
 
   const categoriesMap: Record<string, any> = {}
