@@ -44,17 +44,25 @@ test.describe('AdventureRides carousel block on home page', () => {
         const r = slide.getBoundingClientRect()
         return r.left >= vpRect.left - 2 && r.right <= vpRect.right + 2
       })
+      const slideHrefs = slides.map(
+        (slide) => slide.querySelector('a[href^="/bike-tours/"]')?.getAttribute('href') || '',
+      )
       return {
         totalSlides: slides.length,
         visibleSlidesCount: visibleSlides.length,
         firstSlideWidth: slides[0]?.getBoundingClientRect().width || 0,
         viewportWidth: vpRect.width,
+        slideHrefs,
       }
     })
 
-    expect(metrics.totalSlides).toBeGreaterThan(3)
+    expect(metrics.totalSlides).toBe(5)
     expect(metrics.visibleSlidesCount).toBe(3)
     expect(Math.abs(metrics.firstSlideWidth - metrics.viewportWidth / 3)).toBeLessThan(4)
+    for (const href of metrics.slideHrefs) {
+      expect(href).toMatch(/ladakh|leh/)
+      expect(href).not.toMatch(/rajasthan|nepal|bhutan/)
+    }
 
     await nextBtn.click()
     await expect.poll(async () => await getTrackX()).toBeLessThan(-100)

@@ -8,13 +8,22 @@ async function getFeaturedAdventures() {
   const adventureRides = await payload.find({
     collection: 'bikingAdventures',
     depth: 1,
-    limit: 6,
+    limit: 0,
     overrideAccess: false,
     sort: 'order',
     where: {
-      isFeatured: {
-        equals: true,
-      },
+      and: [
+        {
+          isFeatured: {
+            equals: true,
+          },
+        },
+        {
+          'location.slug': {
+            equals: 'ladakh',
+          },
+        },
+      ],
     },
     select: {
       slug: true,
