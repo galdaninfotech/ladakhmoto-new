@@ -73,7 +73,7 @@ export const ourServices: (args: PageArgs) => RequiredDataFromCollectionSlug<'pa
                 children: [
                   {
                     mode: 'normal',
-                    text: 'Welcome to Vistajourneys – Discover More. Experience More.',
+                    text: 'Welcome to Vistajourneys - Discover More. Experience More.',
                     type: 'text',
                     style: '',
                     detail: 0,

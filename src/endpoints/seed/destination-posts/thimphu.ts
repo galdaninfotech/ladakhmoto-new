@@ -758,7 +758,7 @@ export const thimphu: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
 
               {
                 mode: 'normal',
-                text: ' The nearest international airport is Paro International Airport, located approximately 50 km from Thimphu. Regular flights connect Paro with selected destinations in India and other Asian countries. From the airport, travellers can reach Thimphu through a scenic mountain road journey of approximately 1–1.5 hours, depending on road conditions.',
+                text: ' The nearest international airport is Paro International Airport, located approximately 50 km from Thimphu. Regular flights connect Paro with selected destinations in India and other Asian countries. From the airport, travellers can reach Thimphu through a scenic mountain road journey of approximately 1-1.5 hours, depending on road conditions.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -973,7 +973,7 @@ export const thimphu: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
             children: [
               {
                 mode: 'normal',
-                text: "Discover Thimphu – where ancient Buddhist traditions, magnificent monasteries and breathtaking Himalayan landscapes come together to offer an authentic experience of Bhutan's unique cultural heritage.",
+                text: "Discover Thimphu - where ancient Buddhist traditions, magnificent monasteries and breathtaking Himalayan landscapes come together to offer an authentic experience of Bhutan's unique cultural heritage.",
                 type: 'text',
                 style: '',
                 detail: 0,

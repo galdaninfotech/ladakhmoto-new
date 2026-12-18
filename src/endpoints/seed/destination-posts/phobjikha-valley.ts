@@ -877,7 +877,7 @@ export const phobjikhaValley: (
             children: [
               {
                 mode: 'normal',
-                text: 'Discover Phobjikha Valley – a peaceful Himalayan sanctuary where pristine wetlands, rare migratory birds, ancient monasteries and traditional Bhutanese villages create an unforgettable experience.',
+                text: 'Discover Phobjikha Valley - a peaceful Himalayan sanctuary where pristine wetlands, rare migratory birds, ancient monasteries and traditional Bhutanese villages create an unforgettable experience.',
                 type: 'text',
                 style: '',
                 detail: 0,

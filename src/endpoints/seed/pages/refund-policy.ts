@@ -307,7 +307,7 @@ export const refundPolicy: (args: PageArgs) => RequiredDataFromCollectionSlug<'p
                     children: [
                       {
                         mode: 'normal',
-                        text: '30–45 days before departure: 75% refund of the total amount paid.',
+                        text: '30-45 days before departure: 75% refund of the total amount paid.',
                         type: 'text',
                         style: '',
                         detail: 0,
@@ -328,7 +328,7 @@ export const refundPolicy: (args: PageArgs) => RequiredDataFromCollectionSlug<'p
                     children: [
                       {
                         mode: 'normal',
-                        text: '15–29 days before departure: 50% refund of the total amount paid.',
+                        text: '15-29 days before departure: 50% refund of the total amount paid.',
                         type: 'text',
                         style: '',
                         detail: 0,
@@ -446,7 +446,7 @@ export const refundPolicy: (args: PageArgs) => RequiredDataFromCollectionSlug<'p
                     children: [
                       {
                         mode: 'normal',
-                        text: '7–15 days before rental start date: 50% refund.',
+                        text: '7-15 days before rental start date: 50% refund.',
                         type: 'text',
                         style: '',
                         detail: 0,
@@ -1672,7 +1672,7 @@ export const refundPolicy: (args: PageArgs) => RequiredDataFromCollectionSlug<'p
                 children: [
                   {
                     mode: 'normal',
-                    text: 'Please allow up to 15–30 business days for refund processing, depending on banking systems, payment gateways, and financial institutions involved.',
+                    text: 'Please allow up to 15-30 business days for refund processing, depending on banking systems, payment gateways, and financial institutions involved.',
                     type: 'text',
                     style: '',
                     detail: 0,

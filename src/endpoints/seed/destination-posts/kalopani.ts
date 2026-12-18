@@ -55,7 +55,7 @@ export const Kalopani: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
             children: [
               {
                 mode: 'normal',
-                text: 'Situated along the scenic Kali Gandaki Valley in the Mustang region of Nepal, Kalopani is a beautiful mountain village surrounded by some of the most spectacular landscapes in the Himalayas. Located along the famous Jomsom–Pokhara route, this peaceful settlement offers breathtaking views of the Annapurna and Dhaulagiri mountain ranges.',
+                text: 'Situated along the scenic Kali Gandaki Valley in the Mustang region of Nepal, Kalopani is a beautiful mountain village surrounded by some of the most spectacular landscapes in the Himalayas. Located along the famous Jomsom-Pokhara route, this peaceful settlement offers breathtaking views of the Annapurna and Dhaulagiri mountain ranges.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -634,7 +634,7 @@ export const Kalopani: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
 
               {
                 mode: 'normal',
-                text: ' The nearest airport is Jomsom Airport, which connects the Mustang region with Pokhara through domestic flights, subject to weather conditions and seasonal operations. Kalopani is approximately 15–20 km south of Jomsom by road.',
+                text: ' The nearest airport is Jomsom Airport, which connects the Mustang region with Pokhara through domestic flights, subject to weather conditions and seasonal operations. Kalopani is approximately 15-20 km south of Jomsom by road.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -666,7 +666,7 @@ export const Kalopani: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
 
               {
                 mode: 'normal',
-                text: ' Kalopani is accessible via the scenic Beni–Jomsom highway, which connects Pokhara with the Mustang region. The route follows the Kali Gandaki River through dramatic mountain valleys, traditional villages and rugged Himalayan terrain. It is a particularly memorable journey for motorcycle travellers exploring Nepal.',
+                text: ' Kalopani is accessible via the scenic Beni-Jomsom highway, which connects Pokhara with the Mustang region. The route follows the Kali Gandaki River through dramatic mountain valleys, traditional villages and rugged Himalayan terrain. It is a particularly memorable journey for motorcycle travellers exploring Nepal.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -775,7 +775,7 @@ export const Kalopani: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
             children: [
               {
                 mode: 'normal',
-                text: 'Discover the charm of Kalopani – a peaceful Himalayan village where towering mountain peaks, traditional Thakali culture and spectacular river valleys create an unforgettable experience in the heart of Nepal.',
+                text: 'Discover the charm of Kalopani - a peaceful Himalayan village where towering mountain peaks, traditional Thakali culture and spectacular river valleys create an unforgettable experience in the heart of Nepal.',
                 type: 'text',
                 style: '',
                 detail: 0,

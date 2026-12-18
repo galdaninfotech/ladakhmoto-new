@@ -866,7 +866,7 @@ export const pokhara: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
             children: [
               {
                 mode: 'normal',
-                text: 'Discover the natural beauty of Pokhara – where peaceful lakes, spectacular Himalayan landscapes and thrilling adventures come together to create an unforgettable experience in Nepal.',
+                text: 'Discover the natural beauty of Pokhara - where peaceful lakes, spectacular Himalayan landscapes and thrilling adventures come together to create an unforgettable experience in Nepal.',
                 type: 'text',
                 style: '',
                 detail: 0,

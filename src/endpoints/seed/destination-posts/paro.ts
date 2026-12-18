@@ -942,7 +942,7 @@ export const paro: (args: PostArgs) => RequiredDataFromCollectionSlug<'destinati
             children: [
               {
                 mode: 'normal',
-                text: 'Discover Paro – where sacred monasteries, breathtaking mountain passes and timeless Bhutanese traditions come together to create an unforgettable Himalayan experience.',
+                text: 'Discover Paro - where sacred monasteries, breathtaking mountain passes and timeless Bhutanese traditions come together to create an unforgettable Himalayan experience.',
                 type: 'text',
                 style: '',
                 detail: 0,

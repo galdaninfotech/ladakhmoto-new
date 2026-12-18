@@ -654,7 +654,7 @@ export const kathmandu: (args: PostArgs) => RequiredDataFromCollectionSlug<'dest
             children: [
               {
                 mode: 'normal',
-                text: 'Discover the timeless charm of Kathmandu – a city where ancient heritage, spiritual traditions and Himalayan adventures come together to create an unforgettable Nepalese experience.',
+                text: 'Discover the timeless charm of Kathmandu - a city where ancient heritage, spiritual traditions and Himalayan adventures come together to create an unforgettable Nepalese experience.',
                 type: 'text',
                 style: '',
                 detail: 0,

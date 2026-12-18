@@ -16,7 +16,7 @@ export const udaipur: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
     _status: 'published',
     authors: [author],
     subTitle:
-      'The City of Lakes – Royal Palaces, Romantic Lakes and the Timeless Charm of Rajasthan',
+      'The City of Lakes - Royal Palaces, Romantic Lakes and the Timeless Charm of Rajasthan',
     heroImage: mediaMap['udaipur-slide.webp'],
     description: {
       root: {
@@ -36,7 +36,7 @@ export const udaipur: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
             children: [
               {
                 mode: 'normal',
-                text: 'The City of Lakes – Royal Palaces, Romantic Lakes and the Timeless Charm of Rajasthan',
+                text: 'The City of Lakes - Royal Palaces, Romantic Lakes and the Timeless Charm of Rajasthan',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -879,7 +879,7 @@ export const udaipur: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
             children: [
               {
                 mode: 'normal',
-                text: 'Udaipur – Where royal heritage meets the tranquil beauty of Rajasthan’s lakes.',
+                text: 'Udaipur - Where royal heritage meets the tranquil beauty of Rajasthan’s lakes.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -897,7 +897,7 @@ export const udaipur: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
     },
     meta: {
       description:
-        'Udaipur - The City of Lakes – Royal Palaces, Romantic Lakes and the Timeless Charm of Rajasthan',
+        'Udaipur - The City of Lakes - Royal Palaces, Romantic Lakes and the Timeless Charm of Rajasthan',
       image: mediaMap['udaipur-slide.webp'],
       title: 'Udaipur | Vista Journeys',
     },

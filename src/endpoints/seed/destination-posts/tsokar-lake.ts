@@ -667,7 +667,7 @@ export const tsokarLake: (args: PostArgs) => RequiredDataFromCollectionSlug<'des
 
               {
                 mode: 'normal',
-                text: ' Tso Kar is located approximately 150 km from Leh. The route passes through Upshi, Tanglang La Pass and the More Plains before reaching the lake area near Thukje Village. It can also be included in a journey connecting Tso Moriri and the Manali–Leh Highway.',
+                text: ' Tso Kar is located approximately 150 km from Leh. The route passes through Upshi, Tanglang La Pass and the More Plains before reaching the lake area near Thukje Village. It can also be included in a journey connecting Tso Moriri and the Manali-Leh Highway.',
                 type: 'text',
                 style: '',
                 detail: 0,

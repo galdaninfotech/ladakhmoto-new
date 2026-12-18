@@ -202,7 +202,7 @@ export const Trongsa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
 
                   {
                     mode: 'normal',
-                    text: ' Discover this beautiful white Buddhist stupa situated along the Trongsa–Wangdue highway. Built in the traditional Nepalese style, the chorten is surrounded by peaceful countryside and is an important spiritual landmark.',
+                    text: ' Discover this beautiful white Buddhist stupa situated along the Trongsa-Wangdue highway. Built in the traditional Nepalese style, the chorten is surrounded by peaceful countryside and is an important spiritual landmark.',
                     type: 'text',
                     style: '',
                     detail: 0,
@@ -665,7 +665,7 @@ export const Trongsa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
 
               {
                 mode: 'normal',
-                text: ' The nearest domestic airport is Bumthang Airport, located approximately 65–70 km from Trongsa. However, flight availability is limited and services are subject to operational conditions. The nearest major international airport is Paro International Airport, from where travellers can continue towards Trongsa by road.',
+                text: ' The nearest domestic airport is Bumthang Airport, located approximately 65-70 km from Trongsa. However, flight availability is limited and services are subject to operational conditions. The nearest major international airport is Paro International Airport, from where travellers can continue towards Trongsa by road.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -880,7 +880,7 @@ export const Trongsa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
             children: [
               {
                 mode: 'normal',
-                text: 'Discover Trongsa – where magnificent hilltop fortresses, royal heritage, winding mountain roads and breathtaking Himalayan valleys come together to create an unforgettable journey through central Bhutan.',
+                text: 'Discover Trongsa - where magnificent hilltop fortresses, royal heritage, winding mountain roads and breathtaking Himalayan valleys come together to create an unforgettable journey through central Bhutan.',
                 type: 'text',
                 style: '',
                 detail: 0,

@@ -782,7 +782,7 @@ export const newDelhi: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
             children: [
               {
                 mode: 'normal',
-                text: 'Discover New Delhi – a captivating capital where ancient empires, colonial heritage and modern India come together to create an unforgettable travel experience.',
+                text: 'Discover New Delhi - a captivating capital where ancient empires, colonial heritage and modern India come together to create an unforgettable travel experience.',
                 type: 'text',
                 style: '',
                 detail: 0,

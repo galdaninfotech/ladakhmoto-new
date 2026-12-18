@@ -759,7 +759,7 @@ export const punakha: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
 
               {
                 mode: 'normal',
-                text: ' Punakha is well connected to Thimphu and other major destinations through scenic mountain highways. The most popular route follows the Thimphu–Dochula Pass–Punakha road, offering breathtaking Himalayan panoramas along the way. The winding mountain roads make this journey particularly enjoyable for motorcycle travellers exploring Bhutan.',
+                text: ' Punakha is well connected to Thimphu and other major destinations through scenic mountain highways. The most popular route follows the Thimphu-Dochula Pass-Punakha road, offering breathtaking Himalayan panoramas along the way. The winding mountain roads make this journey particularly enjoyable for motorcycle travellers exploring Bhutan.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -942,7 +942,7 @@ export const punakha: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
             children: [
               {
                 mode: 'normal',
-                text: 'Discover Punakha – where magnificent fortress monasteries, winding mountain rivers, lush green valleys and timeless Bhutanese traditions come together to create an unforgettable Himalayan experience.',
+                text: 'Discover Punakha - where magnificent fortress monasteries, winding mountain rivers, lush green valleys and timeless Bhutanese traditions come together to create an unforgettable Himalayan experience.',
                 type: 'text',
                 style: '',
                 detail: 0,

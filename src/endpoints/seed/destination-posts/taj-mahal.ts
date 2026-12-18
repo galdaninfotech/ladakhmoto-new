@@ -718,7 +718,7 @@ export const tajMahal: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
             children: [
               {
                 mode: 'normal',
-                text: 'Discover the Taj Mahal – an extraordinary masterpiece of love, artistry and Mughal architecture that continues to inspire travellers from every corner of the world.',
+                text: 'Discover the Taj Mahal - an extraordinary masterpiece of love, artistry and Mughal architecture that continues to inspire travellers from every corner of the world.',
                 type: 'text',
                 style: '',
                 detail: 0,

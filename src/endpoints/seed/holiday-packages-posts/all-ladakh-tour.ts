@@ -167,7 +167,7 @@ export const allLadakhTour: (args: PostArgs) => RequiredDataFromCollectionSlug<'
                 structuredHighlights: [
                     highlightsMap?.['khardung-la-pass']?.id,
                 ].filter(Boolean),
-                description: "Breakfast and Departure: Take off for Nubra Valley, the Khardung La Pass, one of the highest motor able roads – 18,380 feet. Khardung La: A brief stop to take some photos and allow more time for acclimatizing. Diskit Monastery: Proceed to Diskit Monastery, here stands an eye-catching 32 meter high statue of Maitreya Buddha overlooking the wide valley. Hunder Sand Dunes: Go for a double humped Bactrian camel safari on the Sand dunes of Hunder. ",
+                description: "Breakfast and Departure: Take off for Nubra Valley, the Khardung La Pass, one of the highest motor able roads - 18,380 feet. Khardung La: A brief stop to take some photos and allow more time for acclimatizing. Diskit Monastery: Proceed to Diskit Monastery, here stands an eye-catching 32 meter high statue of Maitreya Buddha overlooking the wide valley. Hunder Sand Dunes: Go for a double humped Bactrian camel safari on the Sand dunes of Hunder. ",
                 overnight: "Hotel/Resort in Hunder, Nubra Valley",
             },
             {

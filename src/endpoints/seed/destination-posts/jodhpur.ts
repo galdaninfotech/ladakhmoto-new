@@ -942,7 +942,7 @@ export const jodhpur: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
             children: [
               {
                 mode: 'normal',
-                text: "Discover Jodhpur – where magnificent hilltop forts, royal palaces, blue-painted streets and vibrant Marwari traditions come together to create an unforgettable journey through Rajasthan's Blue City.",
+                text: "Discover Jodhpur - where magnificent hilltop forts, royal palaces, blue-painted streets and vibrant Marwari traditions come together to create an unforgettable journey through Rajasthan's Blue City.",
                 type: 'text',
                 style: '',
                 detail: 0,

@@ -908,7 +908,7 @@ export const mustangValley: (args: PostArgs) => RequiredDataFromCollectionSlug<'
             children: [
               {
                 mode: 'normal',
-                text: "Discover Mustang Valley – a land of ancient kingdoms, mysterious caves, dramatic desert landscapes and timeless Himalayan traditions, offering one of Nepal's most extraordinary adventure experiences.",
+                text: "Discover Mustang Valley - a land of ancient kingdoms, mysterious caves, dramatic desert landscapes and timeless Himalayan traditions, offering one of Nepal's most extraordinary adventure experiences.",
                 type: 'text',
                 style: '',
                 detail: 0,

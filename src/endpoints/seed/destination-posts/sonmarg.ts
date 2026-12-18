@@ -720,7 +720,7 @@ export const sonmarg: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
 
               {
                 mode: 'normal',
-                text: ' Sonamarg is located approximately 80 km northeast of Srinagar along the Srinagar–Leh National Highway. The scenic drive follows the Sind River through Ganderbal and Kangan before reaching the mountain valley.',
+                text: ' Sonamarg is located approximately 80 km northeast of Srinagar along the Srinagar-Leh National Highway. The scenic drive follows the Sind River through Ganderbal and Kangan before reaching the mountain valley.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -752,7 +752,7 @@ export const sonmarg: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
 
               {
                 mode: 'normal',
-                text: ' Sonamarg is an important stop on the Srinagar–Leh motorcycle route. From here, riders continue towards Zoji La Pass, Drass and Kargil, experiencing some of the most dramatic mountain roads and landscapes in the Himalayas.',
+                text: ' Sonamarg is an important stop on the Srinagar-Leh motorcycle route. From here, riders continue towards Zoji La Pass, Drass and Kargil, experiencing some of the most dramatic mountain roads and landscapes in the Himalayas.',
                 type: 'text',
                 style: '',
                 detail: 0,

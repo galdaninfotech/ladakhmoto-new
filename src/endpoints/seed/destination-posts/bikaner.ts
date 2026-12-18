@@ -942,7 +942,7 @@ export const bikaner: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
             children: [
               {
                 mode: 'normal',
-                text: 'Discover Bikaner – where magnificent desert forts, royal palaces, ancient temples and vibrant Rajasthani traditions come together to create an unforgettable journey through the Thar Desert.',
+                text: 'Discover Bikaner - where magnificent desert forts, royal palaces, ancient temples and vibrant Rajasthani traditions come together to create an unforgettable journey through the Thar Desert.',
                 type: 'text',
                 style: '',
                 detail: 0,

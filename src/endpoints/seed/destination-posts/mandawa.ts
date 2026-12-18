@@ -760,7 +760,7 @@ export const mandawa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
 
               {
                 mode: 'normal',
-                text: ' The nearest convenient railway station is Jhunjhunu, located approximately 25–30 km from Mandawa, with connections to selected destinations in Rajasthan and other parts of India.',
+                text: ' The nearest convenient railway station is Jhunjhunu, located approximately 25-30 km from Mandawa, with connections to selected destinations in Rajasthan and other parts of India.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -889,7 +889,7 @@ export const mandawa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destin
             children: [
               {
                 mode: 'normal',
-                text: 'Discover Mandawa – where magnificent painted havelis, centuries-old merchant mansions and vibrant Rajasthani traditions come together to create an unforgettable journey through the heritage of Rajasthan.',
+                text: 'Discover Mandawa - where magnificent painted havelis, centuries-old merchant mansions and vibrant Rajasthani traditions come together to create an unforgettable journey through the heritage of Rajasthan.',
                 type: 'text',
                 style: '',
                 detail: 0,

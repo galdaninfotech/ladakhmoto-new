@@ -940,7 +940,7 @@ export const Manang: (args: PostArgs) => RequiredDataFromCollectionSlug<'destina
             children: [
               {
                 mode: 'normal',
-                text: 'Discover Manang – a breathtaking Himalayan destination where ancient mountain villages, turquoise glacial lakes and towering snow-covered peaks create an unforgettable adventure in the heart of Nepal.',
+                text: 'Discover Manang - a breathtaking Himalayan destination where ancient mountain villages, turquoise glacial lakes and towering snow-covered peaks create an unforgettable adventure in the heart of Nepal.',
                 type: 'text',
                 style: '',
                 detail: 0,

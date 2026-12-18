@@ -159,7 +159,7 @@ export const kargil: (args: PostArgs) => RequiredDataFromCollectionSlug<'destina
 
                   {
                     mode: 'normal',
-                    text: ' Famous for its magnificent rock-carved Maitreya Buddha statue, Mulbekh Monastery is an important historical and religious landmark along the Leh–Kargil highway. Its ancient Buddhist heritage and scenic surroundings make it a fascinating stop for travellers.',
+                    text: ' Famous for its magnificent rock-carved Maitreya Buddha statue, Mulbekh Monastery is an important historical and religious landmark along the Leh-Kargil highway. Its ancient Buddhist heritage and scenic surroundings make it a fascinating stop for travellers.',
                     type: 'text',
                     style: '',
                     detail: 0,
@@ -252,7 +252,7 @@ export const kargil: (args: PostArgs) => RequiredDataFromCollectionSlug<'destina
 
                   {
                     mode: 'normal',
-                    text: ' Known as one of the coldest inhabited places in the world, Drass is a picturesque mountain valley surrounded by towering peaks. It is also an important stop for travellers exploring the Srinagar–Leh highway.',
+                    text: ' Known as one of the coldest inhabited places in the world, Drass is a picturesque mountain valley surrounded by towering peaks. It is also an important stop for travellers exploring the Srinagar-Leh highway.',
                     type: 'text',
                     style: '',
                     detail: 0,
@@ -318,7 +318,7 @@ export const kargil: (args: PostArgs) => RequiredDataFromCollectionSlug<'destina
 
                   {
                     mode: 'normal',
-                    text: ' Kargil is an excellent destination for motorcycle enthusiasts, offering scenic mountain roads, remote valleys and thrilling Himalayan routes. Riders can explore the Suru Valley, travel towards Zanskar and experience the spectacular Srinagar–Leh highway.',
+                    text: ' Kargil is an excellent destination for motorcycle enthusiasts, offering scenic mountain roads, remote valleys and thrilling Himalayan routes. Riders can explore the Suru Valley, travel towards Zanskar and experience the spectacular Srinagar-Leh highway.',
                     type: 'text',
                     style: '',
                     detail: 0,
@@ -543,7 +543,7 @@ export const kargil: (args: PostArgs) => RequiredDataFromCollectionSlug<'destina
             children: [
               {
                 mode: 'normal',
-                text: 'Kargil is well connected by road to both Leh and Srinagar, making it an important stop on the Srinagar–Leh highway.',
+                text: 'Kargil is well connected by road to both Leh and Srinagar, making it an important stop on the Srinagar-Leh highway.',
                 type: 'text',
                 style: '',
                 detail: 0,

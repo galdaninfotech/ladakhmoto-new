@@ -34,7 +34,7 @@ export const Manali: (args: PostArgs) => RequiredDataFromCollectionSlug<'destina
             children: [
               {
                 mode: 'normal',
-                text: "Nestled in the beautiful Kullu Valley of Himachal Pradesh, Manali is a popular Himalayan destination surrounded by snow-capped mountains, dense pine forests, apple orchards and the flowing Beas River. Known for its scenic beauty, adventure activities and vibrant mountain culture, Manali is also the starting point for some of India's most spectacular road journeys. For motorcycle travellers, it serves as the gateway to Lahaul, Spiti and the legendary Manali–Leh Highway.",
+                text: "Nestled in the beautiful Kullu Valley of Himachal Pradesh, Manali is a popular Himalayan destination surrounded by snow-capped mountains, dense pine forests, apple orchards and the flowing Beas River. Known for its scenic beauty, adventure activities and vibrant mountain culture, Manali is also the starting point for some of India's most spectacular road journeys. For motorcycle travellers, it serves as the gateway to Lahaul, Spiti and the legendary Manali-Leh Highway.",
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -717,7 +717,7 @@ export const Manali: (args: PostArgs) => RequiredDataFromCollectionSlug<'destina
 
               {
                 mode: 'normal',
-                text: ' The nearest airport is Kullu–Manali Airport at Bhuntar, approximately 50 km from Manali. Taxis are available from the airport to reach the town.',
+                text: ' The nearest airport is Kullu-Manali Airport at Bhuntar, approximately 50 km from Manali. Taxis are available from the airport to reach the town.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -781,7 +781,7 @@ export const Manali: (args: PostArgs) => RequiredDataFromCollectionSlug<'destina
 
               {
                 mode: 'normal',
-                text: ' Manali is one of the most popular starting points for Himalayan motorcycle expeditions. Riders can travel towards Jispa, Keylong and Leh via the Manali–Leh Highway, or explore the scenic routes of Spiti Valley. The journey offers spectacular mountain passes, river valleys, high-altitude lakes and some of the most memorable riding landscapes in the Indian Himalayas.',
+                text: ' Manali is one of the most popular starting points for Himalayan motorcycle expeditions. Riders can travel towards Jispa, Keylong and Leh via the Manali-Leh Highway, or explore the scenic routes of Spiti Valley. The journey offers spectacular mountain passes, river valleys, high-altitude lakes and some of the most memorable riding landscapes in the Indian Himalayas.',
                 type: 'text',
                 style: '',
                 detail: 0,

@@ -711,7 +711,7 @@ export const jaipur: (args: PostArgs) => RequiredDataFromCollectionSlug<'destina
             children: [
               {
                 mode: 'normal',
-                text: 'Discover the royal charm of Jaipur – a city where magnificent architecture, vibrant traditions and centuries of history come together to create an unforgettable Rajasthan experience.',
+                text: 'Discover the royal charm of Jaipur - a city where magnificent architecture, vibrant traditions and centuries of history come together to create an unforgettable Rajasthan experience.',
                 type: 'text',
                 style: '',
                 detail: 0,

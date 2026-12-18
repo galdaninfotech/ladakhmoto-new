@@ -419,7 +419,7 @@ export const jaisalmer: (args: PostArgs) => RequiredDataFromCollectionSlug<'dest
 
                   {
                     mode: 'normal',
-                    text: ' Visit this famous temple near the India–Pakistan border, known for its spiritual significance and association with the 1971 Indo-Pakistani War. Visitors should check current access and permit requirements before travelling.',
+                    text: ' Visit this famous temple near the India-Pakistan border, known for its spiritual significance and association with the 1971 Indo-Pakistani War. Visitors should check current access and permit requirements before travelling.',
                     type: 'text',
                     style: '',
                     detail: 0,
@@ -929,7 +929,7 @@ export const jaisalmer: (args: PostArgs) => RequiredDataFromCollectionSlug<'dest
 
               {
                 mode: 'normal',
-                text: ' Certain destinations near the India–Pakistan international border, including Tanot and areas beyond, may have specific access restrictions. Travellers should verify current permissions and security regulations before visiting.',
+                text: ' Certain destinations near the India-Pakistan international border, including Tanot and areas beyond, may have specific access restrictions. Travellers should verify current permissions and security regulations before visiting.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -1005,7 +1005,7 @@ export const jaisalmer: (args: PostArgs) => RequiredDataFromCollectionSlug<'dest
             children: [
               {
                 mode: 'normal',
-                text: 'Discover Jaisalmer – where golden sandstone forts, ancient desert villages, magnificent sand dunes and timeless Rajasthani traditions come together to create an unforgettable journey through the Golden City.',
+                text: 'Discover Jaisalmer - where golden sandstone forts, ancient desert villages, magnificent sand dunes and timeless Rajasthani traditions come together to create an unforgettable journey through the Golden City.',
                 type: 'text',
                 style: '',
                 detail: 0,

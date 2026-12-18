@@ -410,7 +410,7 @@ export const srinagar: (args: PostArgs) => RequiredDataFromCollectionSlug<'desti
 
                   {
                     mode: 'normal',
-                    text: ' Explore the beautiful mountain roads around Kashmir and ride towards Sonamarg, Zoji La and the spectacular Srinagar–Leh Highway.',
+                    text: ' Explore the beautiful mountain roads around Kashmir and ride towards Sonamarg, Zoji La and the spectacular Srinagar-Leh Highway.',
                     type: 'text',
                     style: '',
                     detail: 0,

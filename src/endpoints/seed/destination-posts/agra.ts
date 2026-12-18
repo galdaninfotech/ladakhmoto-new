@@ -689,7 +689,7 @@ export const agra: (args: PostArgs) => RequiredDataFromCollectionSlug<'destinati
             children: [
               {
                 mode: 'normal',
-                text: "Discover the timeless beauty of Agra – a city where magnificent Mughal architecture, royal history and extraordinary craftsmanship bring India's glorious past to life.",
+                text: "Discover the timeless beauty of Agra - a city where magnificent Mughal architecture, royal history and extraordinary craftsmanship bring India's glorious past to life.",
                 type: 'text',
                 style: '',
                 detail: 0,

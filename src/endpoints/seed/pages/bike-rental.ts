@@ -384,7 +384,7 @@ export const bikeRental: (args: PageArgs) => RequiredDataFromCollectionSlug<'pag
                     children: [
                       {
                         mode: 'normal',
-                        text: 'Srinagar–Leh Highway',
+                        text: 'Srinagar-Leh Highway',
                         type: 'text',
                         style: '',
                         detail: 0,
@@ -405,7 +405,7 @@ export const bikeRental: (args: PageArgs) => RequiredDataFromCollectionSlug<'pag
                     children: [
                       {
                         mode: 'normal',
-                        text: 'Manali–Leh Highway',
+                        text: 'Manali-Leh Highway',
                         type: 'text',
                         style: '',
                         detail: 0,

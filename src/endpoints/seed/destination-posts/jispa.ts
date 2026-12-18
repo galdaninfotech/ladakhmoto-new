@@ -34,7 +34,7 @@ export const Jispa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destinat
             children: [
               {
                 mode: 'normal',
-                text: "Nestled along the banks of the Bhaga River in Himachal Pradesh's Lahaul Valley, Jispa is a beautiful mountain village on the famous Manali–Leh Highway. Surrounded by rugged peaks, open valleys and peaceful riverside landscapes, it is a favourite stop for travellers heading towards Ladakh. With its quiet atmosphere, traditional Himalayan culture and scenic surroundings, Jispa offers a refreshing experience away from busy tourist destinations.",
+                text: "Nestled along the banks of the Bhaga River in Himachal Pradesh's Lahaul Valley, Jispa is a beautiful mountain village on the famous Manali-Leh Highway. Surrounded by rugged peaks, open valleys and peaceful riverside landscapes, it is a favourite stop for travellers heading towards Ladakh. With its quiet atmosphere, traditional Himalayan culture and scenic surroundings, Jispa offers a refreshing experience away from busy tourist destinations.",
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -190,7 +190,7 @@ export const Jispa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destinat
 
                   {
                     mode: 'normal',
-                    text: ' A scenic high-altitude lake located along the Manali–Leh Highway, Deepak Tal is surrounded by barren mountains and offers a beautiful stop for photography.',
+                    text: ' A scenic high-altitude lake located along the Manali-Leh Highway, Deepak Tal is surrounded by barren mountains and offers a beautiful stop for photography.',
                     type: 'text',
                     style: '',
                     detail: 0,
@@ -317,7 +317,7 @@ export const Jispa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destinat
 
                   {
                     mode: 'normal',
-                    text: ' Ride along the spectacular Manali–Leh Highway, enjoying winding mountain roads, river valleys and dramatic Himalayan landscapes.',
+                    text: ' Ride along the spectacular Manali-Leh Highway, enjoying winding mountain roads, river valleys and dramatic Himalayan landscapes.',
                     type: 'text',
                     style: '',
                     detail: 0,
@@ -549,7 +549,7 @@ export const Jispa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destinat
 
               {
                 mode: 'normal',
-                text: ', when the Manali–Leh Highway is generally accessible and the weather is suitable for motorcycle journeys and outdoor activities. Summer brings pleasant daytime conditions, flowing rivers and beautiful mountain scenery. The region experiences heavy snowfall and freezing temperatures during winter, making access to the higher stretches of the highway difficult.',
+                text: ', when the Manali-Leh Highway is generally accessible and the weather is suitable for motorcycle journeys and outdoor activities. Summer brings pleasant daytime conditions, flowing rivers and beautiful mountain scenery. The region experiences heavy snowfall and freezing temperatures during winter, making access to the higher stretches of the highway difficult.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -602,7 +602,7 @@ export const Jispa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destinat
 
               {
                 mode: 'normal',
-                text: ' The nearest airport is Kullu–Manali Airport at Bhuntar. From there, travellers can reach Jispa by road via Manali and the Atal Tunnel.',
+                text: ' The nearest airport is Kullu-Manali Airport at Bhuntar. From there, travellers can reach Jispa by road via Manali and the Atal Tunnel.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -634,7 +634,7 @@ export const Jispa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destinat
 
               {
                 mode: 'normal',
-                text: ' Jispa is located along the Manali–Leh Highway, approximately 20–22 km from Keylong. Travellers can reach it from Manali via the Atal Tunnel, Sissu and Keylong.',
+                text: ' Jispa is located along the Manali-Leh Highway, approximately 20-22 km from Keylong. Travellers can reach it from Manali via the Atal Tunnel, Sissu and Keylong.',
                 type: 'text',
                 style: '',
                 detail: 0,
@@ -666,7 +666,7 @@ export const Jispa: (args: PostArgs) => RequiredDataFromCollectionSlug<'destinat
 
               {
                 mode: 'normal',
-                text: ' Jispa is a popular overnight stop on the Manali–Leh motorcycle route. The ride passes through the Atal Tunnel, Lahaul Valley and Keylong before reaching the scenic banks of the Bhaga River. It also serves as an excellent starting point for the challenging ride towards Baralacha La and Ladakh.',
+                text: ' Jispa is a popular overnight stop on the Manali-Leh motorcycle route. The ride passes through the Atal Tunnel, Lahaul Valley and Keylong before reaching the scenic banks of the Bhaga River. It also serves as an excellent starting point for the challenging ride towards Baralacha La and Ladakh.',
                 type: 'text',
                 style: '',
                 detail: 0,

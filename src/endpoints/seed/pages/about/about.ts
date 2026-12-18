@@ -330,7 +330,7 @@ export const about: (args: PageArgs) => RequiredDataFromCollectionSlug<'pages'> 
                 children: [
                   {
                     mode: 'normal',
-                    text: 'Vistajourneys – Discover More. Experience More.',
+                    text: 'Vistajourneys - Discover More. Experience More.',
                     type: 'text',
                     style: '',
                     detail: 0,
