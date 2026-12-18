@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test'
 test.describe('LadakhAdventures carousel block on home page', () => {
   test('displays three tour cards at a time on desktop with prev/next and indicator controls', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 })
-    await page.goto('http://localhost:3000', { waitUntil: 'domcontentloaded' })
+    await page.goto('http://localhost:3000', { waitUntil: 'load' })
 
     const heading = page.getByRole('heading', { name: 'Ladakh Adventure 2026' })
     await heading.scrollIntoViewIfNeeded()
@@ -77,13 +77,13 @@ test.describe('LadakhAdventures carousel block on home page', () => {
 
   test('displays Bhutan, Nepal, and Rajasthan adventure blocks below Ladakh block in order', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 })
-    await page.goto('http://localhost:3000', { waitUntil: 'domcontentloaded' })
+    await page.goto('http://localhost:3000', { waitUntil: 'load' })
 
     const expectedBlocks = [
-      { heading: 'Ladakh Adventure 2026', expectedHref: '/bike-tours/srinagar-ladakh-manali' },
-      { heading: 'Bhutan Adventures 2026', expectedHref: '/bike-tours/bhutan-adventure' },
-      { heading: 'Nepal Adventures 2026', expectedHref: '/bike-tours/nepal-adventure' },
-      { heading: 'Rajasthan Adventures 2026', expectedHref: '/bike-tours/rajasthan-adventure' },
+      { heading: 'Ladakh Adventure 2026', expectedHref: '/bike-tours/srinagar-ladakh-manali', layout: 'carousel' },
+      { heading: 'Bhutan Adventures 2026', expectedHref: '/bike-tours/bhutan-adventure', layout: 'single' },
+      { heading: 'Nepal Adventures 2026', expectedHref: '/bike-tours/nepal-adventure', layout: 'single' },
+      { heading: 'Rajasthan Adventures 2026', expectedHref: '/bike-tours/rajasthan-adventure', layout: 'single' },
     ]
 
     const yPositions: number[] = []
@@ -95,6 +95,19 @@ test.describe('LadakhAdventures carousel block on home page', () => {
 
       const section = h.locator('xpath=ancestor::div[contains(@class, "container")][1]')
       await expect(section.locator(`a[href="${item.expectedHref}"]`)).toBeVisible()
+
+      const layoutEl = section.locator(`[data-layout="${item.layout}"]`)
+      await expect(layoutEl).toBeVisible()
+
+      if (item.layout === 'single') {
+        const sectionBox = await section.boundingBox()
+        const cardBox = await layoutEl.boundingBox()
+        expect(sectionBox).not.toBeNull()
+        expect(cardBox).not.toBeNull()
+        if (sectionBox && cardBox) {
+          expect(cardBox.width).toBeGreaterThanOrEqual(sectionBox.width - 40)
+        }
+      }
 
       const box = await h.boundingBox()
       expect(box).not.toBeNull()
