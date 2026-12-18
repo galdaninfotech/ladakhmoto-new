@@ -26,23 +26,11 @@ export const createAdventuresBlockConfig = ({
       label: 'Title',
     },
     {
-      name: 'limit',
-      label: 'Limit',
-      type: 'number',
-      defaultValue: 6,
+      name: 'description',
+      type: 'textarea',
+      label: 'Description',
       admin: {
-        step: 1,
-        description: 'Maximum number of tours to display',
-      },
-    },
-    {
-      name: 'categories',
-      label: 'Categories',
-      type: 'relationship',
-      relationTo: 'categories',
-      hasMany: true,
-      admin: {
-        description: 'Choose categories to filter recent tours',
+        description: 'Optional intro text shown below the heading (uses the default regional summary if left blank).',
       },
     },
   ],

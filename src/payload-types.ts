@@ -923,13 +923,9 @@ export interface LadakhAdventuresBlock {
   enabled?: boolean | null;
   title?: string | null;
   /**
-   * Maximum number of tours to display
+   * Optional intro text shown below the heading (uses the default regional summary if left blank).
    */
-  limit?: number | null;
-  /**
-   * Choose categories to filter recent tours
-   */
-  categories?: (number | Category)[] | null;
+  description?: string | null;
   id?: string | null;
   blockName?: string | null;
   blockType: 'ladakhAdventures';
@@ -942,13 +938,9 @@ export interface BhutanAdventuresBlock {
   enabled?: boolean | null;
   title?: string | null;
   /**
-   * Maximum number of tours to display
+   * Optional intro text shown below the heading (uses the default regional summary if left blank).
    */
-  limit?: number | null;
-  /**
-   * Choose categories to filter recent tours
-   */
-  categories?: (number | Category)[] | null;
+  description?: string | null;
   id?: string | null;
   blockName?: string | null;
   blockType: 'bhutanAdventures';
@@ -961,13 +953,9 @@ export interface NepalAdventuresBlock {
   enabled?: boolean | null;
   title?: string | null;
   /**
-   * Maximum number of tours to display
+   * Optional intro text shown below the heading (uses the default regional summary if left blank).
    */
-  limit?: number | null;
-  /**
-   * Choose categories to filter recent tours
-   */
-  categories?: (number | Category)[] | null;
+  description?: string | null;
   id?: string | null;
   blockName?: string | null;
   blockType: 'nepalAdventures';
@@ -980,13 +968,9 @@ export interface RajasthanAdventuresBlock {
   enabled?: boolean | null;
   title?: string | null;
   /**
-   * Maximum number of tours to display
+   * Optional intro text shown below the heading (uses the default regional summary if left blank).
    */
-  limit?: number | null;
-  /**
-   * Choose categories to filter recent tours
-   */
-  categories?: (number | Category)[] | null;
+  description?: string | null;
   id?: string | null;
   blockName?: string | null;
   blockType: 'rajasthanAdventures';
@@ -1979,8 +1963,7 @@ export interface DealOfTheDayBlockSelect<T extends boolean = true> {
 export interface LadakhAdventuresBlockSelect<T extends boolean = true> {
   enabled?: T;
   title?: T;
-  limit?: T;
-  categories?: T;
+  description?: T;
   id?: T;
   blockName?: T;
 }
@@ -1991,8 +1974,7 @@ export interface LadakhAdventuresBlockSelect<T extends boolean = true> {
 export interface BhutanAdventuresBlockSelect<T extends boolean = true> {
   enabled?: T;
   title?: T;
-  limit?: T;
-  categories?: T;
+  description?: T;
   id?: T;
   blockName?: T;
 }
@@ -2003,8 +1985,7 @@ export interface BhutanAdventuresBlockSelect<T extends boolean = true> {
 export interface NepalAdventuresBlockSelect<T extends boolean = true> {
   enabled?: T;
   title?: T;
-  limit?: T;
-  categories?: T;
+  description?: T;
   id?: T;
   blockName?: T;
 }
@@ -2015,8 +1996,7 @@ export interface NepalAdventuresBlockSelect<T extends boolean = true> {
 export interface RajasthanAdventuresBlockSelect<T extends boolean = true> {
   enabled?: T;
   title?: T;
-  limit?: T;
-  categories?: T;
+  description?: T;
   id?: T;
   blockName?: T;
 }

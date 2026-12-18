@@ -25,7 +25,6 @@ export const SingleTourLayout: React.FC<{ tour: Partial<BikingAdventure> }> = ({
       <TourImageSection
         tour={tour}
         sizes="(max-width: 1024px) 100vw, 52vw"
-        priority
         className="w-full lg:w-[52%] h-72 sm:h-80 lg:h-auto lg:min-h-[340px] shrink-0"
       />
 

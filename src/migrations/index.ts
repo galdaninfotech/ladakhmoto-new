@@ -18,6 +18,7 @@ import * as migration_20261211_095822_add_bikes_provided_global from './20261211
 import * as migration_20261215_063324_add_cta_urls_to_hero_slides from './20261215_063324_add_cta_urls_to_hero_slides';
 import * as migration_20261217_101605_rename_adventure_rides_block_to_ladakh_adventures from './20261217_101605_rename_adventure_rides_block_to_ladakh_adventures';
 import * as migration_20261217_110346_add_bhutan_nepal_rajasthan_adventures_blocks from './20261217_110346_add_bhutan_nepal_rajasthan_adventures_blocks';
+import * as migration_20261218_040947_cleanup_regional_adventure_block_fields from './20261218_040947_cleanup_regional_adventure_block_fields';
 
 export const migrations = [
   {
@@ -118,6 +119,11 @@ export const migrations = [
   {
     up: migration_20261217_110346_add_bhutan_nepal_rajasthan_adventures_blocks.up,
     down: migration_20261217_110346_add_bhutan_nepal_rajasthan_adventures_blocks.down,
-    name: '20261217_110346_add_bhutan_nepal_rajasthan_adventures_blocks'
+    name: '20261217_110346_add_bhutan_nepal_rajasthan_adventures_blocks',
+  },
+  {
+    up: migration_20261218_040947_cleanup_regional_adventure_block_fields.up,
+    down: migration_20261218_040947_cleanup_regional_adventure_block_fields.down,
+    name: '20261218_040947_cleanup_regional_adventure_block_fields'
   },
 ];

@@ -41,6 +41,7 @@ export async function getFeaturedAdventuresByLocation(locationSlug: string) {
       minCost: true,
       cutOutCost: true,
       heroImage: true,
+      homeImage: true,
       meta: true,
       description: true,
       categories: true,

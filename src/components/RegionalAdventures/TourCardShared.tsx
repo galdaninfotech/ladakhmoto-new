@@ -1,5 +1,5 @@
 'use client'
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import type { BikingAdventure } from '@/payload-types'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -69,24 +69,43 @@ export const extractPlainText = (lexicalData: unknown): string => {
   return textNodes.join(' ').trim()
 }
 
+const getMediaUrl = (media: unknown): string | null =>
+  typeof media === 'object' && media !== null && 'url' in media && typeof media.url === 'string'
+    ? media.url
+    : null
+
 export const TourImageSection: React.FC<{
   tour: Partial<BikingAdventure>
   sizes: string
   priority?: boolean
   className?: string
 }> = ({ tour, sizes, priority = false, className = 'h-64 w-full' }) => {
-  const imageUrl = `/api/media/file/${tour.slug}-home.webp`
-  const normalizedImageUrl = formatImageUrl(imageUrl) || '/images/placeholder.jpg'
+  const primaryImageUrl =
+    getMediaUrl(tour.homeImage) || (tour.slug ? `/api/media/file/${tour.slug}-home.webp` : null)
+  const fallbackImageUrl = getMediaUrl(tour.heroImage) || getMediaUrl(tour.meta?.image)
+  const primarySrc = formatImageUrl(primaryImageUrl) || ''
+  const fallbackSrc = formatImageUrl(fallbackImageUrl) || '/images/placeholder.jpg'
+
+  const [src, setSrc] = useState(primarySrc || fallbackSrc)
+
+  useEffect(() => {
+    setSrc(primarySrc || fallbackSrc)
+  }, [primarySrc, fallbackSrc])
 
   return (
     <div className={`relative overflow-hidden bg-black ${className}`}>
       <Image
-        src={normalizedImageUrl}
+        src={src}
         alt={tour.title ? tour.title : ''}
         fill
         sizes={sizes}
         priority={priority}
         className="object-cover transition-transform duration-700 ease-in-out group-hover:scale-105 group-hover:opacity-90"
+        onError={() => {
+          if (fallbackSrc && src !== fallbackSrc) {
+            setSrc(fallbackSrc)
+          }
+        }}
       />
 
       {tour.categories && tour.categories.length > 0 && (
@@ -165,12 +184,14 @@ export const TourPriceAndActions: React.FC<{
       <div className={horizontal ? 'flex gap-3 sm:min-w-[280px]' : 'flex gap-3 mt-4'}>
         <Link
           href={`/downloads/bike-tours/${tour.slug}.pdf`}
+          aria-label={tour.title ? `View PDF for ${tour.title}` : 'View PDF'}
           className="flex-1 border border-accent bg-transparent font-oswald text-[10px] text-foreground uppercase font-bold text-center py-2.5 px-4 rounded-[2px] hover:bg-accent hover:text-black transition-all duration-300 cursor-pointer tracking-widest"
         >
           View PDF
         </Link>
         <Link
           href={`/bike-tours/${tour.slug}`}
+          aria-label={tour.title ? `Explore ${tour.title}` : 'Explore Ride'}
           className="flex-1 bg-primary font-oswald text-[10px] text-primary-foreground uppercase font-bold text-center py-2.5 px-4 rounded-[2px] hover:opacity-90 hover:shadow-md transition-all duration-300 cursor-pointer tracking-widest"
         >
           Explore Ride

@@ -17,7 +17,7 @@ import { CarouselTourLayout } from './CarouselTourLayout'
 export const RegionalAdventures: React.FC<{
   bikingAdventureData: Partial<BikingAdventure> | Partial<BikingAdventure>[]
   title?: string | null
-  description?: string
+  description?: string | null
   exploreTitle?: string
   exploreUrl?: string
 }> = ({ bikingAdventureData, title, description, exploreTitle, exploreUrl }) => {
@@ -33,6 +33,10 @@ export const RegionalAdventures: React.FC<{
     : bikingAdventureData
       ? [bikingAdventureData]
       : []
+
+  if (tours.length === 0) {
+    return null
+  }
 
   return (
     <div className="container mx-auto mb-16 mt-24">

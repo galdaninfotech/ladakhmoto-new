@@ -126,7 +126,6 @@ export const CarouselTourLayout: React.FC<{ tours: Partial<BikingAdventure>[] }>
               <VerticalTourCard
                 tour={tour}
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                priority={tourIndex < 3}
                 imageClassName="h-64 w-full"
               />
             </div>

@@ -15,7 +15,6 @@ export const TwoColumnTourLayout: React.FC<{ tours: Partial<BikingAdventure>[] }
           key={tour.id || tour.slug || tourIndex}
           tour={tour}
           sizes="(max-width: 768px) 100vw, 50vw"
-          priority
           imageClassName="h-72 w-full"
         />
       ))}
